@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+servir.log
+servir.pid
+*.tmp
+*.wav

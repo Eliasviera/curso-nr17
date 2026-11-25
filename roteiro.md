@@ -1,0 +1,985 @@
+# Curso NR-17 · Ergonomia e Riscos Psicossociais — Roteiro narrado
+
+**Versão:** 2.0 · **Base:** NR-17 (Portaria SEPRT nº 8.873/2021, vigente desde 03/10/2022, consolidada pela Portaria MTP nº 4.219/2022) e NR-01 cap. 1.5 (Portaria MTE nº 1.419/2024, vigência 26/05/2026)
+**Carga:** 4 h de certificado — **1h17 de teoria narrada** (68 telas, 77:23 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h03 de conteúdo
+**Estado deste arquivo:** roteiro completo e narrado — abertura e módulos 1 a 7, 68 telas, 1h17 de narração (77:23 de áudio em `audio/`), 36 questões de módulo. Tempos do cabeçalho = duração real do mp3.
+**Formato:** 16:9, 1920×1080, 25 fps · voz sintetizada pt-BR · legenda embutida · janela de LIBRAS
+**Convenção de tela:** `N.N` · duração · narração · imagem (prompt de IA) · animação · texto na tela · acessibilidade
+
+---
+
+## 0. Regras de produção
+
+**Voz e léxico TTS** — 135 palavras/min, com as pausas medidas no áudio: 220 ms na vírgula (respiro curto), 450 ms em dois pontos, ponto e vírgula e travessão, 550 ms no ponto (pausa normal do português). O gerador sintetiza trecho a trecho e insere esses silêncios; a pontuação fica no fim do trecho para a entonação sair certa. NR-17 lê-se "ene erre dezessete"; NR-01 "ene erre zero um"; AEP "a e pê"; AET "a e tê"; GRO "gê erre ô"; PGR "pê gê erre"; LER "ler"; DORT "dorte"; SESMT "sésmite"; checklist "cheque liste"; meta "méta" (E aberto); CIPA "cipa"; cm "centímetros"; kg "quilos".
+
+**Imagem** — mesmo estilo do curso NR-01: vetorial semi-realista, paleta institucional (verde `#1F4D3A`, areia `#F5F1E8`, alerta `#C2410C`), elenco fixo de 6 personagens, nenhum texto dentro da imagem.
+
+**Animação** — sempre o par errado → certo; destaque por contorno vetorial, sem exibir dor, lesão ou sangue.
+
+**Cena** — a linha `**Cena:** <movimento> · texto em M:SS` é obrigatória nas 68 telas. O movimento (`aproxima`, `afasta`, `direita`, `esquerda`) roda em keyframe linear com duração igual à narração medida da tela; o `texto em` é o instante em que o painel de texto entra, contado do início do áudio. Padrão adotado: 45 % da duração (arredondado), recuado quando a animação dos itens passaria do fim; mínimo 6 s, máximo 35 s. Para mudar uma tela, edite só a linha dela e rode `python build.py`.
+
+**Acessibilidade** — legenda embutida + `.vtt`, transcrição em PDF, LIBRAS, contraste AA, nenhuma informação só por cor.
+
+**Regra editorial** — o curso ensina princípio e comportamento, não prescreve medida de posto: a medida sai da AEP/AET feita por profissional habilitado. Dito em tela.
+
+---
+
+# ABERTURA — O olhar de quem é da área
+
+## Tela 0.1 — Do escritório para a produção · 1:05
+**Narração (voz):**
+"Falando dos riscos de ergonomia no ambiente de trabalho, a gente vê que muita gente foca só na parte burocrática, de escritório: a mesa, o apoio de pulso, o mouse. Mas quem é da segurança do trabalho olha também para as condições de trabalho da produção — seja na construção civil, seja na indústria. É aquela pessoa que pega um peso desproporcional. É aquela que se posiciona num determinado local para fazer a atividade e fica ali o tempo todo, naquela demora que também vai deixando a pessoa tensa. É o soldador se retorcendo todinho para fazer uma solda. É a escada com o degrau muito fino, com a pessoa em cima, equilibrando o corpo. Então o assunto é muito mais amplo do que parece, quando a gente entende a necessidade de fazer uma avaliação de risco que leve a ergonomia em conta. E é isso que este curso faz: tira a ergonomia do escritório e leva ela para o lugar onde o corpo realmente sofre — a sua obra, a sua linha, o seu posto."
+
+**Imagem (IA):** cena dividida ao meio por luz: à esquerda, estação de escritório com monitor e apoio de pulso; à direita, galpão industrial com soldador em posição inclinada e operador em pé na mesma estação. Sem texto.
+**Animação:** a metade do escritório escurece e a da produção ganha foco; contorno vetorial acompanha a curvatura do tronco do soldador.
+**Cena:** aproxima · texto em 0:28
+**Texto na tela:** "Ergonomia não é só mesa e cadeira."
+**Acessibilidade:** legenda + descrição da cena em áudio.
+
+## Tela 0.2 — O que você leva deste curso · 0:58
+**Narração (voz):**
+"Ao longo da etapa teórica, você vai passar por sete blocos. Primeiro, o que a norma dezessete exige e o que mudou. Depois, os riscos de ergonomia que ocorrem na prática: peso, postura, repetição e ritmo. Em seguida, o que quase ninguém olha: carga mental, pressão por meta, falta de pausa e falta de autonomia. O quarto bloco é o foco novo da legislação: riscos psicossociais e saúde mental, que desde maio de dois mil e vinte e seis entram expressamente no gerenciamento de riscos. Depois vem a avaliação preliminar de ergonomia, a AEP, e as medidas de controle. E fechamos com a orientação para a prática em campo, que é onde o conteúdo vira ação na rotina de trabalho. Ao final de cada bloco há questões com explicação e, no encerramento, a avaliação final para emissão do seu certificado."
+
+**Imagem (IA):** sete cartões/módulos em perspectiva sobre bancada, cada um com um ícone-objeto (prancheta, caixa, cronômetro, cabeça com engrenagem, checklist, escada, capacete).
+**Animação:** os sete cartões se acendem em sequência conforme a narração.
+**Cena:** direita · texto em 0:24
+**Texto na tela:** "7 blocos · 1h17 de teoria + 2h46 de prática = 4h03 · certificado de 4 h"
+**Acessibilidade:** lista dos sete blocos em texto lateral.
+
+---
+
+# MÓDULO 1 — Introdução à NR-17
+**Base:** NR-17, itens 17.1, 17.2, 17.3.1, 17.3.8 e 17.4; NR-01 cap. 1.5 (Portaria MTE nº 1.419/2024)
+**Objetivo:** ao final, o trabalhador sabe o que a NR-17 exige, entende que ergonomia inclui organização do trabalho e fatores psicossociais, e conhece a responsabilidade da empresa e a sua.
+**Carga:** 6:31 · 5 telas · quiz de 5 questões
+
+## Tela 1.1 — O que a NR-17 exige · 1:34
+**Narração (voz):**
+"A norma dezessete é de mil novecentos e setenta e oito e foi reescrita em dois mil e vinte e um, valendo desde outubro de dois mil e vinte e dois. O que ela pede é direto: a empresa tem que avaliar as situações de trabalho que exigem adaptação às características do trabalhador, e implementar as medidas de prevenção necessárias. Essa primeira avaliação se chama avaliação preliminar de ergonomia, a AEP. Ela pode ser feita por abordagem qualitativa, semiquantitativa ou quantitativa — depende do risco e do que a lei exige. O resultado não fica na gaveta: os resultados entram no inventário de riscos e as medidas viram plano de ação, nos termos do PGR, com responsável e prazo. E a AEP não é o fim: a norma obriga a análise de ergonomia do trabalho, a AET, em quatro situações — quando se observa a necessidade de uma avaliação mais aprofundada; quando as ações adotadas se mostram inadequadas ou insuficientes; quando o acompanhamento de saúde sugere a análise, nos termos do PCMSO; e quando a análise de acidente ou de doença relacionada ao trabalho indica causa nas condições de trabalho, nos termos do PGR. O relatório da AET fica guardado por vinte anos. Tem um ponto que muita empresa esquece e a norma escreve com todas as letras: os empregados precisam ser ouvidos na AEP e na AET. Não é favor, é requisito."
+
+**Imagem (IA):** técnica de segurança com prancheta ao lado de operadora em posto de montagem; ao fundo, quadro de plano de ação na parede (sem texto legível).
+**Animação:** quatro marcadores vetoriais aparecem na prancheta conforme a narração; a seta liga AEP → plano de ação → AET.
+**Cena:** afasta · texto em 0:29
+**Texto na tela:** "AEP → plano de ação → AET (quando necessário)"
+**Acessibilidade:** os quatro pontos em lista de texto.
+
+## Tela 1.2 — Ergonomia não é mesa e cadeira · 0:51
+**Narração (voz):**
+"Quando se fala em ergonomia, quase todo mundo pensa em cadeira, monitor e apoio de pulso. Isso é ergonomia, mas é a parte pequena. A norma trata de mobiliário, sim, e trata também de transporte de carga, de levantamento de peso, de postura, de repetição, de ritmo, de conteúdo da tarefa e de condições ambientais como luz, ruído e temperatura. Ou seja: ergonomia é adaptar o trabalho ao corpo de quem trabalha. Se a peça está longe, se a bancada está baixa, se a caixa pesa mais do que o procedimento permite, se a meta subiu sem subir o efetivo — tudo isso é ergonomia. E tudo isso adoece. O corpo não separa o que é físico do que é da organização: ele sente o conjunto."
+
+**Imagem (IA):** painel com quatro recortes: escritório, canteiro de obras com trabalhador carregando bloco, linha de montagem e cabine de empilhadeira.
+**Animação:** os quatro recortes entram em sequência e recebem o mesmo contorno vetorial.
+**Cena:** esquerda · texto em 0:22
+**Texto na tela:** "Adaptar o trabalho ao corpo — em todo lugar."
+**Acessibilidade:** os quatro domínios nomeados em texto.
+
+## Tela 1.3 — O que a norma chama de organização do trabalho · 1:00
+**Narração (voz):**
+"O item dezessete ponto quatro da norma lista o que conta como organização do trabalho: as normas de produção, o modo operatório quando aplicável, a exigência de tempo, o ritmo de trabalho, o conteúdo das tarefas e os instrumentos e meios técnicos disponíveis, e os aspectos cognitivos que possam comprometer a segurança e a saúde do trabalhador. Traduzindo: a norma entra na forma como o serviço é organizado, não só no equipamento. Se o ritmo é imposto pela esteira, se o cronômetro manda, se a pessoa só aperta um botão o dia inteiro, se a ordem vem de dois chefes diferentes e ela não sabe qual seguir — isso é risco ergonômico previsto em norma. E desde a atualização da NR-01, em dois mil e vinte e quatro, com vigência em maio de dois mil e vinte e seis, os fatores de risco psicossociais entram expressamente no gerenciamento de riscos, com a AEP como via de identificação."
+
+**Imagem (IA):** linha de produção com esteira e cronômetro ao fundo; operadora recebendo orientação de dois supervisores ao mesmo tempo; painel de meta na parede.
+**Animação:** seis etiquetas vetoriais aparecem sobre a cena, uma por fator; o cronômetro acelera e depois é desligado na versão corrigida.
+**Cena:** aproxima · texto em 0:24
+**Texto na tela:** "Normas de produção · modo operatório · tempo · ritmo · conteúdo · aspectos cognitivos"
+**Acessibilidade:** os seis fatores em texto, com ícone distinto.
+
+## Tela 1.4 — A responsabilidade da empresa · 0:42
+**Narração (voz):**
+"A responsabilidade é da empresa e não se transfere para o trabalhador. É a empresa que identifica o perigo, avalia o risco, define a medida de prevenção, dá prazo e verifica se funcionou. É ela que mantém a AEP e o inventário de riscos atualizados, que registra o plano de ação e que comunica aos trabalhadores os riscos e as medidas previstas. E é ela que responde quando o posto adoece alguém. Treinar a pessoa para levantar peso com a coluna reta é útil, mas não substitui uma bancada na altura certa ou um carrinho que já existe no almoxarifado e ninguém usa. Medida de comportamento é a última da fila — nunca a primeira."
+
+**Imagem (IA):** gestor e técnica de segurança diante do quadro de plano de ação, operadora apontando o posto; carrinho disponível ao lado da bancada.
+**Animação:** a hierarquia das medidas aparece como quatro degraus vetoriais (eliminar, mecânico, ajustar posto, comportamento).
+**Cena:** direita · texto em 0:19
+**Texto na tela:** "Quem responde pelo posto é a empresa."
+**Acessibilidade:** a hierarquia em quatro linhas de texto.
+
+## Tela 1.5 — O que é seu, o que é da empresa · 0:47
+**Narração (voz):**
+"Então o que é seu? Três coisas, e nenhuma delas é 'aguentar calado'. Primeira: participar. Quando a avaliação passar no seu posto, diga o que incomoda, mostre a tarefa que dói, mostre o gesto que você repete o turno inteiro. Segunda: usar o que existe — carrinho, talha, apoio, pausa, revezamento. Terceira: relatar. Dor que repete, formigamento, perda de força, insônia por causa do turno: isso se comunica, e de preferência por escrito. A norma garante que você seja ouvido; o resto é obrigação da empresa. E lembre: relatar cedo é o que mantém o problema pequeno."
+
+**Imagem (IA):** operadora conversando com a técnica de segurança no próprio posto, apontando a bancada; tablet com formulário em branco.
+**Animação:** três ícones vetoriais aparecem um a um (participar, usar, relatar); cartela final com os canais de relato em overlay.
+**Cena:** afasta · texto em 0:20
+**Texto na tela:** "Participar · Usar · Relatar"
+**Acessibilidade:** os três deveres e os canais em texto na cartela final.
+
+### Quiz do Módulo 1
+
+**1. A Avaliação Ergonômica Preliminar (AEP), segundo a NR-17, deve ser realizada:**
+a) Só quando o trabalhador se acidenta · b) Antes e durante a operação do posto, e revista quando a tarefa, o ritmo ou o ambiente mudam · c) Apenas em postos de escritório · d) Somente por exigência do sindicato
+**Correta:** b
+*Feedback:* "A AEP antecede e acompanha a operação. Mudou a tarefa, a máquina, a meta ou o layout? A avaliação volta."
+
+**2. A norma determina, sobre ouvir os trabalhadores na avaliação ergonômica:**
+a) Que é opcional, a critério do supervisor · b) Que só vale para o SESMT · c) Que os empregados devem ser ouvidos na AEP e na AET · d) Que basta a opinião do gerente da área
+**Correta:** c
+*Feedback:* "O item 17.3.8 é literal: os empregados devem ser ouvidos. Quem passa o turno no posto conhece a dificuldade que nenhum formulário captura."
+
+**3. Ritmo imposto pela máquina, cronômetro na tarefa e meta que sobe sem mudar o efetivo são:**
+a) Assunto de motivação da equipe · b) Fatores de organização do trabalho previstos na NR-17 · c) Fora do escopo da ergonomia · d) Só relevantes se houver afastamento médico
+**Correta:** b
+*Feedback:* "O item 17.4 lista exigência de tempo, ritmo e conteúdo da tarefa. É risco de ergonomia previsto em norma, não questão de perfil."
+
+**4. Sobre os fatores de risco psicossociais, é correto afirmar:**
+a) Não têm previsão normativa no Brasil · b) Foram incluídos expressamente no gerenciamento de riscos pela Portaria MTE nº 1.419/2024, com a AEP da NR-17 como via de identificação · c) Dependem apenas do perfil psicológico do trabalhador · d) Só se aplicam a empresas com mais de mil empregados
+**Correta:** b
+*Feedback:* "Desde 26/05/2026 os psicossociais integram o GRO. Identificar perigo, avaliar risco, definir medida e acompanhar: o mesmo ciclo dos outros riscos."
+
+**5. Quando a medida de controle é 'treinar o trabalhador para levantar peso com a coluna reta', ela:**
+a) Substitui a correção da bancada · b) É a primeira medida a ser adotada · c) É útil, mas vem depois de eliminar o esforço, usar recurso mecânico e ajustar o posto · d) Dispensa a AEP
+**Correta:** c
+*Feedback:* "Comportamento é a última camada da hierarquia de controle. Carrinho parado no almoxarifado não corrige nada."
+
+---
+
+---
+
+# MÓDULO 2 — Riscos ergonômicos físicos, na prática
+**Base:** NR-17, itens 17.4.2 e 17.4.3 (medidas de prevenção da sobrecarga), 17.5.1 a 17.5.6 (levantamento, transporte e descarga de materiais) e Anexo I
+**Objetivo:** ao final, o trabalhador reconhece o risco físico no próprio posto — peso, postura mantida, postura forçada, repetição, força e vibração — e sabe qual medida pedir.
+**Carga:** 13:29 · 14 telas · quiz de 6 questões
+
+## Tela 2.1 — Peso desproporcional: a conta não é só o quilo · 1:15
+**Narração (voz):**
+"Peso desproporcional é o risco que mais aparece na produção e o que mais gente acha que resolve com 'levanta com a perna'. Só que o peso, sozinho, conta pouco. A mesma caixa de vinte quilos é um problema pequeno se você pega junto ao corpo, na altura da cintura, e um problema grande se você pega no chão, com os braços esticados, e ainda gira o tronco. Então a conta tem cinco parcelas: o peso, a distância entre a carga e o seu corpo, a altura de onde ela sai e para onde ela vai, a frequência com que você faz isso na hora, e a qualidade da pega — se cabe a mão inteira, se tem alça, se o piso está limpo. O Anexo I da norma trata disso: ele avalia a atividade de transporte manual, não o objeto. E o item dezessete ponto cinco ponto dois ponto um veda o levantamento não eventual quando a pega fica a mais de sessenta centímetros do corpo. E o limite que vale no seu turno está no procedimento da empresa e na avaliação do posto — não é para descobrir no meio do serviço. Se a carga passa do que está previsto, ela espera a talha, o carrinho ou a segunda pessoa."
+
+**Imagem (IA):** três silhuetas vetoriais com a mesma caixa: uma pegando longe do corpo com tronco torcido, uma pegando do piso com braços esticados e uma com a carga junto ao corpo e joelhos flexionados; ao lado, carrinho de plataforma vazio.
+**Animação:** cotas vetoriais aparecem entre a caixa e o corpo nas três cenas; as duas primeiras recebem X, a terceira recebe verificação.
+**Cena:** aproxima · texto em 0:26
+**Texto na tela:** "Peso · distância · altura · frequência · pega"
+**Acessibilidade:** os cinco fatores em lista de texto, cada um com ícone distinto.
+**Nota de produção:** NR-17, item 17.5.2.1: "É vedado o levantamento não eventual de cargas que possa comprometer a segurança e a saúde do trabalhador quando a distância de alcance horizontal da pega for superior a 60 cm em relação ao corpo" — é vedação, não recomendação. O Anexo I avalia a atividade de transporte manual (distância, frequência, postura, pega, recurso mecânico, piso), não o objeto. A NR-17 não fixa peso máximo em quilos: nenhum material de apoio deve apresentar 23 kg ou 60 kg como limite da norma.
+
+## Tela 2.2 — Caso 1: o soldador que se retorce · 1:10
+**Narração (voz):**
+"Vou te mostrar um caso que aparece em quase toda indústria e em quase toda obra. O soldador precisa soldar uma peça que está apoiada num cavalete, na altura errada, e a junta está no lado de baixo. Para enxergar a poça de solda, ele se retorce todinho: torce o tronco, estica o pescoço, levanta um ombro, apoia o peso numa perna só. E fica assim por minutos, com o eletrodo na mão, o braço suspenso e o corpo em compensação. Repara no que aconteceu: não é o soldador que está com postura errada. É o posto que está errado, e o corpo dele está pagando a conta. A lesão que vem disso não é uma queda, é acúmulo: ombro, lombar, pescoço, punho. O que resolve? Posicionador de solda para girar a peça em vez de girar o corpo; bancada ou cavalete na altura de quem solda; apoio para o braço em trabalhos longos; e revezamento quando a solda é demorada. Se a única forma de fazer a junta é se retorcer, o problema é do processo — e é isso que vai para a AEP."
+
+**Imagem (IA):** soldador de perfil com máscara, tronco torcido e pescoço em extensão, soldando junta na parte inferior de uma peça apoiada em cavalete baixo; à direita, a mesma peça num posicionador inclinado com o soldador em postura neutra.
+**Animação:** contorno vetorial acompanha a curvatura do tronco e a elevação do ombro na cena errada; na cena certa o posicionador gira a peça e o contorno fica alinhado.
+**Cena:** aproxima · texto em 0:30
+**Texto na tela:** "O corpo não tem postura errada: o posto está errado."
+**Acessibilidade:** legenda destacada; descrição da compensação postural em texto.
+
+## Tela 2.3 — Postura mantida: o corpo parado também adoece · 1:01
+**Narração (voz):**
+"Tem um risco que ninguém fotografa porque não tem acidente: é a postura mantida por tempo prolongado. O corpo foi feito para alternar. Quando você fica em pé quatro horas seguidas, a panturrilha deixa de bombear o sangue direito, o pé incha, a lombar cansa de sustentar o mesmo ângulo. Quando fica sentado seis horas, a musculatura das costas relaxa, o disco recebe carga constante, o pescoço vai para frente. E o detalhe cruel: a postura 'correta' mantida por horas também adoece — porque o problema não é o ângulo, é a ausência de mudança. Por isso a medida de controle é alternância: sentar e levantar, apoiar um pé no descanso, usar tapete anti-fadiga, trocar de tarefa, fazer pausa curta e frequente. Se o posto não permite variar a posição, ele precisa de ajuste. E se o trabalho é em pé o dia inteiro, o apoio de um pé só já muda a carga na coluna."
+
+**Imagem (IA):** mesma operadora em três posições na bancada: em pé apoiada nos dois pés, em pé com um pé no descanso, e sentada em banco alto; relógio de parede ao fundo.
+**Animação:** o relógio avança e a figura muda de posição a cada ciclo; contorno vetorial mostra a transferência de carga do pé para o quadril.
+**Cena:** direita · texto em 0:27
+**Texto na tela:** "Postura boa é postura que muda."
+**Acessibilidade:** as três posições descritas em texto.
+
+## Tela 2.4 — Caso 2: o operador parado no mesmo lugar · 1:02
+**Narração (voz):**
+"Segundo caso, e esse é traiçoeiro: o operador que fica parado no mesmo local por horas. Pode ser vigilância de painel, pode ser quem espera a peça chegar, pode ser quem segura a mangueira. O corpo está parado, mas ele está trabalhando — sustentando o próprio peso e a atenção. E quando a espera é longa e cobrada, entra outra camada: a demora deixa a pessoa tensa. Ela não pode sair, não pode sentar, não pode se distrair, e a chefia pergunta por que a produção não rendeu. Isso já não é só risco físico, é organização do trabalho. O que resolve não é 'ter paciência': é dar apoio para o corpo — banco, apoio de pé, superfície de descanso —, prever alívio de postura em intervalos curtos, permitir pequenos deslocamentos, e escalar o efetivo de modo que a espera não seja uma punição. Trabalho de espera também precisa de pausa e de rodízio."
+
+**Imagem (IA):** operador em pé junto a painel de controle num canto de galpão, olhando uma esteira vazia; à direita, o mesmo posto com banco alto, apoio de pé e um colega revezando.
+**Animação:** o relógio vetorial avança vinte minutos sem que a figura se mova; na cena corrigida, a figura alterna posição e o colega entra.
+**Cena:** afasta · texto em 0:27
+**Texto na tela:** "Esperar também cansa — e também é risco."
+**Acessibilidade:** legenda; o caso descrito em texto abaixo da cena.
+
+## Tela 2.5 — Postura forçada: agachar, ajoelhar, braço no alto · 1:00
+**Narração (voz):**
+"Postura forçada é quando a tarefa obriga o corpo a sair da faixa confortável e ficar lá: agachado para apertar um parafuso rente ao piso, ajoelhado para fazer acabamento, deitado de barriga para baixo embaixo de uma máquina, com o braço acima do ombro para alcançar uma fixação no teto. Uma vez, tudo bem. O problema é a repetição e a duração. Agachado, o joelho recebe várias vezes o peso do corpo; ajoelhado em piso duro, a bursa inflama; braço acima do ombro por tempo, o ombro comprime tendão. As medidas são conhecidas e baratas: elevar a peça a uma altura de trabalho, usar banco baixo com rodízio em vez de agachar, joelheira em serviço de piso, plataforma em vez de escada para serviço alto, e ferramenta com extensão para alcançar sem subir o braço. Postura forçada não se corrige com consciência: corrige-se com altura."
+
+**Imagem (IA):** quatro recortes: mecânico agachado sob o veículo, azulejista ajoelhado, técnico com braço acima do ombro no teto, operador sentado em banco baixo com rodízio na mesma tarefa do primeiro recorte.
+**Animação:** cada recorte recebe contorno vetorial na articulação sobrecarregada; o quarto recorte recebe verificação.
+**Cena:** esquerda · texto em 0:26
+**Texto na tela:** "Postura forçada não se corrige com consciência: corrige-se com altura."
+**Acessibilidade:** os quatro recortes descritos em texto.
+
+## Tela 2.6 — Caso 3: a escada de degrau fino · 1:01
+**Narração (voz):**
+"Terceiro caso, e esse mistura ergonomia com risco de queda: a escada com o degrau muito fino, com a pessoa em cima. O degrau estreito não dá apoio ao pé inteiro; então a pessoa apoia só a ponta, a panturrilha queima em poucos minutos, ela começa a se equilibrar com a outra perna, encosta o corpo na parede, segura a ferramenta com uma mão e se apoia com a outra. Resultado: perde os três pontos de contato e passa a depender do equilíbrio. E aí vem a queda. A regra é simples: serviço demorado não se faz em escada — se você precisa das duas mãos e de mais de poucos minutos, o certo é plataforma, andaime ou banco com plataforma. Em escada, mantenha sempre três pontos de contato, ferramenta em bolsa ou cinto, e nunca suba carregando peso nas mãos: suba a carga por corda ou por dois. Escada é meio de acesso, não posto de trabalho."
+
+**Imagem (IA):** trabalhador em escada de alumínio com degraus estreitos, apoiando apenas a ponta do pé, ferramenta numa mão e a outra na parede; à direita, plataforma pequena com guarda-corpo e bandeja de ferramentas.
+**Animação:** a área de apoio do pé aparece como elipse vetorial pequena e depois grande na plataforma; o ponto de contato perdido pisca em vermelho.
+**Cena:** direita · texto em 0:34
+**Texto na tela:** "Escada é acesso. Trabalho demorado pede plataforma."
+**Acessibilidade:** legenda; regra dos três pontos de contato em texto.
+
+## Tela 2.7 — Repetitividade: o mesmo gesto, mil vezes · 1:03
+**Narração (voz):**
+"Repetitividade é o risco que se esconde no gesto pequeno. Apertar, encaixar, lixar, digitar, cortar, embalar — cada gesto é inofensivo, o problema é o ciclo curto repetido por horas. Quando o ciclo dura poucos segundos, o mesmo tendão, a mesma bainha, o mesmo nervo trabalham sem descanso, e o corpo não tem tempo de se recuperar entre uma repetição e outra. É assim que nasce a LER e o DORT: começa com formigamento, perda de força, mão que trava de manhã, dor que passa no fim de semana e volta na segunda-feira. Tem nome, tem diagnóstico e tem relação com o trabalho. Quanto mais cedo você relata, mais simples é o tratamento. As medidas não são heroicas: reduzir a força do aperto, escolher ferramenta com cabo adequado e mola de retorno, fixar a peça para usar as duas mãos, alternar grupos musculares, e pausa de recuperação dentro da jornada."
+
+**Imagem (IA):** close lateral de mãos com luva apertando alicate numa linha de montagem; ao fundo, esteira em movimento desfocado; à direita, a mesma tarefa com a peça fixada em morsa e as duas mãos na ferramenta.
+**Animação:** o gesto se repete em ritmo acelerado três vezes; contorno vetorial pulsa no punho; na cena corrigida o ritmo cai e a peça está fixa.
+**Cena:** direita · texto em 0:27
+**Texto na tela:** "Ciclo curto + horas = tendão sem descanso."
+**Acessibilidade:** os três sinais de alerta em texto; sem exibir lesão.
+
+## Tela 2.8 — Ritmo intenso: quando a máquina dita o corpo · 1:01
+**Narração (voz):**
+"Tem uma diferença enorme entre trabalhar rápido e ser obrigado a trabalhar rápido. No primeiro caso, você escolhe o momento de acelerar e o de recuperar. No segundo, quem define é a esteira, o cronômetro, o sistema, a fila. E aí o corpo perde a margem de ajuste: você não pode esperar o músculo responder, não pode trocar de posição na hora que precisa, não pode parar para resolver um problema. A norma chama isso de exigência de tempo e ritmo de trabalho, dentro da organização do trabalho, e manda considerar na avaliação. Repare que ritmo intenso não adoece só o corpo: ele aumenta erro, aumenta quase-acidente e aumenta a tensão. As medidas são de engenharia e de gestão: regular a velocidade para o ritmo seguro, dar margem de folga no ciclo, prever pausa e revezamento, e dimensionar o efetivo para a meta — não a meta para o efetivo que sobrou."
+
+**Imagem (IA):** esteira com peças passando rápido, operadora acompanhando com as duas mãos, cronômetro digital na parede; à direita, botão de regulagem de velocidade acessível à operadora.
+**Animação:** a esteira desacelera na cena corrigida; seta vetorial de ritmo recua; marcador de folga no ciclo aparece.
+**Cena:** afasta · texto em 0:26
+**Texto na tela:** "Meta não pode ser maior que o corpo que produz."
+**Acessibilidade:** legenda; informação repetida em texto na tela.
+
+## Tela 2.9 — Força e pega: a mão que aperta o turno inteiro · 0:52
+**Narração (voz):**
+"Força de preensão é aquela que ninguém mede e todo mundo usa: apertar alicate, girar chave, segurar peça, puxar gatilho, empurrar caixa. Quando a força exigida é alta e o tempo de recuperação é curto, o tendão do punho e do cotovelo inflamam. Some a isso um cabo fino, uma luva grossa demais, uma mão suja de óleo que escorrega — e a pessoa aperta ainda mais para compensar. A medida mais eficaz aqui é reduzir a força, não treinar a mão: ferramenta com cabo do diâmetro certo, mola de retorno, ferramenta elétrica no lugar da manual, peça fixada em morsa para não segurar com uma mão e apertar com a outra, luva com aderência. E, quando o aperto é inevitável, alternar a tarefa para dar descanso ao mesmo grupo muscular."
+
+**Imagem (IA):** bancada com três ferramentas: cabo fino metálico, cabo emborrachado adequado e ferramenta elétrica; mão com luva de aderência; peça presa em morsa.
+**Animação:** o aperto no cabo fino recebe X; o cabo adequado e a ferramenta elétrica recebem verificação; comparação de força representada por barra vetorial.
+**Cena:** esquerda · texto em 0:22
+**Texto na tela:** "Reduza a força — não treine a mão para aguentar mais."
+**Acessibilidade:** legenda; comparação errado/certo em texto.
+
+## Tela 2.10 — Vibração: o risco que não se vê · 1:03
+**Narração (voz):**
+"Vibração de ferramenta é um risco que quase nunca entra na conversa e aparece em muita atividade: martelete, rompedor, lixadeira, motosserra, compactador, parafusadeira de impacto. A vibração transmitida para a mão e o braço lesiona vaso, nervo e tendão — é a síndrome da vibração, com dormência, branqueamento dos dedos no frio e perda de sensibilidade. E ela piora com três coisas: tempo de exposição, força de preensão alta e frio. O que se faz: escolher ferramenta com baixa vibração, manter manutenção em dia, usar luvas antivibração, aquecer as mãos, limitar o tempo contínuo e fazer revezamento. Existe limite de exposição medido em norma, no Anexo I da NR-09 — e ele é técnico, não é opinião. Se você trabalha o turno inteiro com ferramenta vibratória, procure o SESMT: isso precisa ser medido e controlado."
+
+**Imagem (IA):** trabalhador com rompedor em piso de concreto, luvas, protetor auricular; ao lado, o mesmo trabalhador em revezamento com colega e ferramenta em manutenção.
+**Animação:** linhas vetoriais de vibração emanam da ferramenta e diminuem na versão com manutenção e luvas; contador de tempo de exposição aparece no canto.
+**Cena:** aproxima · texto em 0:26
+**Texto na tela:** "Vibração tem limite de exposição medido."
+**Acessibilidade:** os três fatores que agravam em texto.
+
+## Tela 2.11 — Transporte e distância: o que o Anexo I olha · 1:00
+**Narração (voz):**
+"O Anexo I da norma dezessete existe porque carregar não é só levantar: é a atividade inteira. Ele olha a distância percorrida, a frequência do transporte ao longo da jornada, a postura adotada no percurso, o tipo de pega, a possibilidade de uso de recurso mecânico e as condições do piso e do caminho. Ou seja: carregar dez quilos por dois metros, uma vez por hora, é uma coisa. Carregar dez quilos por vinte metros, seis vezes por hora, em rampa, com a carga na frente do corpo, é outra completamente diferente. E tem um detalhe que a norma valoriza e a produção esquece: dividir a carga entre duas pessoas ou usar o equipamento disponível. O limite que vale para o seu posto está no procedimento da empresa, definido a partir da avaliação — não é número de internet nem opinião do colega mais forte. Na dúvida, o carrinho ganha."
+
+**Imagem (IA):** vista aérea de galpão com rota marcada: trabalhador carregando caixa por corredor longo em rampa, e a mesma rota com carrinho de plataforma.
+**Animação:** a rota é desenhada em overlay vetorial com a distância medida; o ícone de cronômetro marca a frequência; o carrinho substitui o transporte manual na cena corrigida.
+**Cena:** direita · texto em 0:26
+**Texto na tela:** "O Anexo I avalia a atividade, não o objeto."
+**Acessibilidade:** os seis fatores do Anexo I em lista de texto.
+
+## Tela 2.12 — Carga e altura: a combinação que mata · 0:55
+**Narração (voz):**
+"Tem uma combinação que precisa de atenção especial porque junta dois riscos e produz o pior desfecho: carga nas mãos e trabalho em altura. É o cara que sobe a escada com a caixa de ferramentas, o que desce o saco de material pela escada, o que carrega a peça na plataforma sem guarda-corpo. Nessa hora, o corpo todo muda o centro de gravidade, e a mão que deveria segurar o corrimão está ocupada. A regra é curta: em altura, as mãos ficam livres. Carga sobe por corda, por elevador de material, por bolsa no cinto, ou por duas pessoas — uma para a carga, outra para o acesso. E se o percurso exige carregar, ele precisa de piso firme, iluminação e guarda-corpo — não de equilíbrio. Ergonomia e segurança de altura se resolvem juntas, no mesmo planejamento."
+
+**Imagem (IA):** trabalhador subindo escada com caixa de ferramentas nas duas mãos; ao lado, a mesma caixa sendo içada por corda enquanto o trabalhador sobe com as duas mãos livres.
+**Animação:** o centro de gravidade aparece como ponto vetorial deslocado e depois centralizado; a linha da corda se estica na cena corrigida.
+**Cena:** afasta · texto em 0:31
+**Texto na tela:** "Em altura, as mãos ficam livres."
+**Acessibilidade:** legenda; a regra em texto destacado.
+
+## Tela 2.13 — Como enxergar isso no seu setor · 1:09
+**Narração (voz):**
+"Antes de fechar o módulo, seis perguntas para você levar para o seu setor — e elas servem para a prática em campo, no módulo sete. Primeira: alguém aqui levanta peso que passa do que o procedimento permite, e faz isso quantas vezes por hora? Segunda: alguém fica mais de duas horas na mesma posição, em pé, sentado ou agachado, sem poder variar? Terceira: tem tarefa que obriga a se retorcer, esticar o pescoço ou levantar o braço acima do ombro? Quarta: tem gesto que se repete em ciclo curto, de menos de trinta segundos, por horas seguidas? Quinta: tem trabalho em escada ou plataforma que dura mais do que alguns minutos? Sexta: quem faz essas tarefas está usando o recurso mecânico que existe, ou o carrinho está parado no almoxarifado? Se você respondeu sim para qualquer uma, achou um perigo — e perigo encontrado entra na avaliação, com foto, medida e nome. Não precisa saber o nome técnico: precisa mostrar o que acontece."
+
+**Imagem (IA):** seis cartões numerados sobre bancada, cada um com um ícone-objeto: caixa, cronômetro, silhueta retorcida, mão repetindo gesto, escada, carrinho.
+**Animação:** os seis cartões se acendem em sequência conforme a narração; cada um recebe uma marca de verificação.
+**Cena:** esquerda · texto em 0:30
+**Texto na tela:** "6 perguntas · 1 minuto no seu posto"
+**Acessibilidade:** as seis perguntas em lista de texto, numeradas.
+
+## Tela 2.14 — Fechamento: os três gatilhos · 0:55
+**Narração (voz):**
+"Fechando o módulo, guarde três gatilhos. O primeiro é o gatilho do peso: se a carga passa do previsto, ou é pega longe do corpo, ou é repetida demais, ela sai da mão e vai para o recurso mecânico ou para a segunda pessoa. O segundo é o gatilho da posição: se você não consegue variar de posição durante o turno, o posto está errado — e a solução é altura, apoio, banco ou alternância, não força de vontade. O terceiro é o gatilho do tempo: se a dor passa no fim de semana e volta na segunda, o problema é do trabalho, não do seu corpo. Repare que em nenhum dos três a resposta é 'se cuide'. A resposta é: registra, mostra e pede a correção do posto. Isso é o que a norma chama de medida de prevenção — e é obrigação da empresa, não sua."
+
+**Imagem (IA):** três ícones grandes em sequência sobre fundo neutro: caixa com cota, silhueta com apoio de pé, calendário com marca no fim de semana; operadora ao fundo observando o próprio posto.
+**Animação:** os três ícones entram um a um com contorno vetorial; cartela final com a frase-resumo.
+**Cena:** aproxima · texto em 0:24
+**Texto na tela:** "Peso · posição · tempo: os três gatilhos."
+**Acessibilidade:** os três gatilhos em texto na cartela final.
+
+### Quiz do Módulo 2
+
+**1. A mesma carga de 20 kg aumenta muito o risco quando:**
+a) É pegada junto ao corpo, na altura da cintura · b) É pegada longe do corpo, do piso, com torção de tronco · c) É transportada em carrinho · d) É dividida entre duas pessoas
+**Correta:** b
+*Feedback:* "Distância, altura de origem e torção multiplicam a força na coluna. O peso é só uma das cinco parcelas da conta."
+
+**2. O soldador que se retorce para alcançar a junta demonstra que:**
+a) Falta técnica de solda ao trabalhador · b) O posto está inadequado: a peça deveria estar na altura e no ângulo de quem solda · c) O trabalhador precisa de mais alongamento · d) O problema é somente de EPI
+**Correta:** b
+*Feedback:* "O corpo compensa o que o posto não oferece. Posicionador, altura correta e apoio de braço resolvem a causa."
+
+**3. Sobre postura mantida por tempo prolongado, é correto afirmar:**
+a) Basta manter a postura correta o turno inteiro · b) Só a postura curvada é prejudicial · c) Mesmo a postura correta, mantida por horas, adoece: o que protege é a alternância de posição · d) É um risco sem relação com ergonomia
+**Correta:** c
+*Feedback:* "O problema é a ausência de mudança. Alternar, apoiar o pé e fazer pausas curtas frequentes reduz a carga."
+
+**4. Em serviço que exige as duas mãos e dura mais de poucos minutos em altura, o correto é:**
+a) Subir na escada apoiando o corpo na parede · b) Trabalhar na escada com a ferramenta entre os dedos · c) Usar plataforma, andaime ou banco com plataforma, mantendo as mãos livres · d) Pedir a um colega para segurar a escada e trabalhar com as duas mãos mesmo assim
+**Correta:** c
+*Feedback:* "Escada é meio de acesso. Trabalho demorado pede plataforma, com guarda-corpo e bandeja de ferramentas."
+
+**5. A medida mais eficaz para risco de força de preensão elevada é:**
+a) Treinar a musculatura da mão · b) Reduzir a força exigida: cabo adequado, mola de retorno, ferramenta elétrica e peça fixada · c) Aumentar a espessura da luva · d) Trabalhar mais rápido para reduzir o tempo de exposição
+**Correta:** b
+*Feedback:* "Controle na fonte: menos força exigida. Luva grossa demais chega a piorar a pega."
+
+**6. Qual observação de campo indica risco ergonômico a ser registrado na AEP?**
+a) Trabalhador usando o carrinho disponível · b) Operador parado no mesmo posto por horas, sem possibilidade de variar a posição · c) Pausa de recuperação computada na jornada · d) Peça fixada em morsa para uso das duas mãos
+**Correta:** b
+*Feedback:* "Postura mantida sem alternância, com espera cobrada, é perigo de origem física e organizacional: entra na avaliação com foto e relato."
+
+---
+
+---
+
+# MÓDULO 3 — Riscos cognitivos e organizacionais
+**Base:** NR-17, itens 17.4 (organização do trabalho: normas de produção, modo operatório, exigência de tempo, ritmo, conteúdo das tarefas e aspectos cognitivos) e 17.5.2; NR-01, itens 1.5.3.2.1 e 1.5.3.3
+**Objetivo:** ao final, o trabalhador e a liderança reconhecem que carga mental, pressão por meta, falta de pausa, falta de autonomia e falta de clareza são riscos previstos em norma — e sabem qual medida pedir.
+**Carga:** 10:53 · 10 telas · quiz de 5 questões
+
+## Tela 3.1 — O risco que não aparece no exame · 1:10
+**Narração (voz):**
+"Até aqui falamos do que se vê: peso, postura, repetição. Agora vamos falar do que não se vê e quase ninguém mede — o risco cognitivo. É o esforço de perceber, decidir, lembrar e manter a atenção. Quem opera um painel com trinta variáveis faz isso. Quem confere nota fiscal faz isso. Quem atende público e ainda resolve problema de sistema faz isso. A carga mental não aparece no exame admissional, não aparece na foto do posto e não dói num lugar só — ela aparece como esquecimento, irritabilidade, erro bobo, dificuldade de concentração e cansaço que não passa no fim de semana. E aqui está o ponto: a norma dezessete manda considerar os aspectos cognitivos que possam comprometer a segurança e a saúde do trabalhador. Ou seja, isso não é 'estresse pessoal', é risco ocupacional que tem que entrar na avaliação do posto. Se o seu trabalho exige atenção o tempo todo e ninguém considera isso no dimensionamento, o problema está na organização — não na sua capacidade."
+
+**Imagem (IA):** operadora diante de painel com muitos indicadores, postura atenta, luz fria; ao lado, a mesma cena com a carga de indicadores reduzida e um segundo operador.
+**Animação:** os indicadores acendem em sequência e se acumulam na primeira cena; na segunda, o número cai e a expressão relaxa (sem exagero dramático).
+**Cena:** direita · texto em 0:31
+**Texto na tela:** "Carga mental é risco previsto na NR-17."
+**Acessibilidade:** os quatro sinais (esquecimento, irritabilidade, erro, cansaço) em texto.
+
+## Tela 3.2 — Sobrecarga de tarefas e pressão por meta · 1:16
+**Narração (voz):**
+"A sobrecarga tem duas caras. A primeira é quantidade: tarefa demais para o tempo disponível. A segunda, mais comum e mais silenciosa, é acúmulo de função: a pessoa que era operadora hoje também confere, também abastece, também treina o novato, porque saiu gente e ninguém repôs. Some a isso a pressão por meta — e repare que meta não é problema em si; o problema é a meta que sobe sem que o efetivo, o recurso ou o processo subam junto. Aí acontece o que todo mundo já viu: a pessoa pula etapa, deixa de checar, improvisa, e o quase-acidente passa a ser rotina. A norma trata isso como exigência de tempo e normas de produção, que são itens da organização do trabalho — e manda que todo sistema de avaliação de desempenho para efeito de remuneração considere as repercussões sobre a saúde. As medidas são de gestão: dimensionar o efetivo para a meta, distribuir tarefa com critério, definir prioridade quando não dá para fazer tudo, e registrar o que não foi possível fazer. 'Não deu' com dado é argumento técnico; 'não deu' calado é risco assumido por você."
+
+**Imagem (IA):** bancada com três pilhas de documentos e uma operadora só; à direita, a mesma bancada com as pilhas distribuídas entre três pessoas e um quadro de prioridades.
+**Animação:** as pilhas crescem na primeira cena; a barra de carga mental enche e depois estabiliza na cena corrigida.
+**Cena:** afasta · texto em 0:29
+**Texto na tela:** "Meta que sobe sem recurso é risco, não desafio."
+**Acessibilidade:** as duas caras da sobrecarga em texto.
+
+## Tela 3.3 — Falta de pausa: o turno sem respiro · 1:28
+**Narração (voz):**
+"Pausa é medida de controle, não benfeitoria — e a diferença é jurídica, não é de discurso. A norma manda adotar duas ou mais medidas de prevenção para o ritmo e a repetição: pausas computadas como tempo de trabalho efetivo, alternância de atividades, alteração da forma de execução ou da organização da tarefa, ou outra medida técnica. E, quando não é possível mudar a execução nem a organização, as pausas e a alternância passam a ser obrigatórias. Para a pausa valer, ela tem que ser usufruída fora do posto e não pode vir acompanhada de aumento da cadência — produzir mais antes para compensar não é pausa. Existe um detalhe que muda o resultado: pausa curta e frequente protege mais do que pausa longa e rara. Cinco minutos a cada hora recuperam mais do que trinta minutos no fim do turno, porque o corpo se recupera no intervalo entre esforços, não no fim do dia. E tem o padrão que a gente vê em todo lugar: quando a produção aperta, a primeira coisa cortada é a pausa. Só que ela não desaparece — ela vira dor nas costas, erro de leitura, discussão na linha e atestado. Se a pausa do seu setor é sempre a primeira a cair, isso precisa ser registrado: é supressão de medida de controle, e medida de controle suprimida é risco assumido pela empresa."
+
+**Imagem (IA):** linha de produção com relógio marcando pausa; operadora saindo para a área de descanso; ao lado, a mesma linha com a pausa suprimida e a operadora permanecendo no posto.
+**Animação:** o relógio vetorial marca intervalos curtos recorrentes; na cena corrigida o contador de pausas aparece; na errada, o contador fica zerado.
+**Cena:** esquerda · texto em 0:26
+**Texto na tela:** "Pausa curta e frequente protege mais."
+**Acessibilidade:** a regra da pausa computada na jornada em texto.
+**Nota de produção:** NR-17, item 17.4.3.1 (duas ou mais alternativas: pausas computadas como tempo de trabalho efetivo; alternância de atividades; alteração da forma de execução ou organização da tarefa; outras medidas técnicas), 17.4.3.1.1 (não sendo possível adotar "c" e "d", pausas e alternância são obrigatórias) e 17.4.3.2 (requisitos mínimos da pausa: sem aumento da cadência individual e fora do posto de trabalho). A saída para necessidades fisiológicas é assegurada independentemente das pausas (17.4.3.3, nos termos do item 24.9.8 da NR-24).
+
+## Tela 3.4 — Trabalho noturno e jornada · 1:14
+**Narração (voz):**
+"Trabalho noturno é um risco que a pessoa sente no corpo inteiro. O corpo humano tem um relógio biológico que não muda de escala: à noite, a temperatura cai, a atenção oscila, a digestão desacelera e o sono vem. Quem trabalha no turno da noite luta contra isso todos os dias — e a conta aparece como sono ruim durante o dia, irritabilidade, ganho de peso, pressão alta, mais erro nas horas de baixa do relógio, principalmente entre três e cinco da manhã. Jornada longa e hora extra frequente pioram tudo, porque tiram justamente o tempo de recuperação. As medidas são organizacionais: escala que respeite o descanso entre turnos, limite de hora extra, rodízio planejado, pausa maior nas horas críticas, ambiente bem iluminado à noite e escuro no descanso, e acompanhamento pelo PCMSO. E existe uma medida individual que muita empresa ignora: quem trabalha à noite precisa entrar no acompanhamento de saúde do PCMSO, com exame e orientação adequados. Não é frescura de quem 'não se acostumou' — é fisiologia."
+
+**Imagem (IA):** galpão à noite, luz artificial, operador no posto com relógio marcando 3h; ao lado, área de descanso com iluminação baixa e beliche.
+**Animação:** curva vetorial de atenção ao longo da madrugada desenha o vale entre 3 e 5 horas; marcador de pausa aparece nesse ponto.
+**Cena:** aproxima · texto em 0:30
+**Texto na tela:** "Entre 3 e 5 da manhã, o corpo está no fundo do poço."
+**Acessibilidade:** legenda; os efeitos descritos em texto.
+
+## Tela 3.5 — Monotonia: o trabalho que não usa a cabeça · 1:00
+**Narração (voz):**
+"Tem um risco que parece o contrário de tudo o que falamos: o trabalho fácil demais. Quando a tarefa é fragmentada ao extremo — a pessoa só encaixa uma peça, só aperta um botão, só cola uma etiqueta — o corpo repete e a cabeça desliga. Parece conforto, mas não é: monotonia reduz a atenção, e atenção reduzida em tarefa repetitiva é exatamente onde o erro acontece. A pessoa cansa mais rápido, perde noção do tempo, sente sonolência no meio do turno e, ao mesmo tempo, não tem nenhuma margem para decidir nada. A norma trata isso como conteúdo das tarefas. E a medida não é 'animar a equipe': é dar conteúdo — rotação entre tarefas diferentes, incluir conferência e registro na função, deixar a pessoa participar do ajuste do próprio posto. Trabalho que não usa a cabeça adoece tanto quanto trabalho que exige demais dela."
+
+**Imagem (IA):** operadora apertando o mesmo botão em esteira, olhar distante; à direita, a mesma linha com a operadora alternando entre conferência, ajuste e abastecimento.
+**Animação:** o gesto único se repete em loop; na cena corrigida, três tarefas diferentes se alternam num relógio vetorial.
+**Cena:** direita · texto em 0:26
+**Texto na tela:** "Trabalho sem conteúdo também adoece."
+**Acessibilidade:** os sinais da monotonia em texto.
+
+## Tela 3.6 — Falta de autonomia: quando você não pode decidir nada · 1:08
+**Narração (voz):**
+"Autonomia é poder decidir sobre o próprio trabalho: a ordem das tarefas, o momento de uma pausa curta, o ajuste do posto, o pedido de ajuda. Parece detalhe, mas é um dos fatores de risco mais estudados: a combinação de muita exigência com pouquíssimo controle é a que mais adoece. Repare na lógica — se a pessoa tem exigência alta e controle alto, ela dá conta e até cresce. Exigência alta com controle baixo é desgaste puro. E controle baixo aparece de formas muito concretas: não pode parar a linha, não pode chamar manutenção sem autorização, não pode sair do posto para ir ao banheiro sem avisar, não pode mudar a altura da bancada sem pedir. A medida é organizacional: dar margem de decisão documentada, criar canal direto com manutenção, permitir a pausa curta sem pedir licença, e incluir o trabalhador na mudança de layout e de processo. Quem executa sabe onde o processo trava — deixar essa informação sem uso é desperdício e risco."
+
+**Imagem (IA):** operadora com a mão no botão de parada da linha, olhando para o supervisor; à direita, a mesma operadora acionando o botão livremente enquanto a manutenção é chamada.
+**Animação:** o botão de parada recebe uma tarja de bloqueio na primeira cena e fica livre na segunda.
+**Cena:** afasta · texto em 0:29
+**Texto na tela:** "Exigência alta + controle baixo = desgaste."
+**Acessibilidade:** os exemplos de falta de controle em lista de texto.
+
+## Tela 3.7 — Clareza de função: quem responde pelo quê · 1:00
+**Narração (voz):**
+"Falta de clareza de função é quando ninguém sabe exatamente o que é seu, o que é do colega e o que é do chefe. Na prática aparece assim: a pessoa faz tarefa que não é dela 'porque sempre foi assim', responde por resultado sem ter autoridade para decidir, e descobre no dia do problema que a responsabilidade era dela e ninguém tinha avisado. Isso desgasta muito e é risco organizacional clássico. A norma entra pelo conteúdo das tarefas e pelos aspectos cognitivos: uma função mal definida obriga a pessoa a decidir o tempo todo o que ela deveria apenas executar, e cada uma dessas decisões consome atenção. As medidas são simples e baratas: descrição de função escrita e discutida com quem executa, definição de quem decide o quê, e um combinado claro sobre o que fazer quando surge tarefa fora do previsto. Descrição de função que fica no RH e nunca chega ao posto não serve para nada."
+
+**Imagem (IA):** quadro de funções na parede com dois nomes sobrepostos; operadora e colega apontando dúvida; à direita, descrição de função impressa na bancada com responsabilidades destacadas.
+**Animação:** os nomes sobrepostos se separam em blocos distintos na cena corrigida.
+**Cena:** esquerda · texto em 0:26
+**Texto na tela:** "Responsabilidade sem autoridade adoece."
+**Acessibilidade:** legenda; os três sinais em texto.
+
+## Tela 3.8 — Conflito de ordens: dois chefes, uma tarefa · 1:04
+**Narração (voz):**
+"Conflito de ordens é quando a mesma pessoa recebe comandos diferentes sobre a mesma tarefa: o supervisor manda acelerar, a qualidade manda refazer, o planejamento manda mudar a sequência. O trabalhador fica no meio, sem saber qual ordem vale — e, quando escolhe, erra com alguém. Esse é um dos desgastes mais rápidos que existem, porque não tem solução individual: por mais que a pessoa se esforce, ela sempre vai desagradar um dos lados. A norma trata disso dentro da organização do trabalho, e a medida é de estrutura: definir um responsável único por turno, um canal único de prioridade, e uma regra escrita sobre o que prevalece quando a ordem de produção conflita com a de segurança. E aqui vale o marco legal: a NR-01 trata do direito de recusa diante de risco grave e iminente — ou seja, quando a ordem manda fazer algo perigoso, a segurança prevalece e a recusa é legítima, não é insubordinação."
+
+**Imagem (IA):** operadora entre dois supervisores que apontam para lados opostos; ao lado, um único supervisor com quadro de prioridades definido.
+**Animação:** duas setas vetoriais opostas se chocam sobre a trabalhadora; na cena corrigida, uma única seta aponta a prioridade.
+**Cena:** aproxima · texto em 0:27
+**Texto na tela:** "Uma tarefa, uma ordem. Segurança prevalece."
+**Acessibilidade:** a regra de prevalência da segurança em texto.
+
+## Tela 3.9 — Como isso vira medida na prática · 1:11
+**Narração (voz):**
+"Agora o que interessa: como transformar esse papo em ação que a fiscalização reconhece e o trabalhador sente. Quatro exemplos de medida organizacional, do jeito que se escreve no plano de ação. Primeiro: 'reduzir a meta horária do setor de embalagem de cento e vinte para cem peças, com base na avaliação do posto, responsável gerência de produção, prazo sessenta dias'. Segundo: 'instituir pausa de cinco minutos a cada sessenta, computada na jornada, com registro em ponto'. Terceiro: 'definir responsável único por turno para priorização de tarefas, com regra escrita afixada'. Quarto: 'incluir os operadores na revisão do layout do setor antes da implantação'. Repare no padrão: o quê, com número quando possível, quem responde, quando fica pronto e como se verifica. Medida sem responsável e sem prazo não é medida, é intenção. E medida organizacional, quando bem escrita, é a mais barata de todas — porque muita vezes não custa equipamento, custa decisão."
+
+**Imagem (IA):** quadro de plano de ação na parede com quatro linhas preenchidas; técnica de segurança explicando a um gestor; trabalhador ao fundo confirmando com a cabeça.
+**Animação:** as quatro linhas se preenchem uma a uma com marcadores vetoriais (o quê, quem, quando, como verificar).
+**Cena:** direita · texto em 0:31
+**Texto na tela:** "O quê · quem · quando · como verificar"
+**Acessibilidade:** as quatro medidas de exemplo em texto.
+
+## Tela 3.10 — Fechamento: os quatro sinais · 1:00
+**Narração (voz):**
+"Fechando o módulo, quatro sinais para reconhecer risco organizacional no seu setor. Um: sobrecarga — tarefa demais, gente de menos, meta que sobe sozinha. Dois: falta de pausa — a pausa é sempre a primeira a cair e nunca volta. Três: falta de controle — você não pode parar, ajustar, chamar ajuda nem opinar. Quatro: falta de clareza — ninguém sabe bem quem responde pelo quê, e você recebe ordens contraditórias. Se algum desses quatro está presente, existe risco psicossocial de origem organizacional, e ele entra na avaliação e no plano de ação igual ao risco de peso e de postura. Nenhum desses quatro se resolve com o trabalhador 'se cuidando melhor'. Todos os quatro se resolvem com decisão de gestão — e o primeiro passo é registrar o que está acontecendo, com fato, data e nome do setor."
+
+**Imagem (IA):** quatro cartões sobre bancada (carga, relógio sem pausa, mão bloqueada, organograma confuso), com a técnica de segurança e o gestor analisando.
+**Animação:** os quatro cartões entram em sequência e recebem marca de verificação; cartela final com o convite ao registro.
+**Cena:** afasta · texto em 0:26
+**Texto na tela:** "Sobrecarga · sem pausa · sem controle · sem clareza"
+**Acessibilidade:** os quatro sinais em texto na cartela final.
+
+### Quiz do Módulo 3
+
+**1. A NR-17, ao tratar de organização do trabalho, manda considerar:**
+a) Apenas o mobiliário e os equipamentos · b) Normas de produção, modo operatório, exigência de tempo, ritmo, conteúdo das tarefas e aspectos cognitivos · c) Somente o peso movimentado no turno · d) Apenas o que o trabalhador relatar por escrito
+**Correta:** b
+*Feedback:* "O item 17.4 lista esses seis elementos. Carga mental e ritmo são risco ergonômico previsto em norma, não questão de perfil pessoal."
+
+**2. Sobre pausas em atividade repetitiva e trabalho em telas:**
+a) São benefício opcional · b) Podem ser compensadas com hora extra no fim do turno · c) São medida de controle, computadas na jornada, e a pausa curta e frequente protege mais · d) Só se aplicam a gestantes
+**Correta:** c
+*Feedback:* "A recuperação acontece no intervalo entre esforços. Cortar a pausa quando a produção aperta é suprimir medida de controle."
+
+**3. A combinação que mais adoece, segundo os fatores de risco organizacionais, é:**
+a) Exigência baixa com controle alto · b) Exigência alta com controle baixo · c) Exigência baixa com controle baixo · d) Exigência alta com controle alto
+**Correta:** b
+*Feedback:* "Muita exigência sem margem de decisão é desgaste puro. Dar autonomia documentada é medida de prevenção, não gentileza."
+
+**4. Trabalhador que recebe ordem do supervisor para acelerar e da qualidade para refazer deve:**
+a) Escolher a ordem de quem grita mais alto · b) Fazer as duas coisas ao mesmo tempo · c) Seguir a regra de prioridade definida pela empresa, prevalecendo a segurança quando houver risco grave e iminente · d) Parar de trabalhar até alguém decidir
+**Correta:** c
+*Feedback:* "Conflito de ordens se resolve com responsável único e regra escrita. A NR-01 trata do direito de recusa diante de risco grave e iminente."
+
+**5. Qual é uma medida organizacional escrita de forma verificável?**
+a) "Conscientizar a equipe sobre a importância das pausas" · b) "Reduzir a meta horária do setor de embalagem de 120 para 100 peças, responsável gerência de produção, prazo 60 dias" · c) "Melhorar o clima organizacional" · d) "Orientar os trabalhadores a se cuidarem melhor"
+**Correta:** b
+*Feedback:* "Medida com número, responsável, prazo e forma de verificação é o que sustenta o plano de ação. O resto é intenção."
+
+---
+
+---
+
+# MÓDULO 4 — Riscos psicossociais e saúde mental
+**Base:** NR-01, itens 1.5.3.2.1 (condições de trabalho nos termos da NR-17, incluindo fatores de risco psicossociais), 1.4.1.1 (regras de conduta, canal de denúncias com anonimato e capacitação a cada 12 meses) e 1.5.3.3; NR-17, itens 17.3.1 e 17.4; NR-05, item 5.7.2 "h"; Guia de Fatores de Riscos Psicossociais Relacionados ao Trabalho (MTE)
+**Objetivo:** ao final, o trabalhador identifica os fatores de risco psicossociais no próprio ambiente, reconhece sinais em si e no colega, sabe a quem recorrer e entende que isso é risco ocupacional, não fraqueza.
+**Carga:** 13:58 · 12 telas · quiz de 6 questões
+**Nota de produção:** a narração deste módulo deve ser revisada por profissional de saúde com registro (ver `certificado.md`, seção 3). O curso informa e encaminha; não diagnostica.
+
+## Tela 4.1 — O que são fatores de risco psicossociais · 1:10
+**Narração (voz):**
+"Risco psicossocial é o risco que nasce da forma como o trabalho é organizado e das relações que acontecem dentro dele. Não é o que a pessoa é; é o que o trabalho faz com ela. A lista é curta e reconhecível: carga e ritmo insustentáveis, jornada longa, falta de controle sobre o próprio trabalho, falta de clareza de função, reconhecimento inexistente, relações deterioradas, exposição a assédio e a violência, e insegurança sobre o futuro. Repare que nenhum item dessa lista mora dentro da cabeça do trabalhador — todos moram na organização. Por isso a lei mudou: a Portaria mil quatrocentos e dezenove, de dois mil e vinte e quatro, incluiu expressamente os fatores de risco psicossociais no gerenciamento de riscos ocupacionais, com vigência em vinte e seis de maio de dois mil e vinte e seis. E a leitura que o Ministério do Trabalho faz é que a avaliação preliminar de ergonomia, a AEP, é a via de identificação. Ou seja: isso entrou no inventário de riscos, com medida e prazo, igual ao ruído e ao peso."
+
+**Imagem (IA):** organograma simplificado de uma empresa com oito marcadores vetoriais sobre os pontos de risco (ritmo, jornada, controle, clareza, reconhecimento, relações, assédio, insegurança).
+**Animação:** os oito marcadores acendem em sequência; o contorno migra da pessoa para a estrutura da organização.
+**Cena:** esquerda · texto em 0:30
+**Texto na tela:** "O risco está na organização do trabalho, não na pessoa."
+**Acessibilidade:** os oito fatores em lista de texto.
+
+## Tela 4.2 — O que isso não é · 1:06
+**Narração (voz):**
+"Vamos tirar três equívocos do caminho. Primeiro: risco psicossocial não é frescura, nem falta de resiliência. Quem diz 'aqui todo mundo é estressado, é o perfil da equipe' está descrevendo um sintoma coletivo e chamando de personalidade. Quando oito pessoas do mesmo setor adoecem do mesmo jeito, a causa não está em oito cabeças — está no setor. Segundo: não é 'clima organizacional'. Clima é percepção; risco é perigo com medida de controle e prazo. Terceiro: não é assunto de RH apenas. É do gerenciamento de riscos, com o mesmo peso do risco químico e do risco de queda. E existe um detalhe que muda a conversa dentro da empresa: a norma exige que o empregador adote regras de conduta sobre assédio e violência, disponibilize canal de denúncias com garantia de anonimato e faça capacitação sobre o tema pelo menos a cada doze meses. Quem não tem isso não está só mal organizado — está fora da norma."
+
+**Imagem (IA):** três cartões com X sobre fundo neutro: "frescura", "clima", "só RH"; ao lado, um cartão com verificação: "gerenciamento de riscos".
+**Animação:** cada cartão errado vira de costas; o correto fica em destaque.
+**Cena:** aproxima · texto em 0:28
+**Texto na tela:** "Não é frescura. Não é clima. Não é só RH."
+**Acessibilidade:** legenda; os três equívocos em texto.
+
+## Tela 4.3 — Pressão psicológica e cobrança abusiva · 1:16
+**Narração (voz):**
+"Existe uma linha entre cobrança e pressão psicológica, e a linha não é o tom de voz: é o método. Cobrança saudável fala de meta, de prazo e de recurso. Pressão abusiva fala da pessoa: ameaça o emprego, humilha na frente da equipe, cria meta impossível de propósito, muda a regra depois do resultado, cobra resposta fora do horário, expõe erro individual em grupo. O efeito é sempre o mesmo: a pessoa perde a segurança de que o esforço leva a algum lugar, e passa a trabalhar com medo. Medo não aumenta produtividade; aumenta erro, aumenta esconder falha e aumenta adoecimento. E aqui vale um ponto que muita liderança desconhece: a norma não trata disso como questão de estilo de chefe. Com risco psicossocial no gerenciamento, cobrança abusiva é perigo identificado, e a medida de controle é de organização: meta factível e comunicada por escrito, feedback individual em local reservado, proibição de exposição pública de erro e regra clara de horário de contato. Se você vive isso, registre o fato, a data e a testemunha — não opinião sobre a pessoa."
+
+**Imagem (IA):** dois quadros lado a lado: supervisor apontando para gráfico de meta com a equipe (neutro) e supervisor apontando o dedo para um trabalhador na frente do grupo.
+**Animação:** uma linha vetorial separa os dois quadros, com a legenda "método, não tom de voz".
+**Cena:** direita · texto em 0:32
+**Texto na tela:** "Cobrança fala de meta. Abuso fala da pessoa."
+**Acessibilidade:** a lista de condutas abusivas em texto.
+
+## Tela 4.4 — Assédio moral: os sinais que caracterizam · 1:16
+**Narração (voz):**
+"Assédio moral não é uma discussão ruim. É a exposição repetida e prolongada a situações humilhantes no trabalho, com alguém em posição de poder ou com o grupo contra uma pessoa. O que caracteriza é o padrão: insistência, intenção de desestabilizar e prejuízo à dignidade. Na prática aparece assim: crítica em público de forma recorrente, isolamento da pessoa das tarefas e da informação, retirada de atribuições sem explicação, meta que só ela recebe, apelido e piada que não param, controle excessivo do tempo e do banheiro, e ameaça velada de demissão a cada erro. Repare no efeito: a pessoa começa a duvidar da própria competência. É exatamente isso que o assédio faz — ele transfere a culpa para a vítima. Se está acontecendo com você ou com um colega, três passos: registre o que aconteceu com data, hora, local e quem estava presente; guarde mensagens e documentos a que você tem acesso legal; e procure o canal de denúncia. A empresa é obrigada a ter regras de conduta e canal com anonimato. Denunciar assédio é direito, e retaliação a quem denuncia é proibida."
+
+**Imagem (IA):** quatro recortes: reunião com pessoa isolada na ponta da mesa, crachá retirado, mensagens no celular com expressão apreensiva, quadro de meta individual destacado.
+**Animação:** os quatro recortes entram em sequência com contorno vetorial; ao final, ícone de registro (prancheta + data) aparece.
+**Cena:** afasta · texto em 0:33
+**Texto na tela:** "Padrão repetido, não episódio isolado."
+**Acessibilidade:** os passos do registro em texto numerado.
+
+## Tela 4.5 — Assédio sexual e violência de terceiros · 1:20
+**Narração (voz):**
+"Assédio sexual é constrangimento com conotação sexual, por palavra, gesto ou contato, sem consentimento — e não depende de hierarquia: pode vir do colega, do chefe, do cliente, do fornecedor ou do paciente. A lei não pede prova de resistência; pede que o fato seja relatado. E aqui é importante ser direto: a vítima nunca é responsável pelo que aconteceu, independentemente de roupa, horário, local ou histórico. A empresa tem que ter canal com anonimato e um fluxo que não exponha a pessoa; a denúncia tem que ser apurada com sigilo, e a pessoa tem que ser protegida de retaliação e de novo contato com o agressor durante a apuração. Existe ainda outro tipo de violência que a norma alcança: a violência de terceiros. Quem atende público, em saúde, educação, transporte, segurança e atendimento ao cliente, sofre agressão verbal e física como parte do trabalho — e isso é risco ocupacional, não 'ossos do ofício'. Agressão sofrida no trabalho tem que ser registrada, investigada e gerar medida: layout, barreira física, botão de pânico, dupla de atendimento, treinamento de desescalada."
+
+**Imagem (IA):** três recortes: atendente atrás de balcão com cliente exaltado, profissional de saúde em corredor com paciente agressivo, botão de pânico sob a bancada; um quarto recorte com dupla de atendimento.
+**Animação:** cada recorte recebe medida de controle correspondente em overlay vetorial.
+**Cena:** esquerda · texto em 0:34
+**Texto na tela:** "Violência de terceiros também é risco ocupacional."
+**Acessibilidade:** legenda; os canais e direitos em texto.
+
+## Tela 4.6 — Jornadas exaustivas e desconexão · 1:09
+**Narração (voz):**
+"Jornada exaustiva não é só hora extra no papel; é o dia que não termina. É responder mensagem do grupo às dez da noite, é ser chamado no dia de descanso, é o turno de doze horas que vira quatorze, é a escala que muda sem aviso. O corpo precisa de tempo para recuperar — e recuperação interrompida não conta. Some a isso o trabalho noturno e a dupla jornada de quem ainda cuida da casa, e a conta não fecha: sono curto, alimentação irregular, irritabilidade, queda de atenção e mais erro nas horas finais do turno. As medidas são organizacionais: escala com antecedência, respeito ao intervalo entre turnos, limite efetivo de hora extra, regra escrita sobre contato fora do horário, e definição de quem pode ser acionado em emergência. Se o setor depende de alguém disponível vinte e quatro horas, isso é dimensionamento insuficiente — não é dedicação do empregado. Trabalhar doente ou exausto não é prova de compromisso: é risco para você e para quem está do seu lado."
+
+**Imagem (IA):** trabalhador em casa à noite respondendo mensagens de trabalho, celular iluminando o rosto; ao lado, o mesmo celular desligado e a família à mesa.
+**Animação:** as notificações se acumulam na primeira cena; na segunda, o ícone de "não perturbe" aparece.
+**Cena:** aproxima · texto em 0:30
+**Texto na tela:** "Recuperação interrompida não conta."
+**Acessibilidade:** as medidas organizacionais em texto.
+
+## Tela 4.7 — Burnout: o esgotamento que tem nome · 1:20
+**Narração (voz):**
+"Burnout, ou esgotamento profissional, tem três marcas: exaustão profunda que não melhora com descanso, distanciamento afetivo do trabalho — aquela sensação de fazer no automático, sem sentir nada — e queda de eficácia, quando a pessoa sente que não entrega mais nada, mesmo se esforçando. É um fenômeno ligado ao trabalho, reconhecido pela Organização Mundial da Saúde como fenômeno ocupacional, e aparece com mais força em ambientes de exigência alta, reconhecimento baixo e pouco controle. Preste atenção nisso: burnout não é 'preguiça' e não é 'falta de vontade'; é o resultado de desgaste prolongado sem recuperação. O curso não vai te diagnosticar — ninguém aqui faz isso, e é importante que fique claro: diagnóstico é ato de profissional de saúde. O que você pode fazer é reconhecer o padrão cedo — cansaço que não passa no fim de semana, cinismo com o trabalho, sensação de incompetência, insônia, uso de mais medicação que o habitual — e procurar ajuda pelo caminho certo: médico do trabalho, serviço de saúde da empresa, profissional de saúde de confiança. Quanto mais cedo, mais simples."
+
+**Imagem (IA):** trabalhador sentado no vestiário, olhar fixo, ombros caídos, sem dramatização; ao lado, o mesmo trabalhador conversando com profissional de saúde em sala reservada.
+**Animação:** três marcadores vetoriais aparecem (exaustão, distanciamento, queda de eficácia); o terceiro quadro traz o ícone de encaminhamento.
+**Cena:** direita · texto em 0:34
+**Texto na tela:** "Exaustão · distanciamento · queda de eficácia"
+**Acessibilidade:** os três sinais e o encaminhamento em texto.
+
+## Tela 4.8 — Ansiedade e depressão ligadas ao trabalho · 1:23
+**Narração (voz):**
+"Ansiedade e depressão são condições de saúde, e o trabalho pode ser parte da causa, parte do agravamento ou parte da solução. Sinais que merecem atenção: preocupação constante que atrapalha o sono, coração acelerado antes de entrar no turno, medo desproporcional de errar, evitação de tarefas que antes eram simples; do outro lado, tristeza persistente, perda de interesse, isolamento, alteração de apetite e de sono, sentimento de inutilidade. Repare que eu estou falando de sinais, não de diagnóstico — e essa diferença é o coração desta tela. Ninguém aqui, nem o colega, nem o supervisor, nem o técnico de segurança, está autorizado a dizer 'isso é depressão'. O que se faz é diferente e mais simples: observar a mudança em relação ao jeito habitual da pessoa, oferecer conversa sem julgamento, e encaminhar para quem tem competência — serviço de saúde, médico do trabalho, profissional de saúde, e o canal de acolhimento da empresa. E vale dizer com clareza: procurar ajuda não fragiliza ninguém profissionalmente. Adoecimento mental tem o mesmo peso de uma lesão de coluna, e a empresa tem obrigação de tratar os dois como risco ocupacional."
+
+**Imagem (IA):** corredor de vestiário com trabalhador sentado; ao lado, sala de escuta com dois assentos e porta aberta, sem plateia.
+**Animação:** linhas vetoriais mostram a passagem do ambiente de trabalho para a sala de escuta, com o ícone de sigilo.
+**Cena:** afasta · texto em 0:35
+**Texto na tela:** "Sinal se observa. Diagnóstico não se faz aqui."
+**Acessibilidade:** os sinais em lista de texto, separados em dois grupos.
+
+## Tela 4.9 — Como perceber sinais no colega · 1:13
+**Narração (voz):**
+"Perceber o colega não é vigiar. É reparar no que mudou: quem sempre conversava agora come sozinho; quem era pontual começou a atrasar; quem entregava bem passou a errar; quem era calmo está explosivo; a pessoa que sumiu do grupo; quem voltou de atestado e ninguém perguntou como está. Diante disso, o que funciona é curto e humano: chegar em particular, sem plateia, e fazer uma pergunta aberta e concreta — 'notei que você não tem almoçado com a gente, tá tudo bem?'. Escutar sem interromper, sem comparar com a própria história, sem minimizar. Não prometa sigilo absoluto, porque você não pode garantir: diga o que você vai fazer com aquela informação. E a parte mais importante: não tente resolver o que não é seu. Seu papel é acolher e encaminhar — serviço de saúde, médico do trabalho, canal de acolhimento. Se houver qualquer sinal de risco à vida, isso deixa de ser conversa de corredor e vira emergência: procure ajuda imediatamente, não deixe a pessoa sozinha e acione o serviço de emergência."
+
+**Imagem (IA):** dois trabalhadores conversando em área de descanso, postura aberta, sem outros ao redor; cartaz discreto ao fundo com ícone de acolhimento.
+**Animação:** a fala aparece em balão vetorial vazio (sem texto na imagem); ícone de encaminhamento surge ao final.
+**Cena:** esquerda · texto em 0:31
+**Texto na tela:** "Perguntar, escutar, encaminhar. Não diagnosticar."
+**Acessibilidade:** as perguntas de abordagem em texto.
+
+## Tela 4.10 — Sinais em você mesmo · 1:10
+**Narração (voz):**
+"É mais difícil olhar para si, então vamos por perguntas. Você dorme e acorda cansado? Você sente aperto ou medo no domingo à noite? Você deixou de fazer coisas que gostava? Você está mais irritado no trabalho do que no resto da vida? Você bebe ou toma remédio para conseguir dar conta do dia? Você tem faltado mais? Se você respondeu sim a duas ou mais, isso não é diagnóstico — é um sinal de que vale procurar ajuda. E aqui vão três coisas práticas. Primeira: use o canal de acolhimento ou procure o serviço de saúde; não é preciso estar no limite para isso valer. Segunda: registre o que está acontecendo no trabalho — qual tarefa, qual turno, qual situação — porque isso vira informação para a avaliação do posto. Terceira: se o seu setor tem o questionário de riscos psicossociais, responda com sinceridade; ele é anônimo e é o instrumento que transforma sofrimento em medida de prevenção. Ninguém precisa aguentar até quebrar para merecer cuidado."
+
+**Imagem (IA):** trabalhador em casa, sentado à mesa de manhã, olhando o celular com o despertador; ao lado, a mesma pessoa em consulta, com prontuário em branco na mesa.
+**Animação:** perguntas aparecem como marcadores vetoriais; ao final, três ícones: canal, registro, questionário.
+**Cena:** aproxima · texto em 0:31
+**Texto na tela:** "Duas respostas sim já bastam para procurar ajuda."
+**Acessibilidade:** as seis perguntas em lista de texto.
+
+## Tela 4.11 — Canais de denúncia e acolhimento · 1:21
+**Narração (voz):**
+"A empresa é obrigada a ter regras de conduta sobre assédio e violência e a disponibilizar canal de denúncias com garantia de anonimato — isso está na norma, no item um ponto quatro ponto um ponto um. O canal precisa funcionar assim: registro por escrito, com número de protocolo; apuração com sigilo e por pessoas treinadas; separação entre quem denuncia e quem é denunciado; proibição expressa de retaliação; e resposta para quem denunciou, mesmo que seja 'arquivado'. Canal que não dá retorno é pior do que não ter canal, porque destrói a confiança. Além do canal de denúncia, a empresa precisa de canal de acolhimento para sofrimento mental: serviço de saúde próprio ou contratado, médico do trabalho, profissional de saúde, programa de apoio ao empregado quando houver, e o SESMT e a CIPA como porta de entrada. E existe a rede pública: as unidades básicas de saúde e os Centros de Atenção Psicossocial, os CAPS, para atendimento em saúde mental pelo SUS. Para acolhimento imediato, vinte e quatro horas, o Centro de Valorização da Vida atende no número cento e oitenta e oito. Guarde esses caminhos: eles não são favores, são direito."
+
+**Imagem (IA):** quadro de avisos com três cartões: canal de denúncia, canal de acolhimento, rede pública; trabalhador fotografando o cartão com o celular.
+**Animação:** cada cartão recebe destaque vetorial; o ícone do telefone aparece no último.
+**Cena:** direita · texto em 0:34
+**Texto na tela:** "Canal de denúncia · acolhimento · CAPS · CVV 188"
+**Acessibilidade:** todos os canais em texto, com destaque para o 188.
+
+## Tela 4.12 — Fechamento: o que a empresa tem que ter · 1:08
+**Narração (voz):**
+"Fechando o módulo mais importante do curso, o que a empresa tem que ter — e que você pode cobrar com base em norma. Primeiro: os fatores psicossociais identificados e avaliados, dentro da AEP, com o resultado no inventário de riscos. Segundo: medidas de prevenção no plano de ação, com responsável e prazo — e medidas de organização do trabalho, não só 'palestra sobre bem-estar'. Terceiro: regras de conduta sobre assédio e violência, com canal anônimo funcionando de verdade. Quarto: capacitação sobre o tema pelo menos a cada doze meses. Quinto: escuta periódica da equipe, com devolutiva — pergunta-se, mostra-se o resultado e faz-se alguma coisa. Se algum desses cinco falta, existe uma lacuna documentável. E fica uma frase que resume o módulo inteiro: sofrimento no trabalho não é problema pessoal de quem sofre. É risco ocupacional — e risco ocupacional se gerencia, com método, registro e prazo."
+
+**Imagem (IA):** cinco cartões numerados sobre bancada, com ícones: inventário, plano de ação, canal, capacitação, escuta; técnica de segurança e gestor revisando.
+**Animação:** os cinco cartões recebem verificação um a um; cartela final com a frase-resumo.
+**Cena:** afasta · texto em 0:30
+**Texto na tela:** "5 itens: inventário · plano · canal · capacitação · escuta"
+**Acessibilidade:** os cinco itens em texto na cartela final.
+
+### Quiz do Módulo 4
+
+**1. Os fatores de risco psicossociais, depois da Portaria MTE nº 1.419/2024:**
+a) Continuam sem previsão normativa · b) Entraram expressamente no gerenciamento de riscos ocupacionais, com a AEP da NR-17 como via de identificação · c) Dependem apenas do perfil psicológico do trabalhador · d) Aplicam-se somente a empresas com mais de mil empregados
+**Correta:** b
+*Feedback:* "Vigência em 26/05/2026. Identificar perigo, avaliar risco, definir medida e acompanhar — o mesmo ciclo dos outros riscos."
+
+**2. Quando oito pessoas do mesmo setor adoecem do mesmo jeito, a leitura correta é:**
+a) O perfil da equipe é frágil · b) Falta resiliência individual · c) O risco está na organização do trabalho daquele setor · d) É coincidência
+**Correta:** c
+*Feedback:* "Sintoma coletivo no mesmo setor aponta para a organização do trabalho, não para oito personalidades."
+
+**3. O que caracteriza assédio moral é:**
+a) Uma discussão isolada por divergência técnica · b) Padrão repetido e prolongado de exposição a situações humilhantes, com prejuízo à dignidade · c) Feedback negativo em particular · d) Cobrança de meta comunicada por escrito
+**Correta:** b
+*Feedback:* "O que caracteriza é o padrão: insistência, intenção de desestabilizar e prejuízo à dignidade. Feedback reservado é gestão, não assédio."
+
+**4. Sobre o papel do colega diante de sinais de sofrimento mental:**
+a) Diagnosticar para orientar o tratamento · b) Aconselhar a pessoa a não comentar com ninguém · c) Acolher, escutar sem julgar e encaminhar ao serviço de saúde ou canal de acolhimento · d) Resolver o problema do posto sozinho
+**Correta:** c
+*Feedback:* "Diagnóstico é ato de profissional de saúde. Ao colega cabe acolher e encaminhar — e, havendo risco à vida, acionar ajuda imediatamente."
+
+**5. A norma exige que a empresa, sobre assédio e violência, tenha:**
+a) Apenas uma palestra anual · b) Regras de conduta e canal de denúncias com garantia de anonimato, com capacitação ao menos a cada 12 meses · c) Um e-mail do RH · d) Nada, se não houver CIPA
+**Correta:** b
+*Feedback:* "NR-01, item 1.4.1.1: regras de conduta, canal com anonimato e capacitação anual. Vale para toda empresa, com ou sem CIPA."
+
+**6. Diante de um relato de assédio, o fluxo correto inclui:**
+a) Confronto entre as partes na frente da equipe · b) Registro com protocolo, apuração com sigilo, proteção contra retaliação e retorno a quem denunciou · c) Arquivamento sem registro para preservar a empresa · d) Transferência da vítima como única medida
+**Correta:** b
+*Feedback:* "Canal que não dá retorno é pior do que não ter canal. Sigilo, afastamento do risco e resposta são partes do fluxo."
+
+---
+
+---
+
+# MÓDULO 5 — Avaliação Ergonômica Preliminar (AEP) na prática
+**Base:** NR-17, itens 17.3.1, 17.3.1.1 (abordagens qualitativas, semiquantitativas e quantitativas), 17.3.1.2.1 (registro da AEP), 17.3.2 (hipóteses de AET), 17.3.3 (etapas da AET), 17.3.5 e 17.3.6 (inventário e plano de ação), 17.3.7 (relatório por 20 anos) e 17.3.8 (trabalhadores ouvidos); NR-01, itens 1.5.3.3 e 1.5.5.1.1
+**Objetivo:** ao final, o trabalhador entende o que é a AEP, sabe o que a empresa precisa fazer, como participar da avaliação do próprio posto e quando o caso exige AET.
+**Carga:** 12:00 · 11 telas · quiz de 6 questões
+**Material de apoio:** `checklist-aep.md` (checklist de campo usado na prática do módulo 7)
+
+## Tela 5.1 — AEP não é papelada · 0:59
+**Narração (voz):**
+"AEP é a sigla de avaliação preliminar de ergonomia, e o nome já diz o que ela é: uma primeira olhada, feita com método, antes ou durante a operação do posto, para descobrir onde o trabalho exige do corpo e da cabeça mais do que deveria. Ela não é laudo, não é documento de gaveta e não é opinião de quem nunca ficou no posto. A norma aceita três níveis de profundidade: abordagem qualitativa, quando basta observar e conversar; semiquantitativa, quando se aplica uma ferramenta padronizada de triagem; e quantitativa, quando é preciso medir de fato. O que define o nível é o risco e o requisito legal — não o tamanho da empresa nem a pressa do setor. E existe um detalhe que separa AEP de relatório bonito: o resultado tem que virar ação. Se a avaliação apontou risco e nada mudou no posto, não houve avaliação — houve arquivo."
+
+**Imagem (IA):** técnica de segurança com checklist impresso ao lado de operadora no posto, apontando a bancada; ao lado, três ícones de profundidade (olho, régua, instrumento de medição).
+**Animação:** os três ícones entram em sequência conforme a narração.
+**Cena:** esquerda · texto em 0:25
+**Texto na tela:** "Qualitativa · semiquantitativa · quantitativa"
+**Acessibilidade:** os três níveis em texto.
+
+## Tela 5.2 — Quando a AEP é obrigatória · 1:10
+**Narração (voz):**
+"A AEP é exigida para as situações de trabalho que, pela natureza e pelo conteúdo da atividade, demandam adaptação às características psicofisiológicas do trabalhador. Na prática, isso alcança praticamente todo posto em que alguém passa o turno. E tem quatro gatilhos de revisão que a produção esquece — não são lista literal da norma, são a leitura de quando o posto mudou: posto novo, antes de começar a funcionar; mudança de tarefa ou de processo; máquina, ferramenta ou layout novo; e mudança na organização — meta nova, ritmo novo, efetivo reduzido, turno novo. Além disso, a avaliação precisa ser revista quando aparece adoecimento: muita gente com dor no mesmo setor é indicador de que a avaliação não pegou o que devia. E vale para escritório também: estação de trabalho, tela, mobiliário e organização entram igual. Se o seu setor mudou de processo, de meta ou de gente e ninguém olhou para a ergonomia, essa é uma lacuna que você pode apontar com o nome certo."
+
+**Imagem (IA):** quatro cartões com ícones: posto novo, processo alterado, máquina nova, meta alterada; ao lado, um calendário com marcação de revisão.
+**Animação:** cada cartão recebe marca de verificação conforme a narração; o calendário gira.
+**Cena:** aproxima · texto em 0:27
+**Texto na tela:** "Posto novo · processo · máquina · meta"
+**Acessibilidade:** os quatro gatilhos em texto.
+
+## Tela 5.3 — O que a AEP precisa responder · 1:08
+**Narração (voz):**
+"Uma AEP bem feita responde a cinco perguntas. Primeira: qual é a tarefa real — não a descrita no procedimento, a que acontece no turno, com as improvisações que todo mundo conhece. Segunda: quais perigos existem nessa tarefa — peso, postura, repetição, força, vibração, ritmo, carga mental, organização. Terceira: quem está exposto e por quanto tempo — porque risco de dez minutos por dia não é o mesmo de oito horas. Quarta: qual é o nível do risco, mesmo que de forma qualitativa: baixo, moderado ou alto. Quinta: o que fazer, com que prazo e quem responde. Repare que as três primeiras perguntas só têm resposta honesta com quem executa o trabalho do lado de quem avalia. É por isso que a norma exige que os empregados sejam ouvidos na AEP e na AET. Isso não é consulta formal de fim de processo: é fonte de dado. Sem a fala de quem faz, a avaliação descreve um posto que não existe."
+
+**Imagem (IA):** cinco marcadores vetoriais sobre a bancada, ligados a um formulário na prancheta; operadora apontando para uma das marcas.
+**Animação:** os cinco marcadores entram um a um; o último recebe contorno destacado.
+**Cena:** direita · texto em 0:30
+**Texto na tela:** "Tarefa real · perigos · expostos · nível · ação"
+**Acessibilidade:** as cinco perguntas em texto.
+
+## Tela 5.4 — Quem participa · 1:04
+**Narração (voz):**
+"Quem participa de uma AEP? Primeiro, quem executa a tarefa: é a fonte primária. Segundo, quem responde pela área — encarregado, supervisor —, porque explica o processo e assume o prazo da medida. Terceiro, a segurança do trabalho, que conduz o método. Quarto, a CIPA, quando existe, porque ela tem assento na identificação de perigos e no acompanhamento. E, quando o assunto é saúde mental, também o pessoal do PCMSO e o profissional de saúde. Ninguém precisa ser especialista para participar: o trabalhador contribui descrevendo o que faz e o que incomoda, mostrando o gesto, o peso, o tempo. Aliás, esse é o ponto — quem avalia precisa ouvir e depois mostrar o que anotou, para a pessoa confirmar ou corrigir. Avaliação que o trabalhador nunca viu o resultado não tem valor: se ele discorda do registro e a empresa não sabe, a medida nasce errada."
+
+**Imagem (IA):** quatro pessoas ao redor do posto: operadora, encarregado, técnica de segurança e cipeiro com crachá; prancheta compartilhada.
+**Animação:** cada pessoa é destacada com contorno vetorial conforme a narração; a prancheta gira para o grupo.
+**Cena:** afasta · texto em 0:29
+**Texto na tela:** "Quem faz · quem responde · quem conduz · quem fiscaliza"
+**Acessibilidade:** os quatro participantes em texto.
+
+## Tela 5.5 — A visita ao posto: como observar · 1:07
+**Narração (voz):**
+"Observar não é passar olhando. Vá no turno real, na condição real — não no dia da visita, com o setor arrumado e o processo rodando devagar. Chegue e fique tempo suficiente para ver um ciclo completo e a repetição dele. Olhe nesta ordem: a tarefa (o que a pessoa faz), o posto (altura, alcance, ferramenta), o ambiente (luz, ruído, calor, piso) e a organização (ritmo, pausa, meta, quem dá ordem). Depois olhe o corpo: onde ela se inclina, o que ela segura, qual articulação fica parada, onde ela apoia o peso. E faça três perguntas simples, sempre: 'o que mais incomoda nesse posto?', 'tem dia que dói? onde?' e 'o que você mudaria se pudesse?'. Grave a resposta ou anote na hora, com a palavra dela. Foto ajuda, mas foto sozinha mente: ela congela um instante e esconde a repetição. Por isso o registro tem que juntar imagem, medida e fala."
+
+**Imagem (IA):** técnica de segurança agachada observando a linha de perfil, cronômetro na mão; operadora olhando a bancada; câmera apoiada sobre a mesa.
+**Animação:** a sequência tarefa → posto → ambiente → organização → corpo aparece como camadas vetoriais sobre a cena.
+**Cena:** esquerda · texto em 0:30
+**Texto na tela:** "Tarefa · posto · ambiente · organização · corpo"
+**Acessibilidade:** as três perguntas obrigatórias em texto.
+
+## Tela 5.6 — As sete perguntas de campo · 1:08
+**Narração (voz):**
+"Para não sair do posto sem informação, sete perguntas. Um: qual é o ciclo e quanto dura, em segundos? Dois: quantas vezes por hora a pessoa repete o gesto principal? Três: qual peso máximo ela levanta e a que distância do corpo? Quatro: em que posição ela fica a maior parte do turno — em pé, sentado, agachado, com o braço no alto? Cinco: quais pausas existem e quais são efetivamente usadas? Seis: quem define o ritmo — a pessoa, a máquina, o sistema ou a meta? Sete: o que ela aponta como principal incômodo? Essas sete respostas cabem em uma página e vão direto para o checklist de AEP. Elas não exigem equipamento, não exigem laudo e não exigem curso de especialização para serem coletadas — exigem estar no posto, no turno certo, e escutar. É esse conjunto que dá base para decidir se o caso é simples ou se precisa de análise mais profunda."
+
+**Imagem (IA):** quadro com sete linhas de anotação manuscrita ilegível (sem texto na imagem), cronômetro, trena e prancheta na bancada.
+**Animação:** as sete linhas são preenchidas uma a uma por marcadores vetoriais.
+**Cena:** aproxima · texto em 0:29
+**Texto na tela:** "Ciclo · repetição · peso · posição · pausa · ritmo · incômodo"
+**Acessibilidade:** as sete perguntas em lista de texto.
+
+## Tela 5.7 — Quando o olho não basta · 1:09
+**Narração (voz):**
+"Tem situações em que observar e conversar não resolve, e aí a avaliação precisa medir. Três exemplos. Primeiro, quando há dúvida sobre força: a peça parece pesada, mas ninguém sabe quanto — daí se usa dinamômetro ou se estima com método. Segundo, quando o tempo de exposição é decisivo: vibração de ferramenta, ruído, calor, e aí se mede com instrumento calibrado, conforme a norma específica. Terceiro, quando o risco é de lesão por repetição e o ciclo é curto: aplica-se uma ferramenta padronizada de triagem, como as que avaliam postura, repetição e força no ciclo. E tem uma quarta situação, cada vez mais comum: sobrecarga mental e psicossocial — e aí o instrumento é a escuta estruturada, com questionário anônimo e análise dos dados, como o que acompanha este curso. Em todos esses casos, quem mede precisa saber o que está medindo e como interpretar. Medida mal feita é pior do que ausência de medida, porque gera documento com número errado."
+
+**Imagem (IA):** bancada com instrumentos: dinamômetro, medidor de ruído, trena, tablet com formulário; técnica de segurança anotando.
+**Animação:** cada instrumento é destacado com contorno vetorial e um marcador correspondente.
+**Cena:** direita · texto em 0:30
+**Texto na tela:** "Dúvida sobre força, exposição ou ciclo curto: medir."
+**Acessibilidade:** as quatro situações em texto.
+
+## Tela 5.8 — Registro: foto, medida e relato · 1:07
+**Narração (voz):**
+"O registro é o que sobrevive. Faça três coisas em cada posto avaliado. Foto: uma visão geral do posto, uma do detalhe do gesto ou da ferramenta, e uma da condição que você quer mostrar — sempre sem rosto identificável, e com autorização de uso de imagem quando for divulgar. Medida: altura da bancada, distância da peça, peso da carga, duração do ciclo, em centímetros, quilos e segundos, com o instrumento usado anotado. Relato: a frase do trabalhador, entre aspas, com data. Junte os três na mesma ficha e guarde com o nome do posto e a data da avaliação. Dois cuidados que evitam problema: anote também o que estava diferente naquele dia — turno, efetivo, produto —, porque avaliação fora da condição real não representa o posto; e numere as fichas, para que a próxima avaliação consiga comparar. AEP sem registro vira memória, e memória não sustenta prazo nem auditoria."
+
+**Imagem (IA):** mesa com três fotos impressas do posto, ficha de anotação e trena; caneta e clipe.
+**Animação:** as três camadas (foto, medida, relato) se empilham formando uma ficha única.
+**Cena:** afasta · texto em 0:28
+**Texto na tela:** "Foto + medida + relato, na mesma ficha."
+**Acessibilidade:** os três componentes e os dois cuidados em texto.
+
+## Tela 5.9 — Da AEP ao plano de ação · 1:04
+**Narração (voz):**
+"Terminada a avaliação, o resultado tem dois destinos. Primeiro, o inventário de riscos, dentro do gerenciamento de riscos da NR-01: o perigo entra descrito, com a fonte e o grupo exposto. Segundo, o plano de ação — e aqui é onde a coisa funciona ou morre. Cada medida precisa sair escrita com quatro elementos: o que será feito, quem responde, em quanto tempo e como se verifica que funcionou. E a medida deve seguir a hierarquia: primeiro eliminar o esforço, depois usar recurso mecânico, depois ajustar o posto, depois reorganizar o trabalho, e só no fim treinar comportamento. Se a única medida do plano é 'orientar os trabalhadores', você não tem plano, tem aviso. Uma última coisa: as medidas precisam ser acompanhadas. Prazo vencido sem execução é achado de auditoria — e é pior do que não ter posto prazo, porque demonstra que a empresa sabia do risco e não agiu."
+
+**Imagem (IA):** quadro de plano de ação com quatro colunas preenchidas; técnica de segurança e gestor revisando juntos; trabalhador do posto observando.
+**Animação:** as quatro colunas se preenchem; a hierarquia aparece como escada vetorial ao lado.
+**Cena:** esquerda · texto em 0:28
+**Texto na tela:** "O quê · quem · quando · como verificar"
+**Acessibilidade:** a hierarquia das medidas em texto.
+
+## Tela 5.10 — Quando vira AET · 1:51
+**Narração (voz):**
+"Quando a AEP não basta, entra a análise de ergonomia do trabalho, a AET. E a norma não deixa isso no bom senso: ela lista quatro situações que obrigam a análise. Primeira: quando se observa a necessidade de uma avaliação mais aprofundada daquela situação. Segunda: quando as ações já adotadas se mostram inadequadas ou insuficientes. Terceira: quando o acompanhamento de saúde dos trabalhadores sugere a análise, nos termos do PCMSO e da alínea c do item um ponto cinco ponto cinco ponto um ponto um da NR-01. Quarta: quando a análise de acidente ou de doença relacionada ao trabalho indica causa nas condições de trabalho, nos termos do PGR. E a AET tem seis etapas: analisar a demanda e, quando for o caso, reformular o problema; analisar o funcionamento da organização, dos processos, das situações e da atividade; descrever e justificar os métodos, técnicas e ferramentas escolhidos; estabelecer o diagnóstico; fazer as recomendações; e restituir os resultados, validando e, quando necessário, revendo as intervenções, com a participação dos trabalhadores. Repare: a norma não impõe método único — exige que a escolha seja justificada. O relatório da AET fica à disposição na empresa por vinte anos. Vinte anos, repare no prazo: é o quanto a norma considera esse documento sério. E a regra que vale nos dois casos: AEP e AET não substituem o PGR, nem o PCMSO, nem a avaliação médica de quem adoeceu. Cada um tem seu papel."
+
+**Imagem (IA):** prancheta (AEP) e pasta grossa (AET) sobre a mesa; ao lado, profissional observando uma atividade complexa em painel de controle.
+**Animação:** a pasta da AET se abre com marcadores vetoriais (observação, variabilidade, escuta, medição); selo de 20 anos aparece.
+**Cena:** aproxima · texto em 0:29
+**Texto na tela:** "AEP não resolveu? AET, com profissional habilitado."
+**Acessibilidade:** as quatro situações e as seis etapas em texto.
+**Nota de produção:** NR-17, item 17.3.2, redação oficial: "A organização deve realizar Análise Ergonômica do Trabalho - AET da situação de trabalho quando: a) observada a necessidade de uma avaliação mais aprofundada da situação; b) identificadas inadequações ou insuficiência das ações adotadas; c) sugerida pelo acompanhamento de saúde dos trabalhadores, nos termos do Programa de Controle Médico de Saúde Ocupacional - PCMSO e da alínea \"c\" do subitem 1.5.5.1.1 da NR-01; ou d) indicada causa relacionada às condições de trabalho na análise de acidentes e doenças relacionadas ao trabalho, nos termos do Programa de Gerenciamento de Riscos - PGR." Etapas: 17.3.3, alíneas "a" a "f". Guarda do relatório: 17.3.7 (20 anos). Nuance para o revisor: ME, EPP de graus de risco 1 e 2 e MEI não são obrigados a elaborar AET (17.3.4), mas a ME/EPP de graus 1 e 2 deve realizá-la nas hipóteses "c" e "d" (17.3.4.1) — a narração fala da regra geral.
+
+## Tela 5.11 — Fechamento: o que você pode cobrar · 1:09
+**Narração (voz):**
+"Fechando o módulo, cinco coisas que qualquer trabalhador pode cobrar, com base em norma. Um: que o posto dele seja avaliado antes de começar a operar e quando algo mudar. Dois: ser ouvido nessa avaliação — e ouvir aqui é conversa durante o processo, não reunião de cinco minutos no fim. Três: que as medidas apontadas tenham responsável e prazo. Quatro: que as medidas sejam de verdade — carrinho, altura, posição, ritmo, pausa — e não apenas palestra e alongamento. Cinco: que, havendo dor que se repete, o caso seja investigado no posto, e não tratado como problema pessoal. Se alguma dessas cinco não acontece, o caminho é registrar por escrito, levar à CIPA e ao SESMT, e pedir resposta. Você não precisa saber o nome técnico de nada disso para cobrar — precisa descrever o que acontece no seu posto. É isso que a norma chama de participação do trabalhador, e ela não é favor: é requisito."
+
+**Imagem (IA):** cinco cartões sobre a bancada com ícones: avaliação, escuta, prazo, medida, investigação; operadora apontando o próprio posto.
+**Animação:** os cinco cartões recebem verificação em sequência; cartela final com a frase-resumo.
+**Cena:** direita · texto em 0:29
+**Texto na tela:** "Avaliar · ouvir · prazo · medida real · investigar a dor"
+**Acessibilidade:** os cinco itens em texto na cartela final.
+
+### Quiz do Módulo 5
+
+**1. A AEP, segundo a NR-17, pode ser realizada por:**
+a) Apenas medição instrumental completa · b) Abordagens qualitativas, semiquantitativas ou quantitativas, conforme o risco e o requisito legal · c) Somente por auditoria externa · d) Apenas quando há acidente
+**Correta:** b
+*Feedback:* "O item 17.3.1.1 permite os três níveis. O que define a profundidade é o risco, não a pressa do setor."
+
+**2. Quanto à participação dos trabalhadores na avaliação ergonômica:**
+a) É dispensável se houver checklist · b) Basta a opinião do supervisor · c) A norma exige que os empregados sejam ouvidos na AEP e na AET · d) Só acontece por solicitação do sindicato
+**Correta:** c
+*Feedback:* "Item 17.3.8. Quem executa a tarefa é fonte primária de dado, não ouvinte de apresentação."
+
+**3. A ordem correta das medidas de controle é:**
+a) Treinar comportamento, ajustar posto, recurso mecânico · b) Eliminar o esforço, recurso mecânico, ajustar o posto, reorganizar o trabalho, e por último comportamento · c) EPI, palestra e ginástica laboral · d) Rodízio como única medida
+**Correta:** b
+*Feedback:* "Comportamento é a última camada. Plano cuja única medida é 'orientar trabalhadores' não é plano."
+
+**4. Uma medida de plano de ação está completa quando tem:**
+a) Apenas a descrição técnica · b) O que será feito, quem responde, prazo e forma de verificação · c) A assinatura do gerente · d) O custo estimado
+**Correta:** b
+*Feedback:* "Sem responsável, prazo e verificação, é intenção registrada — e prazo vencido sem execução é achado de auditoria."
+
+**5. A AET é indicada quando:**
+a) Sempre, em qualquer posto · b) Apenas em empresas com mais de 500 empregados · c) Há necessidade de avaliação mais aprofundada, as ações adotadas se mostram inadequadas ou insuficientes, o acompanhamento de saúde sugere a análise ou a análise de acidente ou doença indica causa nas condições de trabalho · d) O trabalhador pede por escrito
+**Correta:** c
+*Feedback:* "As quatro hipóteses do item 17.3.2. A AET é de uma situação específica, não de calendário — e o relatório fica à disposição por 20 anos (17.3.7)."
+
+**6. Qual destas observações de campo deve gerar registro na AEP?**
+a) Trabalhador usando o recurso mecânico disponível · b) Pausa computada na jornada e usufruída · c) Operador que repete o mesmo gesto em ciclo de 8 segundos, por 8 horas, sem alternância · d) Bancada ajustada à altura do trabalhador
+**Correta:** c
+*Feedback:* "Ciclo curto repetido sem alternância é perigo típico: entra com medida de ciclo, frequência e pausa."
+
+---
+
+---
+
+# MÓDULO 6 — Medidas de controle e prevenção
+**Base:** NR-01, itens 1.5.5 (medidas de prevenção priorizadas na fonte), 1.5.7 (plano de ação) e 1.5.3.3; NR-17, itens 17.3.6 (plano de ação), 17.4.2 e 17.4.3 (medidas de prevenção), 17.4.3.1 e 17.4.3.2 (pausas) e 17.8 (condições ambientais)
+**Objetivo:** ao final, o trabalhador e a liderança sabem escolher a medida certa para cada risco, na ordem correta — e reconhecem o que é controle e o que é apenas paliativo.
+**Carga:** 10:24 · 9 telas · quiz de 5 questões
+
+## Tela 6.1 — A hierarquia de controle: por que a ordem importa · 1:19
+**Narração (voz):**
+"Existe uma ordem para escolher medida de prevenção, e ela não é invenção de consultor: a norma de gerenciamento de riscos manda priorizar a atuação na fonte do perigo. Traduzindo para a ergonomia, a fila é esta. Primeiro, eliminar o esforço: a peça chega na altura certa, o peso não precisa ser levantado, a tarefa deixa de existir do jeito que existia. Segundo, substituir o esforço humano por recurso mecânico: carrinho, talha, mesa elevatória, esteira, braço articulado. Terceiro, ajustar o posto: altura, alcance, ferramenta, apoio. Quarto, reorganizar o trabalho: rodízio, pausa, ritmo, dimensionamento. E, por último, a camada mais frágil: treinar comportamento e usar EPI. Não é que treinamento não sirva — ele é necessário em todas as etapas. O problema é quando ele é a única medida: aí a empresa transferiu para o corpo do trabalhador a responsabilidade por um posto mal projetado. Medida de comportamento falha porque depende de alguém lembrar. Medida de engenharia funciona porque não depende de ninguém."
+
+**Imagem (IA):** escada de cinco degraus vetoriais com ícones: peça já na altura (eliminação), carrinho (mecânico), bancada ajustada (posto), revezamento (organização), pessoa com EPI (comportamento).
+**Animação:** os degraus acendem de cima para baixo; o último degrau recebe uma marca de atenção.
+**Cena:** afasta · texto em 0:33
+**Texto na tela:** "Eliminar · mecanizar · ajustar · reorganizar · comportamento"
+**Acessibilidade:** os cinco níveis em texto, com a ordem numerada.
+
+## Tela 6.2 — Eliminar e substituir: a medida que ninguém pede · 1:07
+**Narração (voz):**
+"A medida mais eficaz é a que ninguém pede, porque ninguém percebe: eliminar o esforço. Em vez de ensinar a levantar a caixa, o processo passa a entregar a caixa na altura da cintura. Em vez de treinar o soldador a não se retorcer, a peça vai para um posicionador que gira. Em vez de pedir cuidado ao subir a escada com peso, o material sobe por elevador. Às vezes a eliminação é de outra natureza: dois fardos de vinte quilos viram um de dez, a embalagem muda de tamanho, o componente passa a vir montado, a peça pesada ganha alça. Repare no efeito: essas mudanças não dependem de disciplina de ninguém, duram anos e não se perdem na troca de turno. Elas custam projeto, conversa com engenharia e, às vezes, mudança de fornecedor — custam decisão, não heroísmo. Quando o risco é alto, é aqui que a empresa tem que começar. E a pergunta de campo é simples: esse peso precisa ser levantado, ou ele pode chegar de outro jeito?"
+
+**Imagem (IA):** duas cenas de recebimento de material: trabalhador erguendo caixa do piso; à direita, esteira de roletes entregando a mesma caixa na altura da cintura.
+**Animação:** a caixa desce do piso na primeira cena e sobe para a altura de trabalho na segunda; seta vetorial marca o trajeto eliminado.
+**Cena:** esquerda · texto em 0:29
+**Texto na tela:** "Esse peso precisa ser levantado?"
+**Acessibilidade:** os exemplos de eliminação em texto.
+
+## Tela 6.3 — Recurso mecânico: o carrinho parado no almoxarifado · 1:06
+**Narração (voz):**
+"Segundo degrau: substituir o esforço humano por equipamento. E aqui aparece um dos desperdícios mais comuns da indústria brasileira — o equipamento que existe e não é usado. O carrinho está no almoxarifado, a talha está instalada, a mesa elevatória funciona, mas o material continua sendo carregado na mão. Por quê? Quatro motivos que se repetem: o equipamento está longe e ninguém quer perder tempo buscando; o caminho tem desnível, porta estreita ou piso ruim; a talha é lenta e a meta é por hora; ou simplesmente ninguém foi treinado no uso e o equipamento virou 'coisa do almoxarifado'. Repare que nenhum desses quatro motivos é preguiça do trabalhador — todos são falhas de projeto ou de gestão. A medida, nesses casos, não é comprar outro equipamento: é posicionar o que existe onde é usado, corrigir o percurso, ajustar a lógica de meta e treinar com registro. Recurso mecânico parado é investimento perdido e risco mantido."
+
+**Imagem (IA):** galpão com carrinho e talha disponíveis ao fundo, trabalhador carregando caixa na mão; à direita, o carrinho posicionado ao lado da bancada em uso.
+**Animação:** o carrinho sai do canto e vem para o posto; uma linha vetorial mostra a distância percorrida caindo.
+**Cena:** aproxima · texto em 0:28
+**Texto na tela:** "Equipamento que existe e não é usado é risco mantido."
+**Acessibilidade:** os quatro motivos em lista de texto.
+
+## Tela 6.4 — Ajustar o posto: altura, alcance, ferramenta · 1:13
+**Narração (voz):**
+"Terceiro degrau: ajustar o posto. É a medida mais barata e a que mais rápido muda o dia de quem trabalha. Altura: trabalho fino pede superfície perto do cotovelo; trabalho com força pede um pouco abaixo; trabalho em pé pede bancada mais alta e apoio para um pé. Alcance: a peça fica na frente, dentro do antebraço; o que se usa o tempo todo fica na zona de conforto; o que é raro pode ficar longe. Ferramenta: cabo do tamanho da mão, mola de retorno, ferramenta elétrica no lugar da manual, peça fixada em morsa para liberar as duas mãos. Ajuste do assento: altura, encosto na lombar, apoio de pés. Iluminação no ponto da tarefa, sem ofuscamento nem sombra da própria mão. E uma regra prática que resolve muita discussão: se a pessoa precisa se inclinar, esticar o braço ou levantar o ombro para alcançar, o problema é do posto, e a solução é altura — não postura. Ajuste de posto é medida de engenharia: vale por turno inteiro, todos os dias."
+
+**Imagem (IA):** bancada com cotas vetoriais de altura e alcance; ao lado, três ferramentas de cabo diferente e peça presa em morsa; apoio de pés sob a bancada.
+**Animação:** as cotas aparecem sobre a bancada; a zona de alcance é desenhada em arco; a ferramenta adequada recebe verificação.
+**Cena:** direita · texto em 0:31
+**Texto na tela:** "Se precisa se inclinar ou esticar, o problema é do posto."
+**Acessibilidade:** os cinco ajustes (altura, alcance, ferramenta, assento, luz) em texto.
+
+## Tela 6.5 — Rodízio: revezar para descansar o mesmo músculo · 1:11
+**Narração (voz):**
+"Quarto degrau: reorganizar o trabalho. E a primeira medida dessa família é o rodízio — trocar de tarefa para que grupos musculares diferentes trabalhem e descansem alternadamente. O princípio é simples: quem reveza entre tarefas que usam ombro e tarefas que usam perna cansa menos do que quem repete o mesmo gesto seis horas. Mas atenção, porque rodízio improvisado engana: revezar entre dois postos ruins não elimina risco, só distribui a sobrecarga e amplia o número de pessoas adoecidas. Rodízio bom tem três características. Primeiro, alterna grupos musculares e tipos de esforço, não só posições na esteira. Segundo, tem período definido e registrado, para não virar 'cada um faz o que dá'. Terceiro, é acompanhado: se a pessoa chega ao segundo posto já com dor, o rodízio está mal desenhado. E existe uma regra que a liderança costuma esquecer: rodízio exige capacitação em todas as tarefas do ciclo. Sem isso, a medida vira improviso e aumenta o risco de erro."
+
+**Imagem (IA):** três postos em linha com trabalhadores trocando de posição, relógio de parede marcando o intervalo; setas vetoriais circulares entre os postos.
+**Animação:** as setas giram mostrando a troca; um quadro de rodízio aparece na parede (sem texto legível).
+**Cena:** afasta · texto em 0:31
+**Texto na tela:** "Reveze grupos musculares, não só lugares."
+**Acessibilidade:** as três características do bom rodízio em texto.
+
+## Tela 6.6 — Pausa ativa: o que a pausa resolve e o que não resolve · 1:20
+**Narração (voz):**
+"Pausa é medida de controle; alongamento é complemento. Essa diferença vale dinheiro e vale saúde. A pausa é o tempo de recuperação previsto na jornada, usufruído fora do posto e sem aumento de cadência — cinco minutos a cada hora é referência prática de projeto, não número que a norma fixe. Ela protege porque o corpo se recupera no intervalo entre esforços, e a norma exige pausa e alternância quando não é possível mudar a forma de execução nem a organização da tarefa. A pausa ativa é a versão em que a pessoa se movimenta nesse intervalo: levanta, caminha, alonga, olha longe. Funciona melhor do que ficar sentado no celular, porque a circulação e a vista também precisam de mudança. O alongamento, por sua vez, alivia tensão, melhora mobilidade e ajuda a percepção do próprio corpo — mas ele não reduz a exposição ao risco: se a bancada é baixa, alongar não sobe a bancada. E existe uma armadilha: usar exercício para 'compensar' carga excessiva. Academia no fim do turno não desfaz oito horas de esforço acima do limite. O corpo não é conta bancária: não se compensa exposição com exercício."
+
+**Imagem (IA):** linha de produção parada por cinco minutos com trabalhadores em pé se movimentando na área de descanso; ao lado, pessoa sentada no celular no mesmo intervalo.
+**Animação:** o relógio vetorial marca o intervalo; a cena ativa recebe destaque e a sedentária, marca neutra.
+**Cena:** esquerda · texto em 0:32
+**Texto na tela:** "Pausa é controle. Alongamento é complemento."
+**Acessibilidade:** a diferença entre pausa e alongamento em texto.
+
+## Tela 6.7 — Ginástica laboral: paliativo, não controle · 1:15
+**Narração (voz):**
+"Chegamos ao ponto que mais gera confusão na prática. Ginástica laboral é uma prática útil: melhora disposição, reduz tensão muscular, ajuda no convívio da equipe e tem efeito positivo na percepção de cansaço. Mas ela é paliativo, e paliativo tem lugar certo. Paliativo alivia o sintoma; ele não remove a causa. Se a dor vem de uma bancada baixa, de um ciclo de oito segundos ou de uma meta impossível, dez minutos de alongamento no início do turno não mudam nada disso — apenas ajudam a pessoa a suportar mais um dia. E aí aparece o problema ético: quando a ginástica é a única medida do plano de ação, a empresa está usando o corpo do trabalhador para compensar o posto que não corrigiu. Dois cuidados práticos. Primeiro: ginástica não pode ser obrigatória nem constrangedora, e não pode ocupar o tempo da pausa — ela é adicional. Segundo: se ela existe, precisa de profissional habilitado, avaliação prévia e registro. Se o seu plano de ação tem só ginástica e palestra, o plano está incompleto — e isso é apontável."
+
+**Imagem (IA):** grupo de trabalhadores em alongamento orientado no início do turno; ao lado, a mesma bancada com cota de altura errada destacada em vermelho.
+**Animação:** a cena do alongamento fica em plano secundário; a cota vermelha da bancada se destaca, com a legenda "a causa continua aqui".
+**Cena:** aproxima · texto em 0:32
+**Texto na tela:** "Paliativo alivia o sintoma. Não remove a causa."
+**Acessibilidade:** os dois cuidados em texto.
+
+## Tela 6.8 — Como a liderança deve agir · 1:19
+**Narração (voz):**
+"Toda medida deste módulo depende de uma decisão que não é do trabalhador: é da liderança. Então vamos ser concretos, com cinco comportamentos que separam chefe de gestor de risco. Primeiro: garantir a pausa — e não cortá-la quando a produção aperta. Se a pausa é a primeira coisa a cair, ela nunca foi medida de controle, foi concessão. Segundo: manter o recurso funcionando — carrinho disponível, talha operante, ferramenta adequada, e nada disso trancado no almoxarifado. Terceiro: dar retorno a todo relato de dor ou de risco, mesmo quando a resposta é 'não é possível agora, e o prazo é tal'. Relato sem resposta encerra o canal de informação da empresa. Quarto: dimensionar antes de cobrar — efetivo e meta andam juntos, e meta que sobe sem recurso é decisão de risco, não de gestão. Quinto: reconhecer quem para a linha por segurança, em vez de punir. Enquanto parar for visto como fraqueza, o quase-acidente vai continuar sendo escondido. Liderança em ergonomia não é discurso de SIPAT: é decisão repetida todo dia, na hora em que a produção aperta."
+
+**Imagem (IA):** supervisora em pé ao lado da linha, conversando com operadora que aponta a bancada; quadro de pausas na parede; carrinho ao lado do posto.
+**Animação:** cinco ícones vetoriais entram em sequência (pausa, recurso, retorno, dimensionamento, reconhecimento).
+**Cena:** direita · texto em 0:34
+**Texto na tela:** "Pausa · recurso · retorno · dimensionar · reconhecer"
+**Acessibilidade:** os cinco comportamentos em texto.
+
+## Tela 6.9 — Fechamento: escolher a medida certa · 1:10
+**Narração (voz):**
+"Fechando o módulo, um resumo que serve de régua para qualquer discussão de plano de ação. Risco de peso: eliminar o levantamento ou mecanizar; se não der, dividir a carga e ajustar a altura. Risco de postura forçada: mudar a altura ou usar apoio — postura não se corrige com consciência. Risco de repetição: reduzir força, fixar a peça, alternar tarefa e prever pausa. Risco de ritmo e sobrecarga: mexer em meta, efetivo e velocidade — não em treinamento. Risco de carga mental e psicossocial: clareza de papel, autonomia, pausa, canal de escuta e dimensionamento. Em todos os casos, a pergunta final é a mesma: essa medida depende de alguém lembrar de fazer, ou ela funciona sozinha? Se depende de memória e boa vontade, ela é a última da fila — e provavelmente não é suficiente. Ergonomia que funciona é decisão de engenharia e de gestão, tomada uma vez, que protege todo mundo, todo dia."
+
+**Imagem (IA):** quadro-resumo com cinco linhas de risco e ícones de medida correspondentes; técnica de segurança e gestor revisando; trabalhador ao fundo em posto ajustado.
+**Animação:** as cinco linhas recebem marca de verificação em sequência; cartela final com a pergunta-régua.
+**Cena:** afasta · texto em 0:30
+**Texto na tela:** "A medida funciona sozinha ou depende de alguém lembrar?"
+**Acessibilidade:** o resumo por tipo de risco em texto.
+
+### Quiz do Módulo 6
+
+**1. A ordem correta da hierarquia de controle em ergonomia é:**
+a) Treinamento, EPI, ajuste do posto · b) Eliminar o esforço, mecanizar, ajustar o posto, reorganizar o trabalho e, por último, comportamento e EPI · c) Rodízio, ginástica laboral e palestra · d) Medir, punir e treinar
+**Correta:** b
+*Feedback:* "Prioriza-se a atuação na fonte. Treinamento é necessário, mas é a camada mais frágil quando usada sozinha."
+
+**2. O carrinho existe no almoxarifado, mas o material continua sendo carregado na mão. A causa mais provável é:**
+a) Preguiça do trabalhador · b) Falha de projeto e gestão: equipamento longe, percurso ruim, meta incompatível ou falta de treinamento no uso · c) Excesso de EPI · d) Falta de CIPA
+**Correta:** b
+*Feedback:* "Recurso mecânico parado é investimento perdido e risco mantido. A correção é logística e de processo."
+
+**3. Sobre rodízio de tarefas, é correto afirmar:**
+a) Revezar entre dois postos ruins elimina o risco · b) Deve alternar grupos musculares e tipos de esforço, com período definido, capacitação em todas as tarefas e acompanhamento · c) Dispensa registro · d) Substitui a necessidade de pausa
+**Correta:** b
+*Feedback:* "Rodízio improvisado só distribui a sobrecarga. Sem capacitação em todas as tarefas, vira aumento de erro."
+
+**4. A ginástica laboral, no plano de ação, deve ser tratada como:**
+a) Medida de controle principal · b) Substituta da correção do posto · c) Paliativo complementar: alivia sintoma, não remove a causa, e não pode ocupar o tempo da pausa · d) Obrigatória para todos os trabalhadores
+**Correta:** c
+*Feedback:* "Paliativo tem lugar, mas plano cuja única medida é ginástica e palestra está incompleto — e é apontável."
+
+**5. Qual comportamento de liderança sustenta as medidas de controle?**
+a) Cortar a pausa quando a produção aperta · b) Guardar o carrinho para evitar desgaste do equipamento · c) Garantir pausa, manter recurso em uso, dar retorno a todo relato, dimensionar antes de cobrar e reconhecer quem para a linha por segurança · d) Punir quem interrompe a produção
+**Correta:** c
+*Feedback:* "Relato sem resposta encerra o canal de informação. E enquanto parar por segurança for visto como fraqueza, o quase-acidente continua escondido."
+
+---
+
+---
+
+# MÓDULO 7 — Prática em campo
+**Base:** NR-17, itens 17.3.1 (AEP), 17.3.6 (plano de ação) e 17.3.8 (trabalhadores ouvidos); NR-01, item 1.5.7
+**Objetivo:** ao final, o participante sabe o que fazer nas 2h46 de prática presencial: escolher o posto, observar, registrar e entregar um plano de ação com responsável e prazo.
+**Carga:** 5:18 · 5 telas · quiz de 3 questões
+**Material obrigatório:** `checklist-aep.md` impresso (um por grupo), trena, cronômetro ou celular, celular ou câmera para foto, prancheta e caneta.
+**Carga presencial:** 2h46, com instrutor, em posto real da empresa.
+
+## Tela 7.1 — O que vai acontecer na prática · 1:01
+**Narração (voz):**
+"Chegou a parte que transforma o curso em trabalho feito. A prática tem duas horas e quarenta e seis minutos presenciais e uma regra que resume tudo: ninguém sai daqui com opinião sobre o posto — sai com ficha preenchida, foto tirada e plano de ação escrito. Vamos trabalhar em grupos de três a cinco pessoas, cada grupo com um posto real da empresa, o mesmo checklist que você viu no módulo cinco e o compromisso de ouvir quem trabalha ali. O roteiro é este: seleção do posto, observação de campo com entrevista, registro fotográfico e fechamento do plano de ação. A entrega é o checklist preenchido, três fotos e o plano com responsável e prazo, assinado pelo grupo e pelo trabalhador do posto. E o critério de aprovação é simples: ficha com medida e relato, foto que mostre a condição, e plano com medida na hierarquia certa — não 'orientar o trabalhador' como solução única."
+
+**Imagem (IA):** grupo de quatro pessoas com prancheta, trena e celular diante de um posto de trabalho real; instrutor ao lado orientando.
+**Animação:** os quatro itens da entrega aparecem como marcadores vetoriais (ficha, foto, plano, assinatura).
+**Cena:** esquerda · texto em 0:25
+**Texto na tela:** "Ficha + foto + plano com responsável e prazo"
+**Acessibilidade:** os quatro passos da prática em texto.
+
+## Tela 7.2 — O posto escolhido: como selecionar · 1:05
+**Narração (voz):**
+"A primeira decisão do grupo é o posto, e ela quase sempre é tomada errado. Não escolha o posto mais confortável nem o mais organizado: escolha um posto com queixa real. Os critérios, em ordem: primeiro, posto com dor ou adoecimento relatado; segundo, posto com risco evidente do módulo dois — peso, postura forçada, repetição, escada; terceiro, posto que mudou de processo, máquina ou meta nos últimos meses; quarto, posto com reclamação recorrente de cansaço, ritmo ou falta de pausa. Um posto por grupo, e de preferência postos diferentes entre os grupos, para a apresentação final cobrir a empresa. Duas condições que não se negociam: autorização do gestor da área para a observação, e concordância do trabalhador em ser observado e entrevistado. Se o posto escolhido tem risco grave e iminente, isso não espera a prática: comunique na hora ao responsável e ao SESMT."
+
+**Imagem (IA):** planta baixa simplificada de um galpão com cinco postos marcados, um deles circulado; grupo de participantes apontando.
+**Animação:** os postos são avaliados por ícones (queixa, risco físico, mudança, cansaço); o escolhido recebe destaque.
+**Cena:** aproxima · texto em 0:27
+**Texto na tela:** "Escolha posto com queixa real, não o mais bonito."
+**Acessibilidade:** os quatro critérios em texto, em ordem.
+
+## Tela 7.3 — Os 90 minutos no posto · 1:12
+**Narração (voz):**
+"No posto, o tempo é curto e a ordem importa. Primeiro, dez minutos de conversa inicial com o trabalhador e o encarregado: explique o que vocês vão fazer, peça autorização de foto e pergunte o que mais incomoda. Depois, trinta minutos de observação: veja um ciclo completo e a repetição dele, anote duração do ciclo, peças por hora, peso, altura da bancada e distância da peça — com trena, não com olho. Fotografe nesse momento, com as três fotos previstas: visão geral, detalhe do gesto e detalhe da ferramenta ou do piso. Em seguida, vinte minutos de conversa com o trabalhador sobre o que foi anotado: leia cada item, pergunte se está certo e corrija o que ele apontar. Esse é o momento em que a avaliação deixa de ser opinião. Depois, quinze minutos para olhar a organização do trabalho: pausa existe e é usada? quem define o ritmo? quantas pessoas dão ordem nesse posto? E feche com quinze minutos de escrita no checklist, ainda no local, com os dados na mão."
+
+**Imagem (IA):** quatro quadros em sequência: conversa inicial, observação com cronômetro e trena, foto com celular, leitura da ficha para o trabalhador.
+**Animação:** os quatro quadros entram em sequência com o tempo marcado no canto de cada um.
+**Cena:** direita · texto em 0:31
+**Texto na tela:** "10 conversar · 30 observar · 20 confirmar · 15 organização · 15 escrever"
+**Acessibilidade:** os cinco blocos de tempo em texto.
+
+## Tela 7.4 — O registro fotográfico e a ficha · 1:08
+**Narração (voz):**
+"Sobre a foto, quatro regras. Uma: pessoas não identificáveis — rosto de costas, enquadramento lateral, ou borrão no rosto depois. Duas: sempre uma referência de escala, com trena ou com a própria bancada, senão a imagem não prova altura. Três: três fotos obrigatórias — visão geral do posto, detalhe do gesto ou da postura e detalhe da ferramenta, do piso ou da escada. Quatro: legenda com data e nome do posto, porque foto sem legenda vira arquivo perdido. Sobre a ficha, o que não pode faltar: identificação do posto e do turno, descrição da tarefa na palavra do trabalhador, os itens pontuados com evidência em cada um, a classificação final e a decisão sobre AET. E um cuidado que separa trabalho técnico de trabalho decorado: anote também o que estava diferente naquele dia — produto, efetivo, velocidade da linha. Sem isso, a ficha não representa o posto e o plano nasce errado."
+
+**Imagem (IA):** mesa com três fotos impressas do posto, cada uma com legenda manuscrita; ficha do checklist preenchida ao lado; trena sobre a mesa.
+**Animação:** as três fotos se organizam em coluna com legendas; um marcador de "data + posto" aparece em cada.
+**Cena:** afasta · texto em 0:29
+**Texto na tela:** "3 fotos · com escala · com legenda · sem rosto"
+**Acessibilidade:** as quatro regras da foto em texto.
+
+## Tela 7.5 — O plano de ação e a entrega · 1:14
+**Narração (voz):**
+"Última tarefa do grupo: escrever o plano de ação. Cada risco identificado gera uma linha com cinco campos: qual é o perigo, qual é a medida, qual é o tipo da medida na hierarquia, quem responde e em quanto tempo. E aqui vale o que você aprendeu no módulo seis: a medida precisa ser a mais alta possível na hierarquia — se der para eliminar o esforço, não escreva 'treinar postura'. O responsável tem nome, não tem setor: 'gerência de produção' é aceitável em último caso, mas nome é melhor. O prazo é data, não 'assim que possível'. E cada linha precisa de uma forma de verificação: o que estará diferente no posto quando estiver feito. Depois vem a apresentação: cinco minutos por grupo, com a foto na tela, o risco principal, a medida proposta e o prazo. A banca é o gestor da área, o SESMT e, quando possível, o trabalhador do posto avaliado. O que a empresa recebe no fim do dia não é um relatório: é um plano de ação pronto para entrar no PGR — e é isso que fecha a carga de quatro horas do curso."
+
+**Imagem (IA):** quadro de plano de ação com cinco linhas preenchidas; grupo apresentando com foto projetada; gestor e trabalhador do posto assistindo.
+**Animação:** as cinco colunas se preenchem; a foto projetada recebe destaque; cartela final com o destino do documento (PGR).
+**Cena:** esquerda · texto em 0:32
+**Texto na tela:** "Perigo · medida · hierarquia · responsável · prazo"
+**Acessibilidade:** os cinco campos do plano em texto, e o critério de aprovação.
+
+### Quiz do Módulo 7
+
+**1. Na prática em campo, a escolha do posto deve priorizar:**
+a) O posto mais organizado e visível · b) Um posto com queixa real: dor relatada, risco evidente, mudança recente de processo ou reclamação de ritmo · c) O posto do próprio grupo · d) O posto do setor administrativo
+**Correta:** b
+*Feedback:* "Posto com queixa real é onde a avaliação produz mudança. E risco grave e iminente não espera a prática: comunica-se na hora."
+
+**2. Antes de fechar a ficha, o grupo deve:**
+a) Arquivar e entregar no fim do curso · b) Ler item por item para o trabalhador do posto, confirmar e corrigir o que ele apontar · c) Pedir assinatura do gerente apenas · d) Fotografar sem autorização
+**Correta:** b
+*Feedback:* "A NR-17 exige que os empregados sejam ouvidos. Confirmar a anotação é o que transforma observação em dado."
+
+**3. Um plano de ação está completo quando cada linha tem:**
+a) Apenas a descrição da medida · b) Perigo, medida, tipo na hierarquia, responsável e prazo com data, além da forma de verificação · c) Custo e assinatura · d) A foto do posto
+**Correta:** b
+*Feedback:* "Prazo com data e responsável com nome. 'Assim que possível' não é prazo, e 'treinar postura' não é medida quando dá para eliminar o esforço."
+
+---
+
+## 2. Avaliação final
+
+Banco de 20 questões dos sete módulos (3 por módulo, 2 do módulo 7), sorteio de 10 por tentativa, aprovação com 80 % (8 acertos), 3 tentativas, perguntas e alternativas embaralhadas a cada tentativa, certificado de 4 h com os sete campos do item 1.7.1.1 da NR-01.
+
+**Ressalva obrigatória no certificado:** "Curso de capacitação em ergonomia e riscos psicossociais (NR-17 / NR-01 cap. 1.5). Não substitui a AEP nem a AET, que devem ser realizadas por profissional habilitado, nem o PCMSO."
+
+## 3. Pontos para a sua revisão
+
+1. **Abertura** — usei a sua fala como narração da tela 0.1. Confirme se quer a sua voz gravada no lugar do TTS neste trecho; muda o tom do curso inteiro.
+2. **Limite de peso do Anexo I** — não citei número em tela; a narração remete ao procedimento da empresa. Se quiser o valor na tela, digo em qual tela entra.
+3. **Psicossociais** — ancorados na Portaria MTE 1.419/2024 (vigência 26/05/2026) e no Guia do MTE. Confirme se o seu jurídico valida citar data em tela.
+4. **Ginástica laboral** — tratada como paliativo no módulo 6, nunca como controle. Confirme o enquadramento.
+5. **Teletrabalho e transporte de pacientes** — o MTE exige que a AEP contemple remoto e híbrido; se sua carteira tem esses públicos, avalio módulo extra (vira 10 h).

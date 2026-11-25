@@ -1,0 +1,1424 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Curso NR-17 · Player do curso</title>
+<style>
+  :root{
+    --green:#1F4D3A; --green-2:#2A5C49; --sand:#F5F1E8; --paper:#fff;
+    --ink:#1B1F1D; --muted:#5C6B63; --line:#DDD6C7; --alert:#C2410C; --ok:#2F6B4F;
+    --radius:14px; --shadow:0 1px 2px rgba(27,31,29,.06),0 8px 24px rgba(27,31,29,.06);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--sand); color:var(--ink);
+    font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{margin:0;line-height:1.25;letter-spacing:-.01em}
+  p{margin:0}
+  button{font:inherit;cursor:pointer}
+  a{color:var(--green)}
+  :focus-visible{outline:3px solid var(--green);outline-offset:2px}
+
+  /* topo */
+  .top{
+    position:sticky;top:0;z-index:20;background:rgba(31,77,58,.97);color:#fff;
+    display:flex;align-items:center;gap:14px;padding:10px 18px;flex-wrap:wrap;
+  }
+  .brand{font-weight:700;font-size:15px;display:flex;align-items:baseline;gap:8px}
+  .brand span{font-weight:400;font-size:12px;opacity:.75;letter-spacing:.04em;text-transform:uppercase}
+  .crumb{font-size:13px;opacity:.9;flex:1;min-width:120px}
+  .top .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}
+  .btn{
+    border:1px solid var(--line);background:var(--paper);color:var(--ink);
+    padding:9px 14px;border-radius:10px;font-weight:600;font-size:14px;transition:.15s;
+  }
+  .btn:hover:not(:disabled){transform:translateY(-1px);box-shadow:var(--shadow)}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  .btn-primary{background:var(--green);border-color:var(--green);color:#fff}
+  .btn-ghost{background:transparent}
+  .btn-sm{padding:6px 10px;font-size:13px;border-radius:8px}
+  .progress{height:4px;background:rgba(255,255,255,.2);width:100%;border-radius:99px;overflow:hidden}
+  .progress i{display:block;height:100%;background:#CFE3C8;width:0;transition:width .25s}
+
+  main{max-width:1180px;margin:0 auto;padding:26px 18px 80px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .pad{padding:22px}
+
+  /* menu */
+  .hero{padding:26px 24px;margin-bottom:18px}
+  .hero .kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .hero h1{font-size:clamp(22px,3.4vw,32px);margin:8px 0 8px}
+  .hero .lead{color:var(--muted);max-width:70ch}
+  .stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:13px;color:var(--muted)}
+  .stats b{color:var(--ink);font-size:17px;display:block;font-weight:700}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+
+  .mlist{display:grid;gap:12px;margin-top:16px}
+  .mrow{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:15px 16px;text-align:left;width:100%}
+  .mrow[disabled]{opacity:.55}
+  .mnum{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:700;
+    background:var(--sand);border:1px solid var(--line);color:var(--green)
+  }
+  .mrow h3{font-size:16px}
+  .mrow .meta{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .chip{font-size:11.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:4px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+  .chip.done{background:#E7F0E4;border-color:#B9D2B1;color:var(--ok)}
+  .chip.open{background:#FBF3E0;border-color:#E7D3A6;color:#7A5B12}
+  .chip.lock{background:#F1EFEA;color:#8A8579}
+
+
+  /* ---------- cena animada ---------- */
+  .scene .cena{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+  .scene .row,.scene .caption{position:relative;z-index:3}
+  .cz-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#0E241B}
+  .cz-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:center;animation:czZoom var(--dur,30s) linear forwards}
+  /* movimento lento escolhido no roteiro ("**Cena:** aproxima · texto em 0:26") */
+  .cz-foto.mov-aproxima{animation:kbAproxima var(--dur,30s) linear forwards}
+  .cz-foto.mov-afasta{animation:kbAfasta var(--dur,30s) linear forwards}
+  .cz-foto.mov-direita{animation:kbDireita var(--dur,30s) linear forwards}
+  .cz-foto.mov-esquerda{animation:kbEsquerda var(--dur,30s) linear forwards}
+  @keyframes kbAproxima{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.12) translate3d(-1%,-1%,0)}}
+  @keyframes kbAfasta{from{transform:scale(1.14) translate3d(1%,.6%,0)}to{transform:scale(1) translate3d(0,0,0)}}
+  @keyframes kbDireita{from{transform:scale(1.1) translate3d(-2.2%,0,0)}to{transform:scale(1.1) translate3d(2.2%,0,0)}}
+  @keyframes kbEsquerda{from{transform:scale(1.1) translate3d(2.2%,0,0)}to{transform:scale(1.1) translate3d(-2.2%,0,0)}}
+  .cz-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,28,21,.26),rgba(9,28,21,.38) 55%,rgba(9,28,21,.7))}
+  .cz-painel{position:absolute;left:14px;right:14px;bottom:12px;z-index:2;display:grid;place-items:center;
+    background:rgba(8,26,20,.8);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px;
+    backdrop-filter:blur(5px);box-shadow:0 12px 30px rgba(0,0,0,.35)}
+  .cz-painel .cz-item,.cz-painel .cz-step{background:rgba(255,255,255,.12);font-size:clamp(11px,1.1vw,13px)}
+  .cz-painel .cz-gauge{width:min(420px,88%)}
+  .cz-bg{
+    position:absolute;inset:-12%;
+    background:radial-gradient(58% 58% at 28% 18%,rgba(255,255,255,.18),transparent 72%),
+               radial-gradient(50% 50% at 82% 88%,rgba(245,212,139,.16),transparent 70%);
+    animation:czZoom var(--dur,30s) linear forwards;
+  }
+  @keyframes czZoom{from{transform:scale(1)}to{transform:scale(1.14)}}
+  .cz-grid{
+    position:absolute;inset:0;opacity:.45;
+    background:repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,transparent 1px 44px),
+               repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 1px,transparent 1px 44px);
+  }
+  .cz-center{position:absolute;inset:54px 18px 22px;display:grid;place-items:center}
+  .scene.com-caption .cz-center{bottom:92px}
+  .scene{min-height:250px}
+  .el{opacity:0;transform:translateY(14px) scale(.985);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
+  .el.on{opacity:1;transform:none}
+  .cz-itens{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;max-width:100%}
+  .cz-item{display:flex;align-items:center;gap:9px;background:rgba(9,28,21,.55);border:1px solid rgba(255,255,255,.24);border-radius:12px;padding:8px 12px;font-size:clamp(11.5px,1.35vw,14.5px);font-weight:650;max-width:46ch;backdrop-filter:blur(2px)}
+  .cz-n{flex:0 0 auto;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;font-size:11px;background:rgba(255,255,255,.92);color:#16362A;font-weight:800}
+  .cz-big{font-size:clamp(18px,2.7vw,29px);font-weight:750;line-height:1.28;text-align:center;max-width:26ch;text-wrap:balance;text-shadow:0 2px 18px rgba(6,20,15,.85)}
+  .cz-big svg{display:block;width:min(240px,70%);height:12px;margin:12px auto 0;overflow:visible}
+  .cz-big svg path{fill:none;stroke:#F5D48B;stroke-width:4;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;transition:stroke-dashoffset 1.2s ease .25s}
+  .cz-big.on svg path{stroke-dashoffset:0}
+  .cz-steps{display:grid;gap:7px;justify-items:start}
+  .cz-step{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:6px 11px;font-size:clamp(11.5px,1.35vw,14.5px);font-weight:650}
+  .cz-step .cz-n{background:#F5D48B;color:#20301B}
+  .cz-gauge{width:min(320px,72%);display:grid;gap:8px;justify-items:center}
+  .cz-gauge .bar{width:100%;height:14px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+  .cz-gauge .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#F5D48B,#EF9C6B);transition:width 2.4s cubic-bezier(.3,.7,.2,1)}
+  .cz-gauge.on .bar i{width:78%}
+  .cz-gauge .lbl{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.85;font-weight:700}
+  .cz-escada{display:flex;align-items:flex-end;gap:7px;height:150px}
+  .cz-deg{width:clamp(34px,5vw,52px);display:grid;align-items:end;gap:5px;justify-items:center}
+  .cz-deg .col{width:100%;border-radius:7px 7px 0 0;background:rgba(255,255,255,.2);transform-origin:bottom;transform:scaleY(0);transition:transform .6s ease,background .6s ease}
+  .cz-deg.on .col{transform:scaleY(1);background:rgba(245,212,139,.85)}
+  .cz-deg .cap{font-size:10.5px;line-height:1.2;text-align:center;font-weight:700;opacity:.9}
+  .cz-svg{width:min(360px,86%)}
+  .cz-svg path,.cz-svg line,.cz-svg circle{fill:none;stroke:rgba(255,255,255,.85);stroke-width:3;stroke-linecap:round}
+  .cz-svg path.side{stroke-dasharray:260;stroke-dashoffset:260;transition:stroke-dashoffset 1s ease,opacity .5s ease}
+  .cz-svg path.side.on{stroke-dashoffset:0}
+  .cz-svg text{fill:rgba(255,255,255,.92);font-size:10.5px;font-weight:700;letter-spacing:.02em}
+  .cz-pare{display:grid;place-items:center;gap:10px}
+  .cz-pare .selo{width:132px;height:132px;border-radius:50%;border:4px solid #F5D48B;display:grid;place-items:center;font-weight:800;letter-spacing:.14em;font-size:22px;color:#F5D48B;transform:scale(.6) rotate(-8deg);opacity:0;transition:transform .5s cubic-bezier(.2,1.2,.3,1),opacity .4s}
+  .cz-pare.on .selo{transform:scale(1) rotate(-8deg);opacity:1}
+  .scene.freeze .cena:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 120px 40px rgba(0,0,0,.65);opacity:0;transition:opacity .8s ease}
+  .scene.freeze.on .cena:after{opacity:1}
+  .cz-cols{display:flex;align-items:flex-end;gap:9px;height:140px}
+  .cz-col{width:clamp(20px,3vw,34px);border-radius:6px 6px 0 0;background:rgba(255,255,255,.72);transform-origin:bottom;transform:scaleY(0);transition:transform .7s ease}
+  .cz-col.on{transform:scaleY(1)}
+  .cz-col.dest{background:#F5D48B}
+
+  /* tela */
+  .stage{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(300px,1fr);gap:18px;align-items:start}
+  .scene{
+    position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;
+    background:
+      repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 44px),
+      repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 44px),
+      linear-gradient(135deg,var(--c,#1F4D3A),#122E23);
+    color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:20px;
+    border:1px solid rgba(0,0,0,.08);
+  }
+  .scene .row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+  .scene .badge{font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.16);padding:4px 9px;border-radius:99px;font-weight:700}
+  .scene .num{font-size:clamp(28px,6vw,54px);font-weight:800;line-height:1;opacity:.9}
+  .scene .prompt{font-size:12.5px;line-height:1.5;opacity:.82;max-width:62ch;border-left:2px solid rgba(255,255,255,.4);padding-left:10px}
+  .scene .prompt b{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.75;margin-bottom:3px}
+  .caption{
+    background:var(--sand);color:var(--ink);border-radius:10px;padding:11px 14px;font-weight:650;
+    font-size:clamp(13px,1.6vw,16px);align-self:flex-start;max-width:100%;
+    opacity:0;transition:opacity .7s ease;
+  }
+  .scene.cap-on .caption{opacity:1}
+  .scene .cz-painel,.scene .cz-center{opacity:0;transition:opacity .8s ease}
+  .scene.cap-on .cz-painel,.scene.cap-on .cz-center{opacity:1}
+  .caption:empty{display:none}
+  .toast{position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:80;background:var(--green);color:#fff;
+    padding:12px 18px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:14px;font-weight:600;max-width:min(560px,92vw)}
+
+  .side{display:grid;gap:14px}
+  .transcript{font-size:16.5px;line-height:1.65}
+  .transcript .lbl{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:8px}
+  .tp{color:var(--muted);font-size:12px;margin-top:14px;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:6px}
+  .tp b{color:var(--ink);font-weight:650}
+  details summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--green);list-style:none}
+  details summary::-webkit-details-marker{display:none}
+  details[open] summary{margin-bottom:8px}
+
+  .player{margin-top:16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .player .track{flex:1;min-width:140px;height:6px;background:#E7E2D6;border-radius:99px;overflow:hidden}
+  .player .track i{display:block;height:100%;width:0;background:var(--green);transition:width .2s linear}
+  .player .time{font-variant-numeric:tabular-nums;font-size:12.5px;color:var(--muted);min-width:82px;text-align:right}
+  .skip{background:none;border:0;color:var(--muted);font-size:12.5px;text-decoration:underline;padding:0}
+
+  /* quiz */
+  .q{display:grid;gap:9px;margin-top:12px}
+  .q .opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:11px 13px;cursor:pointer;background:#FCFBF7}
+  .q .opt:hover{border-color:var(--green)}
+  .q .opt input{margin-top:3px;accent-color:var(--green)}
+  .q .opt.right{border-color:#9CC29A;background:#EFF6EC}
+  .q .opt.wrong{border-color:#E0A79A;background:#FBEEEB}
+  .q h4{font-size:15.5px;margin-bottom:4px;display:flex;gap:8px}
+  .q h4 span{color:var(--muted);font-variant-numeric:tabular-nums}
+  .fb{font-size:13.5px;color:var(--muted);margin-top:8px;border-left:3px solid var(--line);padding-left:10px}
+  .result{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px;padding:14px 16px;border-radius:12px;background:var(--sand);border:1px solid var(--line)}
+  .result strong{font-size:20px}
+
+
+  /* rodada de ouro */
+  .rod{display:grid;gap:14px}
+  .placar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;background:var(--green);color:#fff;border-radius:var(--radius);padding:13px 18px}
+  .placar .pt{font-variant-numeric:tabular-nums;font-weight:800;font-size:19px;line-height:1.15}
+  .placar .lbl{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.78;margin-bottom:2px}
+  .placar .barra{flex:1;min-width:110px;height:6px;background:rgba(255,255,255,.22);border-radius:99px;overflow:hidden}
+  .placar .barra i{display:block;height:100%;width:0;background:#F5D48B;transition:width .3s}
+  .pergunta-txt{font-size:clamp(16px,2.1vw,20px);font-weight:700;line-height:1.4;margin:4px 0 14px}
+  .optbtn{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;border:1px solid var(--line);background:#FCFBF7;border-radius:12px;padding:12px 14px;font-size:14.5px;transition:.15s}
+  .optbtn:hover:not(:disabled){border-color:var(--green);transform:translateY(-1px)}
+  .optbtn .letra{flex:0 0 auto;width:24px;height:24px;border-radius:7px;display:grid;place-items:center;background:var(--sand);border:1px solid var(--line);font-weight:800;font-size:12px;color:var(--green)}
+  .optbtn.right{border-color:#9CC29A;background:#EFF6EC}
+  .optbtn.right .letra{background:#9CC29A;border-color:#9CC29A;color:#12301F}
+  .optbtn.wrong{border-color:#E0A79A;background:#FBEEEB}
+  .optbtn.wrong .letra{background:#E0A79A;border-color:#E0A79A;color:#3A1408}
+  .optbtn:disabled{opacity:.62;cursor:default;transform:none}
+  .optbtn.right:disabled,.optbtn.wrong:disabled{opacity:1}
+  .optbtn.elim{text-decoration:line-through}
+  .ajudas{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .ajuda{border:1px dashed var(--line);background:#fff;border-radius:99px;padding:7px 12px;font-size:12.5px;font-weight:650;color:var(--green)}
+  .ajuda:disabled{opacity:.42;text-decoration:line-through;cursor:not-allowed}
+  .callout{margin-top:12px;border-radius:12px;padding:12px 14px;font-size:13.5px;background:#FBF3E0;border:1px solid #E7D3A6;color:#5A4310}
+  .callout>b{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px;color:#7A5B12}
+  .fb-box{margin-top:14px;border-radius:12px;padding:13px 15px;font-size:14px;border:1px solid var(--line);background:#FCFBF7}
+  .fb-box.ok{border-color:#9CC29A;background:#EFF6EC}
+  .fb-box.no{border-color:#E0A79A;background:#FBEEEB}
+  .fb-box strong{display:block;margin-bottom:4px}
+  .crono{font-size:12px;font-variant-numeric:tabular-nums;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:4px 10px;white-space:nowrap}
+  .refl{display:grid;gap:16px}
+  .refl .campo{display:grid;gap:6px}
+  .refl label{font-size:14.5px;font-weight:650}
+  .refl .sub{font-size:12.5px;color:var(--muted)}
+  .refl textarea{width:100%;min-height:92px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:14px;background:#FCFBF7;resize:vertical}
+  .salvo{font-size:12.5px;color:var(--ok);min-height:18px;margin-top:8px}
+
+  /* certificado */
+  .form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+  .field{display:grid;gap:5px}
+  .field label{font-size:12.5px;font-weight:650;color:var(--muted)}
+  .field input{padding:10px 12px;border:1px solid var(--line);border-radius:9px;font:inherit;background:#FCFBF7}
+  .cert{
+    margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:38px 40px;position:relative;
+  }
+  .cert .frame{position:absolute;inset:10px;border:2px solid var(--green);border-radius:8px;opacity:.35;pointer-events:none}
+  .cert h2{font-size:24px;letter-spacing:.02em}
+  .cert .who{font-size:20px;font-weight:700;margin:16px 0 6px;border-bottom:1px solid var(--line);padding-bottom:4px;min-height:34px}
+  .cert ul{columns:2;gap:22px;margin:12px 0 0;padding-left:18px;font-size:13.5px;color:#33403A}
+  .cert .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px;font-size:13.5px}
+  .sig{border-top:1px solid #9C9789;padding-top:6px;margin-top:34px;font-size:13px}
+  .stamp{position:absolute;right:26px;bottom:22px;font-size:11px;color:var(--muted);text-align:right;line-height:1.4}
+
+  /* drawer */
+  .drawer{position:fixed;inset:0;background:rgba(20,25,23,.45);display:grid;place-items:start end;z-index:40}
+  .drawer[hidden]{display:none}
+  .drawer .panel{width:min(380px,92vw);height:100%;background:var(--paper);padding:20px;overflow:auto;border-left:1px solid var(--line)}
+  .drawer h3{font-size:15px;margin-bottom:12px}
+  .drawer ul{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:6px}
+  .drawer li button{width:100%;text-align:left;background:#FCFBF7;border:1px solid var(--line);border-radius:9px;padding:9px 11px;font-size:13.5px;display:flex;gap:8px;align-items:baseline}
+  .drawer li button:disabled{opacity:.5}
+  .drawer .i{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px;min-width:16px}
+  .rowline{display:flex;gap:10px;align-items:center;justify-content:space-between;font-size:13px;margin-top:10px}
+  .switch{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+  select{padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:#FCFBF7;font:inherit;font-size:13px}
+  .note{font-size:12.5px;color:var(--muted);margin-top:18px;line-height:1.5}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+  @media (max-width:880px){
+    .stage{grid-template-columns:1fr}
+    .form{grid-template-columns:1fr}
+    .cert ul{columns:1}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+  @media print{
+    body{background:#fff}
+    .top,.player,.actions,.skip,details,#drawer,.form,.hint{display:none!important}
+    main{padding:0;max-width:none}
+    .cert{border:0;padding:0;box-shadow:none}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">NR-17 <span>Curso autodidático</span></div>
+  <div class="crumb" id="crumb">Menu do curso</div>
+  <div class="crono" id="crono">⏱ —</div>
+  <button class="btn btn-ghost btn-sm" id="btnMenu">Módulos</button>
+</header>
+<div class="progress" aria-hidden="true"><i id="barTop"></i></div>
+<main id="app"></main>
+
+<div class="drawer" id="drawer" hidden>
+  <div class="panel" role="dialog" aria-label="Módulos do curso" aria-modal="true">
+    <h3>Módulos</h3>
+    <ul id="drawerList"></ul>
+    <div class="rowline">
+      <span class="switch"><input type="checkbox" id="chkVoice" checked /> <label for="chkVoice">Narração por voz</label></span>
+      <select id="selRate" aria-label="Velocidade da voz">
+        <option value="0.9">0,9×</option>
+        <option value="1" selected>1×</option>
+        <option value="1.15">1,15×</option>
+      </select>
+    </div>
+    <div class="rowline">
+      <button class="btn btn-sm" id="btnReset">Zerar progresso</button>
+      <button class="btn btn-sm btn-primary" id="btnClose">Fechar</button>
+    </div>
+    <p class="note">
+      Protótipo do player. As cenas usam o <strong>prompt de IA</strong> como marcador de storyboard até a arte final.
+      Voz gerada com a sua voz, tela por tela; se faltar o áudio de alguma, a voz do navegador assume.
+    </p>
+  </div>
+</div>
+
+<script>
+const DATA = __DATA__;
+const RODADA = __RODADA__;
+const KEY = 'nr01-progresso-v1';
+const COLORS = ['#1F4D3A','#2A5C49','#315F4B','#264F41','#2F6250','#7A4B12','#8C2F1B','#2F4858','#1F4D3A'];
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+let S = JSON.parse(localStorage.getItem(KEY) || '{"seen":{},"quiz":{},"cert":{}}');
+S.seen = S.seen || {}; S.quiz = S.quiz || {}; S.cert = S.cert || {};
+S.rodada = S.rodada || {}; S.reflexao = S.reflexao || {}; S.tempo = S.tempo || {}; S.tentativas = S.tentativas || {};
+const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+
+let view = { t: 'menu' };
+const totalScreens = DATA.screens;
+const key = (mi, si) => mi + '.' + si;
+const modDone = mi => !!(S.quiz[mi] && S.quiz[mi].passed);
+const modOpen = () => true; // todos os módulos liberados: o aluno faz a avaliação na ordem que quiser
+const telaOpen = (mi, si) => si === 0 || !!S.seen[key(mi, si - 1)];
+const hhmm = s => Math.floor(s / 60) + ':' + String(Math.round(s % 60)).padStart(2, '0');
+
+/* ---------- prova: sorteio, embaralhamento e tentativas ---------- */
+const embaralha = a => {
+  const x = a.slice();
+  for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = x[i]; x[i] = x[j]; x[j] = t; }
+  return x;
+};
+const ehFinal = mi => !!(DATA.modules[mi] && DATA.modules[mi].final); // modulo sintetico da prova final
+const SORTEIO_FINAL = 10, TENTATIVAS_FINAL = 3;
+let prova = null;
+
+function novaProva(mi) {
+  const m = DATA.modules[mi];
+  const quantas = ehFinal(mi) ? Math.min(SORTEIO_FINAL, m.quiz.length) : m.quiz.length;
+  const sorteadas = embaralha(m.quiz).slice(0, quantas);
+  const qs = sorteadas.map(q => {
+    const ordem = embaralha(q.opts.map((_, i) => i));
+    return { q: q.q, feedback: q.feedback, opts: ordem.map(i => q.opts[i]), correct: ordem.indexOf(q.correct) };
+  });
+  prova = { mi, qs, tentativa: (S.tentativas[mi] || 0) + 1 };
+  return prova;
+}
+
+function aviso(txt) {
+  const d = document.createElement('div');
+  d.className = 'toast';
+  d.textContent = txt;
+  document.body.appendChild(d);
+  setTimeout(() => d.remove(), 10000);
+}
+
+/* ---------- voz ---------- */
+let ptVoice = null;
+function pickVoice() {
+  const vs = window.speechSynthesis ? speechSynthesis.getVoices() : [];
+  ptVoice = vs.find(v => /pt[-_]BR/i.test(v.lang)) || vs.find(v => /^pt/i.test(v.lang)) || null;
+}
+if (window.speechSynthesis) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+
+const UNI = ['zero','um','dois','três','quatro','cinco','seis','sete','oito','nove','dez','onze','doze','treze','quatorze','quinze','dezesseis','dezessete','dezoito','dezenove'];
+const DEZ = ['','','vinte','trinta','quarenta','cinquenta','sessenta','setenta','oitenta','noventa'];
+const porExtenso = n => n < 20 ? UNI[n] : DEZ[Math.floor(n / 10)] + (n % 10 ? ' e ' + UNI[n % 10] : '');
+
+const LEX = [
+  // NR-01 vira "ene erre um": o zero não se fala
+  [/\bNR-0*(\d+)\b/g, (m, n) => 'ene erre ' + porExtenso(+n)],
+  [/\bPGR\b/g, 'pê gê erre'],
+  [/\bEPI\b/g, 'ê pê i'], [/\bSESMT\b/g, 'sêseme' + 'te'], [/\bCIPA\b/g, 'cipa'],
+  [/\bCAPS\b/g, 'caps'], [/\bCVV\b/g, 'cê vê vê'], [/\bCO₂/g, 'gás carbônico'],
+  [/\bdB\b/g, 'decibéis'], [/\bUBS\b/g, 'u bê ésse'],
+  [/ergonômic([oa]s?)/g, 'ergonomic$1'], [/Ergonômic([oa]s?)/g, 'Ergonomic$1'],
+  [/\b(\d)\.(\d)\.(\d)\.(\d)\b/g, '$1 ponto $2 ponto $3 ponto $4'],
+  [/\b1\.7\.1\.1\b/g, 'um ponto sete ponto um ponto um']
+];
+const spoken = t => LEX.reduce((acc, [re, to]) => acc.replace(re, to), t);
+
+let raf = 0, unlockAt = 0, unlocked = false, speaking = false, timerTotal = 0, audioEl = null, seguranca = 0, legendaTimer = 0;
+
+function stopAll() {
+  cancelAnimationFrame(raf);
+  clearTimeout(seguranca);
+  clearTimeout(legendaTimer);
+  paraCena();
+  if (audioEl) { try { audioEl.pause(); } catch (e) {} audioEl = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  speaking = false;
+}
+
+function falaDoNavegador(tela, rate) {
+  if (!(window.speechSynthesis && tela && tela.narracao)) return;
+  const u = new SpeechSynthesisUtterance(spoken(tela.narracao));
+  u.lang = 'pt-BR'; u.rate = rate; u.pitch = 1;
+  if (ptVoice) u.voice = ptVoice;
+  u.onstart = () => { speaking = true; };
+  u.onend = () => { speaking = false; };
+  u.onerror = () => { speaking = false; };
+  speechSynthesis.speak(u);
+}
+
+function playTela(tela, onProgress) {
+  stopAll();
+  unlocked = false;
+  if (!tela) return;
+  const voiceOn = $('#chkVoice').checked;
+  const rate = parseFloat($('#selRate').value) || 1;
+  let total = Math.max(6, tela.dur);
+  timerTotal = total;
+  let audioEnded = false;
+  const t0 = performance.now();
+
+  // 1ª escolha: arquivo de áudio gerado (audio/<tela>.mp3).
+  // Se o arquivo não existir ou o navegador recusar, cai na voz do navegador.
+  // liberar a tela quando a mídia termina, mesmo se o navegador pausar os quadros
+  const finaliza = () => {
+    if (unlocked) return;
+    unlocked = true;
+    onProgress(1, timerTotal, timerTotal);
+    if (typeof updateNav === 'function') updateNav();
+  };
+
+  // adota a duração real da mídia assim que ela é conhecida
+  const adota = m => {
+    if (m && Number.isFinite(m.duration) && m.duration > 0) { total = m.duration; timerTotal = total; }
+  };
+
+  const video = VIDEO_TELAS[tela.n] ? document.getElementById('czVideo') : null;
+  if (voiceOn && video) {
+    // a própria cena é o vídeo: ele toca a voz e marca o tempo da tela
+    audioEl = video;
+    video.playbackRate = rate;
+    video.addEventListener('loadedmetadata', () => {
+      if (Number.isFinite(video.duration) && video.duration > 0) { total = video.duration; timerTotal = total; }
+    });
+    video.addEventListener('ended', () => { audioEnded = true; finaliza(); });
+    video.addEventListener('error', () => { if (audioEl === video) { audioEl = null; falaDoNavegador(tela, rate); } });
+    adota(video);
+    const pv = video.play();
+    if (pv && pv.then) pv.then(() => adota(video)).catch(() => { if (audioEl === video) { audioEl = null; falaDoNavegador(tela, rate); } });
+  } else if (voiceOn) {
+    const fontes = ['mp3', 'm4a', 'mp4'];
+    let fonte = 0;
+    const tentar = () => {
+      if (fonte >= fontes.length) { audioEl = null; falaDoNavegador(tela, rate); return; }
+      const a = new Audio('audio/' + tela.n + '.' + fontes[fonte++]);
+      audioEl = a;
+      a.playbackRate = rate;
+      a.addEventListener('loadedmetadata', () => {
+        if (Number.isFinite(a.duration) && a.duration > 0) { total = a.duration; timerTotal = total; }
+      });
+      a.addEventListener('ended', () => { audioEnded = true; finaliza(); });
+      a.addEventListener('error', () => { if (audioEl === a) { audioEl = null; tentar(); } });
+      adota(a);
+      const p = a.play();
+      if (p && p.then) p.then(() => adota(a)).catch(() => { if (audioEl === a) { audioEl = null; tentar(); } });
+    };
+    tentar();
+  }
+
+  const tick = now => {
+    const el = audioEl ? audioEl.currentTime : (now - t0) / 1000;
+    const pct = Math.min(1, el / total);
+    onProgress(pct, el, total);
+    if (pct >= 1.6 && speaking) speaking = false; // fallback: voz travada não bloqueia a tela
+    const terminou = audioEl ? (audioEnded || el >= total - 0.1) : pct >= 1;
+    if (terminou && !speaking) { unlocked = true; onProgress(1, total, total); updateNav(); return; }
+    raf = requestAnimationFrame(tick);
+  };
+  raf = requestAnimationFrame(tick);
+  // rede de segurança: se o áudio falhar em silêncio, a tela não fica presa
+  seguranca = setTimeout(finaliza, (Math.max(total, tela.dur) + 4) * 1000);
+}
+
+/* ---------- navegação ---------- */
+function go(v) { stopAll(); fechaCrono(); view = v; render(); window.scrollTo({ top: 0, behavior: 'instant' }); }
+const goTela = (mi, si) => {
+  const m = DATA.modules[mi];
+  if (m && m.telas.length) return go({ t: 'tela', mi, si });
+  goMod(m ? mi : mi - 1); // módulo sem telas (avaliação final): abre a tela do módulo
+};
+const goMod = mi => go({ t: 'mod', mi });
+const goQuiz = mi => { novaProva(mi); go({ t: 'quiz', mi }); };
+const goCert = () => go({ t: 'cert' });
+const temRodada = mi => !!(RODADA[String(DATA.modules[mi].num)]);
+const goRodada = mi => go({ t: 'rodada', mi });
+const goReflexao = mi => go({ t: 'reflexao', mi });
+
+/* ---------- cronômetro de tempo efetivo por bloco ---------- */
+const PONTOS = [100, 200, 300, 500, 1000];
+const ROTA = { tela: 'm', mod: 'm', quiz: 'q', rodada: 'r', reflexao: 'f' };
+let crono = { id: null, t0: 0 };
+
+function blocoId(v) {
+  if (v.t === 'cert') return 'cert';
+  const p = ROTA[v.t];
+  return p ? p + DATA.modules[v.mi].num : 'menu';
+}
+function fechaCrono() {
+  if (!crono.id) return;
+  const s = (performance.now() - crono.t0) / 1000, id = crono.id;
+  crono.id = null; crono.t0 = 0;
+  if (s < 0.5) return;
+  S.tempo[id] = (S.tempo[id] || 0) + s;
+  save();
+}
+function abreCrono(id) {
+  if (crono.id === id) return;
+  fechaCrono();
+  crono.id = id; crono.t0 = performance.now();
+}
+const tempoBloco = id => S.tempo[id] || 0;
+const tempoTotal = () => Object.keys(S.tempo).reduce((a, k) => a + (S.tempo[k] || 0), 0);
+const placarCurso = () => Object.keys(S.rodada).reduce((a, k) => a + (S.rodada[k].score || 0), 0);
+function hms(seg) {
+  seg = Math.max(0, Math.round(seg));
+  const h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60), s = seg % 60;
+  return h + ':' + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+}
+function pintaCrono() {
+  const el = $('#crono');
+  if (!el) return;
+  const id = crono.id || blocoId(view);
+  const agora = crono.id ? (performance.now() - crono.t0) / 1000 : 0;
+  el.innerHTML = '⏱ <b>' + hms(tempoBloco(id) + agora) + '</b> neste bloco · ' + hms(tempoTotal() + agora);
+  el.title = 'Tempo efetivo desta atividade e do curso inteiro';
+}
+setInterval(pintaCrono, 1000);
+let saiuEm = 0;
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { saiuEm = Date.now(); fechaCrono(); stopAll(); return; }
+  abreCrono(blocoId(view));
+  const fora = saiuEm ? Date.now() - saiuEm : 0;
+  saiuEm = 0;
+  if (fora > 1200 && view.t !== 'menu') {
+    view = { t: 'menu' }; render(); window.scrollTo({ top: 0, behavior: 'instant' });
+    aviso('Você saiu da tela do curso — o curso voltou ao início. Use "Continuar de onde parei" para retomar.');
+  }
+});
+
+function nextUnseen() {
+  for (let mi = 0; mi < DATA.modules.length; mi++) {
+    if (!modOpen(mi)) break;
+    const m = DATA.modules[mi];
+    for (let si = 0; si < m.telas.length; si++) if (!S.seen[key(mi, si)]) return { mi, si };
+    if (!modDone(mi)) return { mi, si: 'quiz' };
+  }
+  return null;
+}
+
+function barTop() {
+  const done = Object.keys(S.seen).length;
+  $('#barTop').style.width = Math.round((done / totalScreens) * 100) + '%';
+  const mAtual = view.mi === undefined ? null : DATA.modules[view.mi];
+  $('#crumb').textContent =
+    view.t === 'menu' ? 'Menu do curso'
+    : view.t === 'cert' ? 'Certificado'
+    : ehFinal(view.mi)
+      ? 'Avaliação final' + (view.t === 'quiz' ? ` · ${SORTEIO_FINAL} questões` : '')
+    : `Módulo ${mAtual.num} de ${DATA.modules.filter(m => !m.final).length}`
+      + (view.t === 'tela' ? ` · tela ${view.si + 1} de ${mAtual.telas.length}` : '')
+      + (view.t === 'quiz' ? ' · avaliação do módulo' : '')
+      + (view.t === 'rodada' ? ' · rodada de ouro' : '')
+      + (view.t === 'reflexao' ? ' · reflexão' : '');
+}
+
+
+/* ---------- cenas animadas ---------- */
+// Tipo de cena por tela; o resto cai em "lista" (quando o texto tem ·) ou "destaque".
+const CENA_TIPO = {
+  "1.6": "pare", "1.8": "colunas",
+  "2.2": "medidor", "2.3": "lista", "2.7": "escada",
+  "3.2": "colunas", "3.3": "lista",
+  "7.2": "triangulo", "7.3": "lista", "7.4": "lista",
+  "8.2": "passos", "8.5": "passos",
+  "10.2": "passos", "10.3": "lista"
+};
+
+function itensDaTela(t) {
+  return (t.texto || "").replace(/["“”]/g, "").split("·")
+    .map(x => {
+      let s = x.trim().replace(/[.;]+$/, "");
+      const virg = s.indexOf(",");
+      if (virg > 0 && virg <= 30) s = s.slice(0, virg);
+      s = s.trim();
+      return s.length > 52 ? s.slice(0, 50).trim() + "…" : s;
+    })
+    .filter(Boolean).slice(0, 7);
+}
+
+// telas que têm vídeo próprio: a cena vira o vídeo, com a voz dele
+const VIDEO_TELAS = {};
+
+// ilustração de cada tela (gerada pelo aluno; mapa em img-mapa.js / preparar-imagens.py)
+const IMG_TELAS = __IMG_TELAS__;
+
+const CENA_REPETE = ["lista", "passos", "escada", "colunas"];
+function tipoDaCena(t) {
+  const itens = itensDaTela(t);
+  // tela de capa ("Módulo 1 · ...") vira frase única, sem repetir o selo do módulo
+  if (/^M[óo]dulo\s/i.test(itens[0] || "")) return "destaque";
+  return CENA_TIPO[t.n] || (itens.length > 1 ? "lista" : "destaque");
+}
+const textoSemCapa = t => (t.texto || "")
+  .replace(/^["“]/g, "").replace(/["”]$/g, "")
+  .replace(/^M[óo]dulo\s*\d+\s*·\s*/i, "").trim();
+// quando a cena já mostra os itens, a legenda viraria repetição
+function repeteTexto(t) {
+  // com ilustração, o texto fica no painel sobre a imagem: a legenda duplicaria
+  if (IMG_TELAS[t.n]) return true;
+  const capa = /^M[óo]dulo\s/i.test(itensDaTela(t)[0] || "");
+  return capa || CENA_REPETE.includes(tipoDaCena(t));
+}
+
+function cenaHTML(t) {
+  if (VIDEO_TELAS[t.n]) {
+    return `<div class="cena"><video id="czVideo" class="cz-video" src="${VIDEO_TELAS[t.n]}" playsinline preload="auto"></video></div>`;
+  }
+  const tipo = tipoDaCena(t);
+  const foto = IMG_TELAS[t.n];
+  // tela que declara cena ganha movimento próprio e duração = narração
+  const mov = foto && t.cena && t.cena.mov ? `cz-foto mov-${t.cena.mov}` : 'cz-foto';
+  const movDur = foto && t.cena && t.cena.mov ? ` style="--dur:${t.dur}s"` : '';
+  const fundo = foto
+    ? `<img class="${mov}"${movDur} src="${foto}" alt="" loading="eager" decoding="async"><div class="cz-scrim"></div>`
+    : '<div class="cz-bg"></div><div class="cz-grid"></div>';
+  // sobre a ilustração, o texto vai num painel na base, sem cobrir a arte
+  const caixa = foto ? "cz-painel" : "cz-center";
+  const asca = '<path d="M6 16 C 60 4, 180 4, 236 12" />';
+
+  if (tipo === "lista") {
+    const itens = itensDaTela(t);
+    return `<div class="cena">${fundo}<div class="${caixa}"><div class="cz-itens">` +
+      itens.map((x, i) => `<div class="el cz-item"><span class="cz-n">${i + 1}</span><span>${esc(x)}</span></div>`).join("") +
+      `</div></div></div>`;
+  }
+
+  if (tipo === "passos") {
+    const itens = itensDaTela(t);
+    return `<div class="cena">${fundo}<div class="${caixa}"><div class="cz-steps">` +
+      itens.map((x, i) => `<div class="el cz-step"><span class="cz-n">${i + 1}</span><span>${esc(x)}</span></div>`).join("") +
+      `</div></div></div>`;
+  }
+
+  if (tipo === "medidor") {
+    return `<div class="cena">${fundo}<div class="${caixa}">
+      <div class="cz-gauge" id="czGauge">
+        <div class="lbl">chance × gravidade</div>
+        <div class="bar"><i></i></div>
+        <div class="cz-item" style="font-size:11.5px"><span class="cz-n">!</span><span>${esc(itensDaTela(t)[0] || t.texto || "")}</span></div>
+      </div></div></div>`;
+  }
+
+  if (tipo === "escada") {
+    const itens = itensDaTela(t).slice(0, 5);
+    const alturas = [54, 72, 90, 108, 126];
+    return `<div class="cena">${fundo}<div class="${caixa}"><div class="cz-escada">` +
+      itens.map((x, i) => `<div class="el cz-deg" data-i="${i}">
+          <div class="cap">${esc(x.replace(/^\d+\s*/, ""))}</div>
+          <div class="col" style="height:${alturas[i]}px"></div>
+        </div>`).join("") +
+      `</div></div></div>`;
+  }
+
+  if (tipo === "triangulo") {
+    return `<div class="cena">${fundo}<div class="${caixa}">
+      <svg class="cz-svg" viewBox="0 0 240 200" aria-hidden="true">
+        <path class="side" d="M120 24 L216 176" style="transition-delay:0s" />
+        <path class="side" d="M216 176 L24 176" style="transition-delay:.9s" />
+        <path class="side" d="M24 176 L120 24" style="transition-delay:1.8s" />
+        <text x="150" y="92">calor</text>
+        <text x="88" y="196">combustível</text>
+        <text x="18" y="92">oxigênio</text>
+      </svg></div></div>`;
+  }
+
+  if (tipo === "pare") {
+    return `<div class="cena">${fundo}<div class="${caixa}"><div class="cz-pare" id="czPare">
+      <div class="selo">PARE</div>
+      <div class="cz-item" style="font-size:11.5px;max-width:34ch"><span>${esc(t.texto || "")}</span></div>
+      </div></div></div>`;
+  }
+
+  if (tipo === "colunas") {
+    const itens = itensDaTela(t).slice(0, 6);
+    const alturas = [86, 104, 74, 118, 92, 66];
+    return `<div class="cena">${fundo}<div class="${caixa}">
+      <div class="cz-cols">` +
+      (itens.length ? itens.map((x, i) => `<div class="el cz-col${i === itens.length - 1 ? " dest" : ""}" style="height:${alturas[i % 6]}px" title="${esc(x)}"></div>`).join("")
+        : [86, 104, 74, 118].map((h, i) => `<div class="el cz-col${i === 3 ? " dest" : ""}" style="height:${h}px"></div>`).join("")) +
+      `</div></div></div>`;
+  }
+
+  // destaque: frase única com traço desenhado
+  return `<div class="cena">${fundo}<div class="${caixa}">
+    <div class="el cz-big">${esc(textoSemCapa(t))}
+      <svg viewBox="0 0 300 18" aria-hidden="true">${asca}</svg>
+    </div></div></div>`;
+}
+
+let cenaTimers = [];
+function paraCena() {
+  cenaTimers.forEach(clearTimeout);
+  cenaTimers = [];
+}
+
+function rodaCena(total, atraso = 0) {
+  const raiz = document.querySelector('.scene');
+  if (!raiz) return;
+  const elementos = [...raiz.querySelectorAll('.el')];
+  const totalMs = Math.max(4000, (total || 20) * 1000);
+  const passo = Math.min(2600, Math.max(550, (totalMs * 0.5) / Math.max(1, elementos.length)));
+  elementos.forEach((el, i) => {
+    cenaTimers.push(setTimeout(() => el.classList.add('on'), atraso + i * passo));
+    // colunas da escada acendem de baixo para cima (do EPI para a eliminação)
+    if (el.classList.contains('cz-deg')) el.style.transitionDelay = '0s';
+  });
+  const medidor = raiz.querySelector('#czGauge');
+  if (medidor) cenaTimers.push(setTimeout(() => medidor.classList.add('on'), atraso + 300));
+  const pare = raiz.querySelector('#czPare');
+  if (pare) cenaTimers.push(setTimeout(() => pare.classList.add('on'), atraso + 900));
+  raiz.querySelectorAll('.cz-svg .side').forEach(p => cenaTimers.push(setTimeout(() => p.classList.add('on'), atraso + 200)));
+  raiz.querySelectorAll('.cz-big').forEach(b => cenaTimers.push(setTimeout(() => b.classList.add('on'), atraso + 500)));
+  raiz.querySelectorAll('.cz-escada').forEach(l => {
+    [...l.querySelectorAll('.cz-deg')].forEach((d, i) => cenaTimers.push(setTimeout(() => d.classList.add('on'), atraso + i * 900)));
+  });
+}
+
+function reiniciaCena(atraso = 0) {
+  paraCena();
+  const raiz = document.querySelector('.scene');
+  if (!raiz) return;
+  raiz.querySelectorAll('.el, .cz-gauge, .cz-pare, .cz-svg .side, .cz-big, .cz-deg')
+    .forEach(el => el.classList.remove('on'));
+  cenaTimers.push(setTimeout(() => rodaCena(timerTotal, atraso), 80));
+}
+
+/* ---------- views ---------- */
+function viewMenu() {
+  const done = Object.keys(S.seen).length;
+  const pct = Math.round((done / totalScreens) * 100);
+  const nx = nextUnseen();
+  const allDone = DATA.modules.every((m, i) => modDone(i));
+  return `
+  <section class="card hero">
+    <div class="kicker">SSTHoje · treinamento narrado</div>
+    <h1>NR-17 — Ergonomia e riscos psicossociais</h1>
+    <p class="lead">Curso autodidático narrado, em ${DATA.modules.filter(m => !m.final).length} módulos. Cada tela tem narração e cena. Ao fim de cada módulo: a avaliação, a Rodada de Ouro com cinco questões e duas perguntas de reflexão. Os módulos estão todos liberados: você pode abrir qualquer um e fazer a avaliação na ordem que quiser. Dentro do módulo, cada tela abre quando a anterior termina. No fim, a avaliação final: ${SORTEIO_FINAL} questões sorteadas de um banco de ${DATA.modules[DATA.modules.length - 1].quiz.length}, valendo 1 ponto por acerto, aprovação com ${Math.ceil(SORTEIO_FINAL * 0.8)} pontos e ${TENTATIVAS_FINAL} tentativas — a cada tentativa as perguntas e as alternativas são embaralhadas.</p>
+    <div class="stats">
+      <div><b>${DATA.modules.length}</b>módulos</div>
+      <div><b>${totalScreens}</b>telas</div>
+      <div><b>${Math.round(DATA.totalSeconds / 60)} min</b>de narração</div>
+      <div><b>${pct}%</b>concluído</div>
+      <div><b>${hms(tempoTotal())}</b>tempo efetivo</div>
+      ${placarCurso() ? `<div><b>${placarCurso()}</b>pts na Rodada de Ouro</div>` : ''}
+    </div>
+    <div class="actions">
+      ${nx ? `<button class="btn btn-primary" id="goContinue">${done ? 'Continuar de onde parei' : 'Começar o curso'}</button>` : ''}
+      ${allDone ? `<button class="btn" id="goCert">Ver certificado</button>` : ''}
+      <button class="btn btn-ghost" id="goModules">Escolher módulo</button>
+    </div>
+  </section>
+
+  <section class="mlist">
+    ${DATA.modules.map((m, mi) => {
+      const open = modOpen(mi), isDone = modDone(mi);
+      const mins = Math.round(m.telas.reduce((a, t) => a + t.dur, 0) / 60);
+      const score = S.quiz[mi] ? ` · ${S.quiz[mi].score}/${S.quiz[mi].total} ${ehFinal(mi) ? 'pontos' : 'acertos'}` : '';
+      return `<button class="card mrow" data-mod="${mi}" ${open ? '' : 'disabled'}>
+        <span class="mnum">${m.num}</span>
+        <span>
+          <h3>${esc(m.title)}</h3>
+          <div class="meta">${ehFinal(mi) ? `banco de ${m.quiz.length} questões · sorteio de ${SORTEIO_FINAL} · ${TENTATIVAS_FINAL} tentativas` : `${m.telas.length} telas · ${mins} min${score}`}</div>
+        </span>
+        <span class="chip ${isDone ? 'done' : open ? 'open' : 'lock'}">${isDone ? 'Concluído' : open ? 'Disponível' : 'Bloqueado'}</span>
+      </button>`;
+    }).join('')}
+  </section>
+
+  <p class="note" style="max-width:80ch">
+    Conteúdo educativo. Não substitui a norma, o PGR do seu estabelecimento nem avaliação de profissional de saúde.
+    Antes de publicar: revisão técnica por profissional legalmente habilitado (o certificado exige nome e qualificação do instrutor).
+  </p>`;
+}
+
+function viewMod(mi) {
+  const m = DATA.modules[mi];
+  const mins = Math.round(m.telas.reduce((a, t) => a + t.dur, 0) / 60);
+  if (ehFinal(mi)) {
+    const prev = S.quiz[mi];
+    return `
+  <section class="card pad">
+    <div class="kicker" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700">Avaliação final</div>
+    <h1 style="font-size:clamp(21px,3vw,28px);margin:6px 0 10px">${esc(m.title)}</h1>
+    <p class="lead" style="color:var(--muted);max-width:75ch">${esc(m.objetivo)}</p>
+    <p style="font-size:13px;color:var(--muted);margin-top:12px"><b>Como funciona:</b> ${esc(m.base)}</p>
+    <div class="stats">
+      <div><b>${SORTEIO_FINAL}</b>questões sorteadas</div>
+      <div><b>${m.quiz.length}</b>questões no banco</div>
+      <div><b>${Math.ceil(SORTEIO_FINAL * 0.8)}/${SORTEIO_FINAL}</b>pontos para aprovar</div>
+      <div><b>${TENTATIVAS_FINAL}</b>tentativas</div>
+      ${prev ? `<div><b>${prev.score} de ${prev.total}</b>pontos · melhor resultado</div>` : ''}
+    </div>
+    <p style="font-size:13px;color:var(--muted);margin-top:12px">A cada tentativa, a ordem das perguntas e das alternativas muda, e questões erradas podem voltar.</p>
+    <div class="actions">
+      <button class="btn btn-primary" id="startFinal">${prev && prev.passed ? 'Refazer a avaliação final' : 'Iniciar avaliação final'}</button>
+      <button class="btn btn-ghost" id="backMenu">Voltar ao menu</button>
+    </div>
+  </section>`;
+  }
+  return `
+  <section class="card pad">
+    <div class="kicker" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700">Módulo ${m.num}</div>
+    <h1 style="font-size:clamp(21px,3vw,28px);margin:6px 0 10px">${esc(m.title)}</h1>
+    <p class="lead" style="color:var(--muted);max-width:75ch">${esc(m.objetivo)}</p>
+    <p style="font-size:13px;color:var(--muted);margin-top:12px"><b>Base normativa:</b> ${esc(m.base)}</p>
+    <div class="stats">
+      <div><b>${m.telas.length}</b>telas</div>
+      <div><b>${mins} min</b>de narração</div>
+      <div><b>${ehFinal(mi) ? SORTEIO_FINAL : m.quiz.length}</b>questões</div>
+      <div><b>${hms(tempoBloco('m' + m.num))}</b>tempo neste módulo</div>
+      ${S.quiz[mi] ? `<div><b>${S.quiz[mi].score}/${S.quiz[mi].total}</b>última nota</div>` : ''}
+      ${S.rodada[m.num] ? `<div><b>${S.rodada[m.num].score}</b>pts na rodada</div>` : ''}
+    </div>
+    <div class="actions">
+      <button class="btn btn-primary" id="startMod">${S.seen[key(mi, 0)] ? 'Rever o módulo' : 'Iniciar módulo'}</button>
+      <button class="btn" id="irQuiz">Avaliação do módulo</button>
+      ${temRodada(mi) ? `<button class="btn" id="irRodada">Rodada de Ouro</button>` : ''}
+      ${temRodada(mi) ? `<button class="btn" id="irReflexao">Reflexão</button>` : ''}
+      <button class="btn btn-ghost" id="backMenu">Voltar ao menu</button>
+    </div>
+    <details style="margin-top:18px">
+      <summary>Telas deste módulo</summary>
+      <ol style="font-size:13.5px;color:var(--muted);margin:8px 0 0;padding-left:20px">
+        ${m.telas.map((t, si) => `<li><button class="skip" data-tela="${si}">${esc(t.n + ' · ' + t.title)}</button></li>`).join('')}
+      </ol>
+    </details>
+  </section>`;
+}
+
+function viewTelaRender(mi, si) {
+  const m = DATA.modules[mi], t = m.telas[si];
+  const c = COLORS[(m.num - 1) % COLORS.length];
+  return `
+  <section class="stage">
+    <div>
+      <div class="scene${tipoDaCena(t) === "pare" ? " freeze" : ""}${repeteTexto(t) ? "" : " com-caption"}" style="--c:${c};--dur:${t.dur}s" role="img" aria-label="Cena ${t.n}: ${esc(t.imagem)}">
+        <div class="row"><span class="badge">Módulo ${m.num}</span><span class="num">${t.n}</span></div>
+        ${cenaHTML(t)}
+        ${repeteTexto(t) ? "" : `<div class="caption">${esc(t.texto)}</div>`}
+      </div>
+
+      <div class="player">
+        <button class="btn btn-primary btn-sm" id="btnPlay">▶ Ouvir</button>
+        <div class="track"><i id="trackFill"></i></div>
+        <div class="time" id="timeLbl">0:00 / ${hhmm(t.dur)}</div>
+        <button class="btn btn-sm" id="btnPrev" ${si === 0 ? 'disabled' : ''}>← Anterior</button>
+        <button class="btn btn-sm" id="btnNext" disabled>Próxima →</button>
+      </div>
+      <button class="skip" id="btnSkip" style="margin-top:8px">pular o tempo desta tela</button>
+    </div>
+
+    <aside class="side">
+      <div class="card pad">
+        <div class="transcript">
+          <div class="lbl">Narração · ${esc(t.title)}</div>
+          <p id="narration" aria-live="polite">${esc(t.narracao)}</p>
+        </div>
+        <details style="margin-top:16px">
+          <summary>Notas de produção</summary>
+          <div class="tp">
+            <div><b>Cena (IA):</b> ${esc(t.imagem)}</div>
+            <div><b>Animação:</b> ${esc(t.animacao)}</div>
+            <div><b>Acessibilidade:</b> ${esc(t.acessibilidade)}</div>
+            <div><b>Duração da narração:</b> ${hhmm(t.dur)} (medida no áudio gerado)</div>
+          </div>
+        </details>
+      </div>
+      <div class="card pad" style="font-size:13px;color:var(--muted)">
+        <b style="color:var(--ink)">Módulo ${m.num}</b> · ${esc(m.title)}
+        <div style="margin-top:6px">${si + 1} de ${m.telas.length} telas</div>
+      </div>
+    </aside>
+  </section>`;
+}
+
+function viewQuizRender(mi) {
+  const m = DATA.modules[mi];
+  if (!prova || prova.mi !== mi) novaProva(mi);
+  if (ehFinal(mi) && !(S.quiz[mi] && S.quiz[mi].passed) && prova.tentativa > TENTATIVAS_FINAL) {
+    return `
+  <section class="card pad">
+    <div class="kicker" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700">Avaliação final</div>
+    <h1 style="font-size:clamp(20px,3vw,26px);margin:6px 0 6px">${esc(m.title)}</h1>
+    <p style="color:var(--muted);font-size:14px;max-width:75ch">As ${TENTATIVAS_FINAL} tentativas desta avaliação foram usadas sem alcançar ${Math.ceil(SORTEIO_FINAL * 0.8)} pontos de ${SORTEIO_FINAL}. Procure o instrutor para revisar o conteúdo e liberar uma nova tentativa.</p>
+    <div class="actions"><button class="btn btn-ghost" id="backMenu2">Voltar ao menu</button></div>
+  </section>`;
+  }
+  const final = ehFinal(mi), qs = prova.qs, total = qs.length;
+  const intro = final
+    ? `${total} questões sorteadas de um banco de ${m.quiz.length}, valendo 1 ponto por acerto: ${total} pontos no total. Aprovação com ${Math.ceil(total * 0.8)} pontos. Tentativa ${prova.tentativa} de ${TENTATIVAS_FINAL}: a cada tentativa a ordem das perguntas e das alternativas muda, e as questões erradas podem voltar.`
+    : `${total} questões. Aprovação com 80% — ${Math.ceil(total * 0.8)} acertos. A ordem das perguntas e das alternativas muda a cada tentativa.`;
+  return `
+  <section class="card pad">
+    <div class="kicker" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700">${final ? 'Avaliação final' : `Avaliação do módulo ${m.num}`}</div>
+    <h1 style="font-size:clamp(20px,3vw,26px);margin:6px 0 6px">${esc(m.title)}</h1>
+    <p style="color:var(--muted);font-size:14px">${intro}</p>
+    <form id="quizForm">
+      ${qs.map((q, qi) => `
+        <div class="q card pad" style="margin-top:14px;box-shadow:none" data-q="${qi}">
+          <h4><span>${qi + 1}.</span> ${esc(q.q)}</h4>
+          ${q.opts.map((o, oi) => `
+            <label class="opt" data-opt="${oi}">
+              <input type="radio" name="q${qi}" value="${oi}" required />
+              <span>${esc(o)}</span>
+            </label>`).join('')}
+          <div class="fb" hidden></div>
+        </div>`).join('')}
+      <div class="actions">
+        <button class="btn btn-primary" type="submit" id="btnCorrigir">Corrigir</button>
+        <button class="btn btn-ghost" type="button" id="backMenu2">Voltar ao menu</button>
+      </div>
+    </form>
+    <div id="quizResult"></div>
+  </section>`;
+}
+
+function viewRodadaRender(mi) {
+  const m = DATA.modules[mi];
+  return `
+  <section class="card pad">
+    <div class="kicker" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700">Rodada de Ouro · módulo ${m.num}</div>
+    <h1 style="font-size:clamp(20px,3vw,26px);margin:6px 0 6px">${esc(m.title)}</h1>
+    <p style="color:var(--muted);font-size:14px;max-width:75ch">Cinco questões de fixação, com pontos crescentes. <b style="color:var(--ink)">Não vale nota:</b> errar não elimina ninguém e não trava o módulo — a explicação aparece na hora.</p>
+    <div id="rodadaBox" class="rod" style="margin-top:16px"></div>
+    <div class="actions">
+      <button class="btn btn-ghost" id="backMenu4">Voltar ao menu</button>
+    </div>
+  </section>`;
+}
+
+function viewReflexaoRender(mi) {
+  const m = DATA.modules[mi];
+  const r = (RODADA[String(m.num)] || {}).reflexao || [];
+  const salvo = S.reflexao[m.num] || {};
+  const proximo = mi + 1 < DATA.modules.length ? 'Ir ao módulo ' + DATA.modules[mi + 1].num : 'Concluir o curso';
+  return `
+  <section class="card pad">
+    <div class="kicker" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700">Reflexão · módulo ${m.num}</div>
+    <h1 style="font-size:clamp(20px,3vw,26px);margin:6px 0 6px">${esc(m.title)}</h1>
+    <p style="color:var(--muted);font-size:14px;max-width:75ch">Duas perguntas para trazer o módulo para o seu posto. Ficam salvas neste navegador e servem de base para o plano de ação do fim do curso.</p>
+    <div class="refl" style="margin-top:16px">
+      ${r.map((x, i) => `
+        <div class="campo">
+          <label for="refl${i}">${i + 1}. ${esc(x.p)}</label>
+          <span class="sub">${esc(x.dica)}</span>
+          <textarea id="refl${i}" data-refl="${i}" placeholder="Escreva em duas ou três frases.">${esc(salvo['r' + i] || '')}</textarea>
+        </div>`).join('')}
+    </div>
+    <div class="salvo" id="salvoRefl"></div>
+    <div class="actions">
+      <button class="btn btn-primary" id="fimRefl">${proximo}</button>
+      <button class="btn btn-ghost" id="backMenu5">Voltar ao menu</button>
+    </div>
+  </section>`;
+}
+
+function wireRodada() {
+  const mi = view.mi, m = DATA.modules[mi];
+  const banco = (RODADA[String(m.num)] || {}).perguntas || [];
+  const box = $('#rodadaBox');
+  if (!box) return;
+  if (!banco.length) { box.innerHTML = '<p>Rodada indisponível para este módulo.</p>'; return; }
+
+  const jogo = { i: 0, pts: 0, acertos: 0, usadas: { pgr: false, turma: false, elimina: false }, bloqueado: false };
+  let timerTurma = 0;
+
+  const placar = () => {
+    let outros = 0;
+    Object.keys(S.rodada).forEach(k => { if (+k !== m.num) outros += S.rodada[k].score || 0; });
+    return outros + jogo.pts;
+  };
+
+  const fim = () => {
+    clearInterval(timerTurma);
+    const max = PONTOS.reduce((a, b) => a + b, 0);
+    const ant = S.rodada[m.num];
+    if (!ant || jogo.pts > ant.score) S.rodada[m.num] = { score: jogo.pts, max, acertos: jogo.acertos, total: banco.length };
+    else ant.acertos = Math.max(ant.acertos || 0, jogo.acertos);
+    save(); buildDrawer();
+    box.innerHTML = `
+      <div class="placar">
+        <div><div class="lbl">Rodada</div><div class="pt">${jogo.pts} / ${max}</div></div>
+        <div><div class="lbl">Acertos</div><div class="pt">${jogo.acertos}/${banco.length}</div></div>
+        <div><div class="lbl">Placar acumulado no curso</div><div class="pt">${placar()}</div></div>
+        <div class="barra"><i style="width:100%"></i></div>
+      </div>
+      <div class="card pad">
+        <h2 style="font-size:19px">Rodada concluída — ${jogo.pts} de ${max} pontos</h2>
+        <p style="color:var(--muted);font-size:14px;margin-top:6px">Melhor placar neste módulo: <b style="color:var(--ink)">${S.rodada[m.num].score}</b> pontos. Esta rodada não entra na nota: a aprovação do módulo continua sendo a avaliação de ${m.quiz.length} questões.</p>
+        <div class="actions">
+          <button class="btn btn-primary" id="irRefl">Ir para a reflexão →</button>
+          <button class="btn" id="refazerRod">Refazer a rodada</button>
+          <button class="btn btn-ghost" id="toMenuRod">Menu</button>
+        </div>
+      </div>`;
+    $('#irRefl').onclick = () => goReflexao(mi);
+    $('#refazerRod').onclick = () => wireRodada();
+    $('#toMenuRod').onclick = () => go({ t: 'menu' });
+  };
+
+  const responder = oi => {
+    if (jogo.bloqueado) return;
+    jogo.bloqueado = true;
+    clearInterval(timerTurma);
+    const q = banco[jogo.i], acertou = oi === q.correct;
+    box.querySelectorAll('.optbtn').forEach(b => {
+      const i = +b.dataset.op;
+      b.disabled = true;
+      if (i === q.correct) b.classList.add('right');
+      else if (i === oi) b.classList.add('wrong');
+    });
+    if (acertou) { jogo.pts += PONTOS[jogo.i]; jogo.acertos++; }
+    const pt = $('#ptsRod'); if (pt) pt.textContent = jogo.pts;
+    $('#fbRod').innerHTML = `
+      <div class="fb-box ${acertou ? 'ok' : 'no'}">
+        <strong>${acertou ? 'Correto · +' + PONTOS[jogo.i] + ' pontos' : 'Não foi essa — e a rodada não elimina ninguém'}</strong>
+        ${esc(q.feedback)}
+      </div>
+      <div class="actions">
+        <button class="btn btn-primary" id="proxRod">${jogo.i === banco.length - 1 ? 'Ver resultado' : 'Próxima questão →'}</button>
+      </div>`;
+    $('#proxRod').onclick = () => {
+      jogo.i++; jogo.bloqueado = false;
+      if (jogo.i >= banco.length) fim(); else pinta();
+    };
+  };
+
+  const pinta = () => {
+    clearInterval(timerTurma);
+    const q = banco[jogo.i];
+    box.innerHTML = `
+      <div class="placar">
+        <div><div class="lbl">Questão</div><div class="pt">${jogo.i + 1}/5</div></div>
+        <div><div class="lbl">Pontos na rodada</div><div class="pt" id="ptsRod">${jogo.pts}</div></div>
+        <div><div class="lbl">Placar do curso</div><div class="pt">${placar()}</div></div>
+        <div class="barra"><i style="width:${jogo.i * 20}%"></i></div>
+      </div>
+      <div class="card pad">
+        <div class="kicker" style="font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700">Vale ${PONTOS[jogo.i]} pontos</div>
+        <p class="pergunta-txt">${esc(q.q)}</p>
+        <div style="display:grid;gap:8px" id="opts">
+          ${q.opts.map((o, oi) => `<button class="optbtn" data-op="${oi}"><span class="letra">${'ABCD'[oi]}</span><span>${esc(o)}</span></button>`).join('')}
+        </div>
+        <div class="ajudas">
+          <button class="ajuda" data-aj="pgr" ${jogo.usadas.pgr ? 'disabled' : ''}>📋 Consultar o PGR</button>
+          <button class="ajuda" data-aj="turma" ${jogo.usadas.turma ? 'disabled' : ''}>🙋 Perguntar à turma</button>
+          <button class="ajuda" data-aj="elimina" ${jogo.usadas.elimina ? 'disabled' : ''}>✂️ Eliminar duas</button>
+        </div>
+        <div id="ajudaBox"></div>
+        <div id="fbRod"></div>
+      </div>`;
+
+    box.querySelectorAll('.optbtn').forEach(b => { b.onclick = () => responder(+b.dataset.op); });
+
+    const aPgr = box.querySelector('[data-aj="pgr"]');
+    aPgr.onclick = () => {
+      jogo.usadas.pgr = true; aPgr.disabled = true;
+      $('#ajudaBox').innerHTML = `<div class="callout"><b>Trecho do inventário / PGR</b>${esc(q.dica)}</div>`;
+    };
+
+    const aTurma = box.querySelector('[data-aj="turma"]');
+    aTurma.onclick = () => {
+      jogo.usadas.turma = true; aTurma.disabled = true;
+      const alvo = $('#ajudaBox');
+      let n = 20;
+      alvo.innerHTML = `<div class="callout"><b>Perguntar à turma</b>Vire para o colega ao lado e decidam juntos. <span id="contTurma">${n}</span> segundos… <button class="skip" id="pulaTurma">estou sozinho, seguir</button></div>`;
+      timerTurma = setInterval(() => {
+        n--;
+        const c = $('#contTurma');
+        if (!c) { clearInterval(timerTurma); return; }
+        if (n <= 0) {
+          clearInterval(timerTurma);
+          alvo.innerHTML = '<div class="callout"><b>Perguntar à turma</b>Tempo encerrado. Responda com o que você e o colega concluíram.</div>';
+          return;
+        }
+        c.textContent = n;
+      }, 1000);
+      $('#pulaTurma').onclick = () => {
+        clearInterval(timerTurma);
+        alvo.innerHTML = '<div class="callout"><b>Perguntar à turma</b>Sem colega por perto: escreva sua hipótese em uma frase e siga. A explicação vem depois da resposta.</div>';
+      };
+    };
+
+    const aElim = box.querySelector('[data-aj="elimina"]');
+    aElim.onclick = () => {
+      jogo.usadas.elimina = true; aElim.disabled = true;
+      const erradas = q.opts.map((_, i) => i).filter(i => i !== q.correct).sort(() => Math.random() - 0.5).slice(0, 2);
+      erradas.forEach(i => {
+        const b = box.querySelector('[data-op="' + i + '"]');
+        if (b) { b.disabled = true; b.classList.add('elim'); }
+      });
+      $('#ajudaBox').innerHTML = '<div class="callout"><b>Eliminar duas</b>Duas alternativas erradas saíram. Restam duas — e uma delas é a resposta.</div>';
+    };
+  };
+
+  pinta();
+}
+
+function wireReflexao() {
+  const mi = view.mi, m = DATA.modules[mi];
+  const salvo = S.reflexao[m.num] || (S.reflexao[m.num] = {});
+  document.querySelectorAll('[data-refl]').forEach(t => {
+    t.oninput = () => {
+      salvo['r' + t.dataset.refl] = t.value;
+      salvo.em = new Date().toISOString().slice(0, 10);
+      save();
+      const el = $('#salvoRefl');
+      if (!el) return;
+      const palavras = t.value.trim() ? t.value.trim().split(/\s+/).length : 0;
+      el.textContent = 'Salvo neste navegador · ' + (palavras ? palavras + (palavras === 1 ? ' palavra' : ' palavras') : 'campo em branco');
+    };
+  });
+  $('#fimRefl').onclick = () => {
+    if (mi + 1 < DATA.modules.length) goTela(mi + 1, 0);
+    else goCert();
+  };
+}
+
+function certMarkup() {
+  const c = S.cert || {};
+  const mods = DATA.modules.map(m => m.title);
+  const totalMin = Math.round(DATA.totalSeconds / 60);
+  return `
+  <section class="card pad">
+    <h1 style="font-size:clamp(20px,3vw,26px)">Certificado</h1>
+    <p style="color:var(--muted);font-size:14px;margin-top:6px">A NR-01 exige sete campos (item 1.7.1.1). Preencha os que faltam — o conteúdo programático e a carga horária são calculados do curso.</p>
+    <div class="form">
+      <div class="field"><label for="fNome">Nome do trabalhador</label><input id="fNome" value="${esc(c.nome || '')}" /></div>
+      <div class="field"><label for="fEmpresa">Empresa</label><input id="fEmpresa" value="${esc(c.empresa || '')}" /></div>
+      <div class="field"><label for="fLocal">Local de realização</label><input id="fLocal" value="${esc(c.local || '')}" /></div>
+      <div class="field"><label for="fData">Data de conclusão</label><input id="fData" type="date" value="${esc(c.data || new Date().toISOString().slice(0, 10))}" /></div>
+      <div class="field"><label for="fInstrutor">Instrutor responsável</label><input id="fInstrutor" value="${esc(c.instrutor || '')}" /></div>
+      <div class="field"><label for="fQual">Qualificação do instrutor</label><input id="fQual" placeholder="Ex.: Eng. de Segurança do Trabalho, CREA 000000" value="${esc(c.qual || '')}" /></div>
+    </div>
+    <div class="actions">
+      <button class="btn btn-primary" id="btnPrint">Imprimir ou salvar em PDF</button>
+      <button class="btn btn-ghost" id="backMenu3">Voltar ao menu</button>
+    </div>
+  </section>
+
+  <section class="cert">
+    <div class="frame"></div>
+    <div class="kicker" style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700">Certificado de treinamento · NR-17</div>
+    <h2 style="margin-top:8px">Ergonomia e riscos psicossociais</h2>
+    <div class="who">${esc(c.nome || '—')}</div>
+    <p style="font-size:14px;color:#33403A">Concluiu o curso autodidático de NR-17, com carga horária de <b>${totalMin} minutos</b> (${totalMin / 60 > 1 ? (totalMin / 60).toFixed(1).replace('.', ',') + ' horas' : 'menos de 1 hora'}), em ${esc(c.empresa || '—')}, ${esc(c.local || '—')}, em ${fmtDate(c.data)}.</p>
+    <p style="font-size:13.5px;color:var(--muted);margin-top:14px"><b style="color:var(--ink)">Conteúdo programático:</b></p>
+    <ul>${mods.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    <div class="grid2">
+      <div><div class="sig">${esc(c.nome || '—')}<br><span style="color:var(--muted);font-size:12px">Assinatura do trabalhador</span></div></div>
+      <div><div class="sig">${esc(c.instrutor || '—')}<br><span style="color:var(--muted);font-size:12px">${esc(c.qual || 'Nome e qualificação do instrutor')}</span></div></div>
+    </div>
+    <div class="stamp">Emitido em ${new Date().toLocaleDateString('pt-BR')}<br>Documento de demonstração</div>
+  </section>`;
+}
+
+function viewCertRender() {
+  const c = S.cert || {};
+  return `
+  <section class="card pad">
+    <h1 style="font-size:clamp(20px,3vw,26px)">Certificado</h1>
+    <p style="color:var(--muted);font-size:14px;margin-top:6px">A NR-01 exige sete campos (item 1.7.1.1). Preencha os que faltam — o conteúdo programático e a carga horária são calculados do curso.</p>
+    <div class="form">
+      <div class="field"><label for="fNome">Nome do trabalhador</label><input id="fNome" value="${esc(c.nome || '')}" /></div>
+      <div class="field"><label for="fEmpresa">Empresa</label><input id="fEmpresa" value="${esc(c.empresa || '')}" /></div>
+      <div class="field"><label for="fLocal">Local de realização</label><input id="fLocal" value="${esc(c.local || '')}" /></div>
+      <div class="field"><label for="fData">Data de conclusão</label><input id="fData" type="date" value="${esc(c.data || new Date().toISOString().slice(0, 10))}" /></div>
+      <div class="field"><label for="fInstrutor">Instrutor responsável</label><input id="fInstrutor" value="${esc(c.instrutor || '')}" /></div>
+      <div class="field"><label for="fQual">Qualificação do instrutor</label><input id="fQual" placeholder="Ex.: Eng. de Segurança do Trabalho, CREA 000000" value="${esc(c.qual || '')}" /></div>
+    </div>
+    <div class="actions">
+      <button class="btn btn-primary" id="btnPrint">Imprimir ou salvar em PDF</button>
+      <button class="btn btn-ghost" id="backMenu3">Voltar ao menu</button>
+    </div>
+  </section>
+  ${certMarkup()}`;
+}
+const fmtDate = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('pt-BR') : '—';
+
+/* ---------- render ---------- */
+function render() {
+  const app = $('#app');
+  if (view.t === 'menu') app.innerHTML = viewMenu();
+  else if (view.t === 'mod') app.innerHTML = viewMod(view.mi);
+  else if (view.t === 'tela') app.innerHTML = viewTelaRender(view.mi, view.si);
+  else if (view.t === 'quiz') app.innerHTML = viewQuizRender(view.mi);
+  else if (view.t === 'rodada') app.innerHTML = viewRodadaRender(view.mi);
+  else if (view.t === 'reflexao') app.innerHTML = viewReflexaoRender(view.mi);
+  else if (view.t === 'cert') app.innerHTML = viewCertRender();
+  barTop(); buildDrawer(); wire();
+  abreCrono(blocoId(view)); pintaCrono();
+}
+
+function wire() {
+  const $1 = s => document.querySelector(s);
+  if ($1('#goContinue')) $1('#goContinue').onclick = () => {
+    const nx = nextUnseen();
+    if (nx) nx.si === 'quiz' ? goQuiz(nx.mi) : goTela(nx.mi, nx.si);
+  };
+  if ($1('#goCert')) $1('#goCert').onclick = goCert;
+  if ($1('#goModules')) $1('#goModules').onclick = () => $('#drawer').hidden = false;
+  if ($1('#backMenu')) $1('#backMenu').onclick = () => go({ t: 'menu' });
+  if ($1('#backMenu2')) $1('#backMenu2').onclick = () => go({ t: 'menu' });
+  if ($1('#backMenu3')) $1('#backMenu3').onclick = () => go({ t: 'menu' });
+  document.querySelectorAll('[data-mod]').forEach(b => b.onclick = () => goMod(+b.dataset.mod));
+  if ($1('#startMod')) $1('#startMod').onclick = () => ehFinal(view.mi) ? goQuiz(view.mi) : goTela(view.mi, 0);
+  if ($1('#startFinal')) $1('#startFinal').onclick = () => goQuiz(view.mi);
+  document.querySelectorAll('[data-tela]').forEach(b => b.onclick = () => goTela(view.mi, +b.dataset.tela));
+  if ($1('#irQuiz')) $1('#irQuiz').onclick = () => goQuiz(view.mi);
+  if ($1('#irRodada')) $1('#irRodada').onclick = () => goRodada(view.mi);
+  if ($1('#irReflexao')) $1('#irReflexao').onclick = () => goReflexao(view.mi);
+  if ($1('#backMenu4')) $1('#backMenu4').onclick = () => go({ t: 'menu' });
+  if ($1('#backMenu5')) $1('#backMenu5').onclick = () => go({ t: 'menu' });
+
+  if (view.t === 'tela') wireTela();
+  if (view.t === 'quiz') wireQuiz();
+  if (view.t === 'rodada') wireRodada();
+  if (view.t === 'reflexao') wireReflexao();
+  if (view.t === 'cert') wireCert();
+}
+
+function wireTela() {
+  const { mi, si } = view;
+  const m = DATA.modules[mi], t = m.telas[si];
+  const btnPlay = $('#btnPlay'), btnNext = $('#btnNext'), btnPrev = $('#btnPrev');
+  const fill = $('#trackFill'), lbl = $('#timeLbl');
+
+  const paint = (pct, el, dur) => {
+    fill.style.width = (pct * 100).toFixed(1) + '%';
+    lbl.textContent = hhmm(Math.min(el, dur)) + ' / ' + hhmm(dur);
+  };
+  const unlock = () => {
+    if (unlocked) return;
+    unlocked = true; stopAll();
+    fill.style.width = '100%';
+    lbl.textContent = hhmm(timerTotal) + ' / ' + hhmm(timerTotal);
+    btnNext.disabled = false;
+    S.seen[key(mi, si)] = true; save(); barTop(); buildDrawer();
+    const last = si === m.telas.length - 1;
+    btnNext.textContent = last ? 'Ir para a avaliação →' : 'Próxima →';
+    btnNext.focus({ preventScroll: true });
+  };
+  window.updateNav = () => { btnNext.disabled = !unlocked; };
+
+  const cena = document.querySelector('.scene');
+  // primeiro a imagem: com cena declarada o texto entra no tempo da narração;
+  // sem declaração, fica a regra antiga (~22% da tela, entre 2,5 s e 4,5 s)
+  const atrasoTexto = (t.cena && t.cena.textoEm != null)
+    ? t.cena.textoEm * 1000
+    : Math.min(4500, Math.max(2500, t.dur * 240));
+  const agendaCap = () => {
+    clearTimeout(legendaTimer);
+    if (cena) cena.classList.remove('cap-on');
+    legendaTimer = setTimeout(() => { if (cena) cena.classList.add('cap-on'); }, atrasoTexto);
+  };
+  // reinicia o movimento lento do zero a cada "Ouvir"
+  const reiniciaMov = () => {
+    const img = document.querySelector('.scene .cz-foto');
+    if (!img) return;
+    img.style.animation = 'none';
+    void img.offsetWidth;
+    img.style.animation = '';
+  };
+  btnPlay.onclick = () => { btnPlay.textContent = '↻ Repetir'; reiniciaMov(); agendaCap(); playTela(t, paint); };
+  $('#btnSkip').onclick = unlock;
+  btnPrev.onclick = () => goTela(mi, si - 1);
+  btnNext.onclick = () => {
+    if (si === m.telas.length - 1) goQuiz(mi); else goTela(mi, si + 1);
+  };
+
+  playTela(t, paint);
+  agendaCap();
+  reiniciaCena(atrasoTexto);
+}
+
+function wireQuiz() {
+  const { mi } = view; const m = DATA.modules[mi];
+  if (!prova || prova.mi !== mi) novaProva(mi);
+  const qs = prova.qs;
+  if (!$('#quizForm')) return;
+  $('#quizForm').onsubmit = (ev) => {
+    ev.preventDefault();
+    let score = 0;
+    qs.forEach((q, qi) => {
+      const card = document.querySelector(`[data-q="${qi}"]`);
+      const sel = document.querySelector(`input[name="q${qi}"]:checked`);
+      const fb = card.querySelector('.fb');
+      card.querySelectorAll('.opt').forEach((o, oi) => {
+        o.classList.remove('right', 'wrong');
+        if (oi === q.correct) o.classList.add('right');
+      });
+      if (sel && +sel.value === q.correct) { score++; }
+      else if (sel) card.querySelector(`[data-opt="${+sel.value}"]`).classList.add('wrong');
+      fb.hidden = false;
+      fb.innerHTML = `<b>Resposta correta: ${String.fromCharCode(97 + q.correct)})</b> ${esc(q.opts[q.correct])}` +
+        (q.feedback ? `<br>${esc(q.feedback)}` : '');
+    });
+    const total = qs.length, passed = score / total >= 0.8;
+    const prev = S.quiz[mi];
+    if (!prev || score > prev.score) S.quiz[mi] = { score, total, passed: passed || (prev && prev.passed) };
+    else if (passed) S.quiz[mi].passed = true;
+    const final = ehFinal(mi), tentativa = prova.tentativa;
+    if (final && !passed) S.tentativas[mi] = tentativa;
+    save(); buildDrawer(); barTop();
+
+    $('#btnCorrigir').disabled = true;
+    const last = mi === DATA.modules.length - 1;
+    const acabaram = final && !passed && tentativa >= TENTATIVAS_FINAL;
+    const proxFinal = !!(DATA.modules[mi + 1] && ehFinal(mi + 1));
+    const proxLabel = proxFinal ? 'Ir à avaliação final' : `Ir ao módulo ${m.num + 1}`;
+    $('#quizResult').innerHTML = `
+      <div class="result">
+        <strong>${final ? `${score} de ${total} pontos` : `${score}/${total}`}</strong>
+        <span>${passed ? (final ? 'Aprovado na avaliação final.' : 'Módulo concluído.')
+          : acabaram ? `Abaixo de ${Math.ceil(total * 0.8)} pontos, e as ${TENTATIVAS_FINAL} tentativas desta avaliação foram usadas. Procure o instrutor antes de tentar de novo.`
+          : final ? `Abaixo de ${Math.ceil(total * 0.8)} pontos — tentativa ${tentativa} de ${TENTATIVAS_FINAL}.`
+          : 'Abaixo de 80% — reveja as telas e tente de novo.'}</span>
+        <span style="flex:1"></span>
+        ${passed
+          ? (last ? `<button class="btn btn-primary" id="toCert">Emitir certificado</button>`
+                  : temRodada(mi)
+                    ? `<button class="btn btn-primary" id="toRodada">Rodada de Ouro →</button>
+                       <button class="btn" id="toNextMod">${proxLabel}</button>`
+                    : `<button class="btn btn-primary" id="toNextMod">${proxLabel}</button>`)
+          : acabaram ? ''
+          : `<button class="btn" id="retry">${final ? `Tentar de novo (${tentativa + 1} de ${TENTATIVAS_FINAL})` : 'Refazer avaliação'}</button>`}
+        <button class="btn btn-ghost" id="toMenu">Menu</button>
+      </div>`;
+    if ($('#toRodada')) $('#toRodada').onclick = () => goRodada(mi);
+    if ($('#toNextMod')) $('#toNextMod').onclick = () => goTela(mi + 1, 0);
+    if ($('#toCert')) $('#toCert').onclick = goCert;
+    if ($('#retry')) $('#retry').onclick = () => goQuiz(mi);
+    if ($('#toMenu')) $('#toMenu').onclick = () => go({ t: 'menu' });
+  };
+}
+
+function wireCert() {
+  const repaint = () => {
+    const el = document.querySelector('.cert');
+    if (el) el.outerHTML = certMarkup();
+  };
+  const bind = (id, k) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.oninput = () => { S.cert[k] = el.value; save(); repaint(); };
+  };
+  bind('fNome', 'nome'); bind('fEmpresa', 'empresa'); bind('fLocal', 'local');
+  bind('fData', 'data'); bind('fInstrutor', 'instrutor'); bind('fQual', 'qual');
+  $('#btnPrint').onclick = () => window.print();
+  if ($('#backMenu3')) $('#backMenu3').onclick = () => go({ t: 'menu' });
+}
+
+/* ---------- drawer ---------- */
+function buildDrawer() {
+  const ul = $('#drawerList');
+  if (!ul) return;
+  ul.innerHTML = DATA.modules.map((m, mi) => {
+    const open = modOpen(mi), done = modDone(mi);
+    return `<li><button data-jump="${mi}" ${open ? '' : 'disabled'}>
+      <span class="i">${m.final ? '★' : m.num}</span><span>${esc(m.title)}</span>
+      <span style="margin-left:auto;font-size:11px;color:var(--muted)">${done ? '✓' : open ? '' : '🔒'}</span>
+    </button></li>`;
+  }).join('') + `<li><button data-jump="cert">Certificado</button></li>`;
+  ul.querySelectorAll('[data-jump]').forEach(b => b.onclick = () => {
+    $('#drawer').hidden = true;
+    const v = b.dataset.jump;
+    v === 'cert' ? goCert() : goMod(+v);
+  });
+}
+
+/* ---------- global ---------- */
+$('#btnMenu').onclick = () => { $('#drawer').hidden = false; };
+$('#btnClose').onclick = () => { $('#drawer').hidden = true; };
+$('#drawer').onclick = e => { if (e.target.id === 'drawer') $('#drawer').hidden = true; };
+$('#btnReset').onclick = () => {
+  if (!confirm('Zerar todo o progresso deste navegador?')) return;
+  S = { seen: {}, quiz: {}, cert: {}, rodada: {}, reflexao: {}, tempo: {}, tentativas: {} }; save(); go({ t: 'menu' });
+};
+$('#chkVoice').onchange = () => { if ($('#chkVoice').checked) playTela(DATA.modules[view.mi]?.telas[view.si], updateProgress); };
+$('#selRate').onchange = () => { /* aplica na próxima tela */ };
+
+function updateProgress(pct, el, dur) {}
+
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input,textarea,select')) return;
+  if (e.key === 'Escape') { $('#drawer').hidden = true; return; }
+  if (view.t !== 'tela') return;
+  if (e.key === 'ArrowRight' && !$('#btnNext').disabled) $('#btnNext').click();
+  if (e.key === 'ArrowLeft' && !$('#btnPrev').disabled) $('#btnPrev').click();
+  if (e.key === ' ') { e.preventDefault(); $('#btnPlay').click(); }
+});
+
+window.addEventListener('beforeunload', () => { fechaCrono(); stopAll(); });
+render();
+</script>
+</body>
+</html>
