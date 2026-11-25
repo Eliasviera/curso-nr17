@@ -4,3 +4,4 @@ servir.log
 servir.pid
 *.tmp
 *.wav
+tunnel.log
