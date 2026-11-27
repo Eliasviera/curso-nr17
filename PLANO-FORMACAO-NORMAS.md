@@ -49,7 +49,7 @@ O curso que está sendo produzido cobre **as duas pontas**:
 
 | Versão | Público | Carga | O que muda |
 |---|---|---|---|
-| **Trabalhador** | produção, obra, indústria, escritório | 4 h (1h17 EAD + 2h46 campo) | o roteiro atual: foco em reconhecer risco no próprio posto |
+| **Trabalhador** | produção, obra, indústria, escritório | 4 h (1h18 EAD + 2h46 campo) | o roteiro atual: foco em reconhecer risco no próprio posto |
 | **Gestores** | engenharia, RH, SESMT, comitê | 4 h EAD | precisa de **módulo novo** sobre organização do trabalho: como avaliar ritmo, exigência de tempo, conteúdo da tarefa, autonomia e clareza de papel na AEP; e como transformar isso em medida no plano de ação |
 
 O módulo de gestores é o produto de maior margem: é onde o cliente precisa de método, não de conscientização. Ele reaproveita as telas 1.3, 2.8, 3.x e 5.x e ganha 6 a 8 telas novas de método (como medir ciclo, como registrar conflito de ordens, como escrever a medida de organização do trabalho).

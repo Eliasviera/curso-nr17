@@ -41,7 +41,7 @@ RATE_PADRAO = "-6%"   # mais calmo que o padrão: a frase longa não atropela
 PITCH_PADRAO = "+0Hz"
 PULAR = set()         # no NR-17 nenhuma tela tem vídeo próprio
 
-PAUSA_VIRGULA = 0.22  # respiro curto na vírgula
+PAUSA_VIRGULA = 0.30  # respiro curto na vírgula
 PAUSA_MEIO = 0.45     # dois pontos, ponto e vírgula e travessão
 PAUSA_FRASE = 0.55    # pausa normal do português (ponto, interrogação, exclamação)
 FIM_FRASE = ".!?"
