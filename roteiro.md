@@ -1,8 +1,8 @@
 # Curso NR-17 · Ergonomia e Riscos Psicossociais — Roteiro narrado
 
 **Versão:** 2.0 · **Base:** NR-17 (Portaria SEPRT nº 8.873/2021, vigente desde 03/10/2022, consolidada pela Portaria MTP nº 4.219/2022) e NR-01 cap. 1.5 (Portaria MTE nº 1.419/2024, vigência 26/05/2026)
-**Carga:** 4 h de certificado — **1h17 de teoria narrada** (70 telas, 77:21 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h03 de conteúdo
-**Estado deste arquivo:** roteiro completo e narrado — abertura e módulos 1 a 7, 70 telas, 1h17 de narração (77:21 de áudio em `audio/`), 36 questões de módulo. Tempos do cabeçalho = duração real do mp3.
+**Carga:** 4 h de certificado — **1h17 de teoria narrada** (70 telas, 77:20 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h03 de conteúdo
+**Estado deste arquivo:** roteiro completo e narrado — abertura e módulos 1 a 7, 70 telas, 1h17 de narração (77:20 de áudio em `audio/`), 36 questões de módulo. Tempos do cabeçalho = duração real do mp3.
 **Formato:** 16:9, 1920×1080, 25 fps · voz sintetizada pt-BR · legenda embutida · janela de LIBRAS
 **Convenção de tela:** `N.N` · duração · narração · imagem (prompt de IA) · animação · texto na tela · acessibilidade
 
@@ -137,7 +137,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 # MÓDULO 2 — Riscos ergonômicos físicos, na prática
 **Base:** NR-17, itens 17.4.2 e 17.4.3 (medidas de prevenção da sobrecarga), 17.5.1 a 17.5.6 (levantamento, transporte e descarga de materiais) e Anexo I
 **Objetivo:** ao final, o trabalhador reconhece o risco físico no próprio posto — peso, postura mantida, postura forçada, repetição, força e vibração — e sabe qual medida pedir.
-**Carga:** 14:25 · 16 telas · quiz de 6 questões
+**Carga:** 14:24 · 16 telas · quiz de 6 questões
 
 ## Tela 2.1 — Parte 1: o mito do peso isolado · 0:24
 **Narração (voz):**
@@ -162,7 +162,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 
 ## Tela 2.3 — Parte 3: o que diz a norma e como agir na prática · 0:31
 **Narração (voz):**
-"O Anexo I da norma trata disso: ele avalia a atividade de transporte manual, não o objeto. E o item dezessete ponto cinco ponto dois ponto um veda o levantamento não eventual quando a pega fica a mais de sessenta centímetros do corpo. E o limite que vale no seu turno está no procedimento da empresa e na avaliação do posto — não é para descobrir no meio do serviço. Se a carga passa do que está previsto, ela espera a talha, o carrinho ou a segunda pessoa."
+"O Anexo um da norma trata disso: ele avalia a atividade de transporte manual, não o objeto. E o item dezessete ponto cinco ponto dois ponto um veda o levantamento não eventual quando a pega fica a mais de sessenta centímetros do corpo. E o limite que vale no seu turno está no procedimento da empresa e na avaliação do posto — não é para descobrir no meio do serviço. Se a carga passa do que está previsto, ela espera a talha, o carrinho ou a segunda pessoa."
 
 **Imagem (IA):** trabalhador de pé ao lado de um caixote pesado no piso, com a mão erguida em sinal de parada; ao fundo a talha com cinta pendurada, o carrinho de plataforma e um colega se aproximando para ajudar; na bancada lateral, prancheta e folha de procedimento sem texto legível.
 **Animação:** a cota dos sessenta centímetros aparece entre a carga e o corpo; em seguida entram a talha, o carrinho e a segunda pessoa.
@@ -251,9 +251,9 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Texto na tela:** "Reduza a força — não treine a mão para aguentar mais."
 **Acessibilidade:** legenda; comparação errado/certo em texto.
 
-## Tela 2.12 — Vibração: o risco que não se vê · 1:03
+## Tela 2.12 — Vibração: o risco que não se vê · 1:02
 **Narração (voz):**
-"Vibração de ferramenta é um risco que quase nunca entra na conversa e aparece em muita atividade: martelete, rompedor, lixadeira, motosserra, compactador, parafusadeira de impacto. A vibração transmitida para a mão e o braço lesiona vaso, nervo e tendão — é a síndrome da vibração, com dormência, branqueamento dos dedos no frio e perda de sensibilidade. E ela piora com três coisas: tempo de exposição, força de preensão alta e frio. O que se faz: escolher ferramenta com baixa vibração, manter manutenção em dia, usar luvas antivibração, aquecer as mãos, limitar o tempo contínuo e fazer revezamento. Existe limite de exposição medido em norma, no Anexo I da NR-09 — e ele é técnico, não é opinião. Se você trabalha o turno inteiro com ferramenta vibratória, procure o SESMT: isso precisa ser medido e controlado."
+"Vibração de ferramenta é um risco que quase nunca entra na conversa e aparece em muita atividade: martelete, rompedor, lixadeira, motosserra, compactador, parafusadeira de impacto. A vibração transmitida para a mão e o braço lesiona vaso, nervo e tendão — é a síndrome da vibração, com dormência, branqueamento dos dedos no frio e perda de sensibilidade. E ela piora com três coisas: tempo de exposição, força de preensão alta e frio. O que se faz: escolher ferramenta com baixa vibração, manter manutenção em dia, usar luvas antivibração, aquecer as mãos, limitar o tempo contínuo e fazer revezamento. Existe limite de exposição medido em norma, no Anexo um da NR-09 — e ele é técnico, não é opinião. Se você trabalha o turno inteiro com ferramenta vibratória, procure o SESMT: isso precisa ser medido e controlado."
 
 **Imagem (IA):** trabalhador com rompedor em piso de concreto, luvas, protetor auricular; ao lado, o mesmo trabalhador em revezamento com colega e ferramenta em manutenção.
 **Animação:** linhas vetoriais de vibração emanam da ferramenta e diminuem na versão com manutenção e luvas; contador de tempo de exposição aparece no canto.
@@ -263,7 +263,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 
 ## Tela 2.13 — Transporte e distância: o que o Anexo I olha · 1:00
 **Narração (voz):**
-"O Anexo I da norma dezessete existe porque carregar não é só levantar: é a atividade inteira. Ele olha a distância percorrida, a frequência do transporte ao longo da jornada, a postura adotada no percurso, o tipo de pega, a possibilidade de uso de recurso mecânico e as condições do piso e do caminho. Ou seja: carregar dez quilos por dois metros, uma vez por hora, é uma coisa. Carregar dez quilos por vinte metros, seis vezes por hora, em rampa, com a carga na frente do corpo, é outra completamente diferente. E tem um detalhe que a norma valoriza e a produção esquece: dividir a carga entre duas pessoas ou usar o equipamento disponível. O limite que vale para o seu posto está no procedimento da empresa, definido a partir da avaliação — não é número de internet nem opinião do colega mais forte. Na dúvida, o carrinho ganha."
+"O Anexo um da norma dezessete existe porque carregar não é só levantar: é a atividade inteira. Ele olha a distância percorrida, a frequência do transporte ao longo da jornada, a postura adotada no percurso, o tipo de pega, a possibilidade de uso de recurso mecânico e as condições do piso e do caminho. Ou seja: carregar dez quilos por dois metros, uma vez por hora, é uma coisa. Carregar dez quilos por vinte metros, seis vezes por hora, em rampa, com a carga na frente do corpo, é outra completamente diferente. E tem um detalhe que a norma valoriza e a produção esquece: dividir a carga entre duas pessoas ou usar o equipamento disponível. O limite que vale para o seu posto está no procedimento da empresa, definido a partir da avaliação — não é número de internet nem opinião do colega mais forte. Na dúvida, o carrinho ganha."
 
 **Imagem (IA):** vista aérea de galpão com rota marcada: trabalhador carregando caixa por corredor longo em rampa, e a mesma rota com carrinho de plataforma.
 **Animação:** a rota é desenhada em overlay vetorial com a distância medida; o ícone de cronômetro marca a frequência; o carrinho substitui o transporte manual na cena corrigida.

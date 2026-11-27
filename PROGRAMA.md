@@ -67,7 +67,7 @@ A prática presencial (2h46) usa o módulo 7 como roteiro de campo (posto real, 
 
 | Material | Formato | Estado |
 |---|---|---|
-| Curso narrado (teoria) | HTML único, protegido por login | **pronto** — 70 telas, 1h17 de áudio (77:21), 36 questões de módulo |
+| Curso narrado (teoria) | HTML único, protegido por login | **pronto** — 70 telas, 1h17 de áudio (77:20), 36 questões de módulo |
 | Apostila | PDF a partir do roteiro | a montar após fechar os módulos |
 | Checklist de AEP de campo | `checklist-aep.md` (2 páginas) | **pronto** |
 | Questionário contínuo de riscos psicossociais | `questionario-psicossocial.md` | **pronto** |
@@ -83,7 +83,7 @@ O curso ensina **princípio e comportamento**; não prescreve medida de posto ne
 
 ## 7. Pendências
 
-> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h17 de teoria narrada** (77:21 de áudio medido, 70 telas) + **2h46 de prática em campo** = **4h03 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,22 s, ponto 0,55 s), o que somou 4:50 ao total; a tela 0.2 anuncia 1h17 de teoria e certificado de 4 h.
+> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h17 de teoria narrada** (77:20 de áudio medido, 70 telas) + **2h46 de prática em campo** = **4h03 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,22 s, ponto 0,55 s), o que somou 4:50 ao total; a tela 0.2 anuncia 1h17 de teoria e certificado de 4 h.
 
 1. Sua revisão da **abertura e dos módulos 1 e 2** (estão em `roteiro.md`, prontos para gravar).
 2. Fechar o **limite de peso do Anexo I** que você quer citar em tela (a narração hoje remete ao procedimento da empresa, sem número).
