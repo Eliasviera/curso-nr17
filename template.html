@@ -269,7 +269,9 @@
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
   @media (max-width:880px){
-    .stage{grid-template-columns:1fr}
+    .stage{grid-template-columns:minmax(0,1fr)}
+    .stage>*{min-width:0}
+    .scene{aspect-ratio:auto;min-height:300px}
     .form{grid-template-columns:1fr}
     .cert ul{columns:1}
   }
