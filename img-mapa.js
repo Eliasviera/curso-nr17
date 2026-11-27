@@ -20,6 +20,8 @@ const IMG_TELAS = {
   "2.12": "img/2.12.jpg",
   "2.13": "img/2.13.jpg",
   "2.14": "img/2.14.jpg",
+  "2.15": "img/2.15.jpg",
+  "2.16": "img/2.16.jpg",
   "3.1": "img/3.1.jpg",
   "3.2": "img/3.2.jpg",
   "3.3": "img/3.3.jpg",
