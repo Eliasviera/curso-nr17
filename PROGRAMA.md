@@ -1,6 +1,6 @@
 # Curso NR-17 · Ergonomia e Riscos Psicossociais — Programa oficial
 
-**Carga horária:** 4 h — **1h18 de teoria narrada** (EAD, curso em HTML, 70 telas, tempo medido no áudio gerado) + **2h46 de prática em campo** (presencial, com instrutor)
+**Carga horária:** 4 h — **1h18 de teoria narrada** (EAD, curso em HTML, 86 telas, tempo medido no áudio gerado) + **2h46 de prática em campo** (presencial, com instrutor)
 **Público:** produção, construção civil, indústria, logística, escritório e lideranças
 **Objetivo:** capacitar o trabalhador e a liderança a identificar, avaliar e prevenir os riscos ergonômicos — inclusive os psicossociais — conforme a NR-17 e o capítulo 1.5 da NR-01.
 **Certificado:** 4 h, com nome e qualificação do instrutor (NR-01, item 1.7.1.1)
@@ -27,14 +27,14 @@ Frase que o curso repete em tela: *risco psicossocial não é "clima ruim", é p
 |---|---|---|---|---|
 | Abertura | O olhar de quem é da área | 2 | 2 min | — |
 | 1 | Introdução à NR-17 | 5 | 5 min | 5 |
-| 2 | Riscos ergonômicos físicos — na prática | 16 | 14 min | 6 |
+| 2 | Riscos ergonômicos físicos — na prática | 32 | 14 min | 6 |
 | 3 | Riscos cognitivos e organizacionais | 10 | 11 min | 5 |
 | 4 | Riscos psicossociais e saúde mental — o foco novo | 12 | 15 min | 6 |
 | 5 | Avaliação Ergonômica Preliminar — a AEP na prática | 11 | 13 min | 6 |
 | 6 | Medidas de controle e prevenção | 9 | 11 min | 5 |
 | 7 | Prática em campo (orientação + execução) | 5 | 6 min | 3 |
 | — | Avaliação final (sorteio de 10 de um banco de 20, 80 %) | — | 15 min | 10 |
-| **Total** | | **70** | **1h18 narrados + 15 min de prova** | **56** |
+| **Total** | | **86** | **1h18 narrados + 15 min de prova** | **56** |
 
 A prática presencial (2h46) usa o módulo 7 como roteiro de campo (posto real, registro fotográfico, plano de ação).
 
@@ -67,7 +67,7 @@ A prática presencial (2h46) usa o módulo 7 como roteiro de campo (posto real, 
 
 | Material | Formato | Estado |
 |---|---|---|
-| Curso narrado (teoria) | HTML único, protegido por login | **pronto** — 70 telas, 1h18 de áudio (78:24), 36 questões de módulo |
+| Curso narrado (teoria) | HTML único, protegido por login | **pronto** — 86 telas, 1h18 de áudio (78:13), 36 questões de módulo |
 | Apostila | PDF a partir do roteiro | a montar após fechar os módulos |
 | Checklist de AEP de campo | `checklist-aep.md` (2 páginas) | **pronto** |
 | Questionário contínuo de riscos psicossociais | `questionario-psicossocial.md` | **pronto** |
@@ -83,10 +83,10 @@ O curso ensina **princípio e comportamento**; não prescreve medida de posto ne
 
 ## 7. Pendências
 
-> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h18 de teoria narrada** (78:24 de áudio medido, 70 telas) + **2h46 de prática em campo** = **4h04 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,30 s, ponto 0,55 s), o que somou 5:51 ao total; a tela 0.2 anuncia 1h18 de teoria e certificado de 4 h.
+> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h18 de teoria narrada** (78:13 de áudio medido, 86 telas) + **2h46 de prática em campo** = **4h04 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,30 s, ponto 0,55 s), o que somou 5:51 ao total; a tela 0.2 anuncia 1h18 de teoria e certificado de 4 h.
 
 1. Sua revisão da **abertura e dos módulos 1 e 2** (estão em `roteiro.md`, prontos para gravar).
 2. Fechar o **limite de peso do Anexo I** que você quer citar em tela (a narração hoje remete ao procedimento da empresa, sem número).
-3. ~~Escrever os módulos~~ — **roteiro completo**: 70 telas, 1h18 de narração, 36 questões.
+3. ~~Escrever os módulos~~ — **roteiro completo**: 86 telas, 1h18 de narração, 36 questões.
 4. Definir se entra módulo extra de teletrabalho/transporte de pacientes — o MTE exige que a AEP contemple remoto e híbrido.
 5. Rota de publicação: `/nr17/` no domínio principal ou subdomínio próprio com o mesmo login.

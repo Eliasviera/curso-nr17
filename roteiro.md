@@ -1,8 +1,8 @@
 # Curso NR-17 · Ergonomia e Riscos Psicossociais — Roteiro narrado
 
 **Versão:** 2.0 · **Base:** NR-17 (Portaria SEPRT nº 8.873/2021, vigente desde 03/10/2022, consolidada pela Portaria MTP nº 4.219/2022) e NR-01 cap. 1.5 (Portaria MTE nº 1.419/2024, vigência 26/05/2026)
-**Carga:** 4 h de certificado — **1h18 de teoria narrada** (70 telas, 78:24 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h04 de conteúdo
-**Estado deste arquivo:** roteiro completo e narrado — abertura e módulos 1 a 7, 70 telas, 1h18 de narração (78:24 de áudio em `audio/`), 36 questões de módulo. Tempos do cabeçalho = duração real do mp3.
+**Carga:** 4 h de certificado — **1h18 de teoria narrada** (86 telas, 78:13 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h04 de conteúdo
+**Estado deste arquivo:** roteiro completo e narrado — abertura e módulos 1 a 7, 86 telas, 1h18 de narração (78:13 de áudio em `audio/`), 36 questões de módulo. Tempos do cabeçalho = duração real do mp3.
 **Formato:** 16:9, 1920×1080, 25 fps · voz sintetizada pt-BR · legenda embutida · janela de LIBRAS
 **Convenção de tela:** `N.N` · duração · narração · imagem (prompt de IA) · animação · texto na tela · acessibilidade
 
@@ -16,7 +16,7 @@
 
 **Animação** — sempre o par errado → certo; destaque por contorno vetorial, sem exibir dor, lesão ou sangue.
 
-**Cena** — a linha `**Cena:** <movimento> · texto em M:SS` é obrigatória nas 70 telas. O movimento (`aproxima`, `afasta`, `direita`, `esquerda`) roda em keyframe linear com duração igual à narração medida da tela; o `texto em` é o instante em que o painel de texto entra, contado do início do áudio. Padrão adotado: 45 % da duração (arredondado), recuado quando a animação dos itens passaria do fim; mínimo 6 s, máximo 35 s. Para mudar uma tela, edite só a linha dela e rode `python build.py`.
+**Cena** — a linha `**Cena:** <movimento> · texto em M:SS` é obrigatória nas 86 telas. O movimento (`aproxima`, `afasta`, `direita`, `esquerda`) roda em keyframe linear com duração igual à narração medida da tela; o `texto em` é o instante em que o painel de texto entra, contado do início do áudio. Padrão adotado: 45 % da duração (arredondado), recuado quando a animação dos itens passaria do fim; mínimo 6 s, máximo 35 s. Para mudar uma tela, edite só a linha dela e rode `python build.py`.
 
 **Acessibilidade** — legenda embutida + `.vtt`, transcrição em PDF, LIBRAS, contraste AA, nenhuma informação só por cor.
 
@@ -137,7 +137,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 # MÓDULO 2 — Riscos ergonômicos físicos, na prática
 **Base:** NR-17, itens 17.4.2 e 17.4.3 (medidas de prevenção da sobrecarga), 17.5.1 a 17.5.6 (levantamento, transporte e descarga de materiais) e Anexo I
 **Objetivo:** ao final, o trabalhador reconhece o risco físico no próprio posto — peso, postura mantida, postura forçada, repetição, força e vibração — e sabe qual medida pedir.
-**Carga:** 14:38 · 16 telas · quiz de 6 questões
+**Carga:** 14:27 · 32 telas · quiz de 6 questões
 
 ## Tela 2.1 — Parte 1: o mito do peso isolado · 0:25
 **Narração (voz):**
@@ -148,7 +148,6 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Cena:** aproxima · texto em 0:11
 **Texto na tela:** "O peso, sozinho, conta pouco."
 **Acessibilidade:** as três formas de pegar descritas em texto; nenhuma informação só por cor.
-**Nota de produção:** a NR-17 não fixa peso máximo em quilos: nenhum material de apoio deve apresentar 23 kg ou 60 kg como limite da norma.
 
 ## Tela 2.2 — Parte 2: os cinco fatores de avaliação · 0:19
 **Narração (voz):**
@@ -160,7 +159,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Texto na tela:** "Peso · distância · altura · frequência · pega"
 **Acessibilidade:** os cinco fatores em lista de texto, cada um com ícone distinto.
 
-## Tela 2.3 — Parte 3: o que diz a norma e como agir na prática · 0:31
+## Tela 2.3 — Parte 3: o que diz a norma e como agir · 0:31
 **Narração (voz):**
 "O Anexo um da norma trata disso: ele avalia a atividade de transporte manual, não o objeto. E o item dezessete ponto cinco ponto dois ponto um veda o levantamento não eventual quando a pega fica a mais de sessenta centímetros do corpo. E o limite que vale no seu turno está no procedimento da empresa e na avaliação do posto — não é para descobrir no meio do serviço. Se a carga passa do que está previsto, ela espera a talha, o carrinho ou a segunda pessoa."
 
@@ -169,39 +168,98 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Cena:** afasta · texto em 0:14
 **Texto na tela:** "A norma avalia a atividade, não o objeto."
 **Acessibilidade:** a cota e a vedação descritas em texto; legenda embutida.
-**Nota de produção:** NR-17, item 17.5.2.1: "É vedado o levantamento não eventual de cargas que possa comprometer a segurança e a saúde do trabalhador quando a distância de alcance horizontal da pega for superior a 60 cm em relação ao corpo" — é vedação, não recomendação. O Anexo I avalia a atividade de transporte manual (distância, frequência, postura, pega, recurso mecânico, piso), não o objeto.
 
-## Tela 2.4 — Caso 1: o soldador que se retorce · 1:11
+## Tela 2.4 — Caso 1 · parte 1: o soldador que se retorce · 0:31
 **Narração (voz):**
-"Vou te mostrar um caso que aparece em quase toda indústria e em quase toda obra. O soldador precisa soldar uma peça que está apoiada num cavalete, na altura errada, e a junta está no lado de baixo. Para enxergar a poça de solda, ele se retorce todinho: torce o tronco, estica o pescoço, levanta um ombro, apoia o peso numa perna só. E fica assim por minutos, com o eletrodo na mão, o braço suspenso e o corpo em compensação. Repara no que aconteceu: não é o soldador que está com postura errada. É o posto que está errado, e o corpo dele está pagando a conta. A lesão que vem disso não é uma queda, é acúmulo: ombro, lombar, pescoço, punho. O que resolve? Posicionador de solda para girar a peça em vez de girar o corpo; bancada ou cavalete na altura de quem solda; apoio para o braço em trabalhos longos; e revezamento quando a solda é demorada. Se a única forma de fazer a junta é se retorcer, o problema é do processo — e é isso que vai para a AEP."
+"Vou te mostrar um caso que aparece em quase toda indústria e em quase toda obra. O soldador precisa soldar uma peça que está apoiada num cavalete, na altura errada, e a junta está no lado de baixo. Para enxergar a poça de solda, ele se retorce todinho: torce o tronco, estica o pescoço, levanta um ombro, apoia o peso numa perna só. E fica assim por minutos, com o eletrodo na mão, o braço suspenso e o corpo em compensação."
 
-**Imagem (IA):** soldador de perfil com máscara, tronco torcido e pescoço em extensão, soldando junta na parte inferior de uma peça apoiada em cavalete baixo; à direita, a mesma peça num posicionador inclinado com o soldador em postura neutra.
-**Animação:** contorno vetorial acompanha a curvatura do tronco e a elevação do ombro na cena errada; na cena certa o posicionador gira a peça e o contorno fica alinhado.
-**Cena:** aproxima · texto em 0:30
-**Texto na tela:** "O corpo não tem postura errada: o posto está errado."
-**Acessibilidade:** legenda destacada; descrição da compensação postural em texto.
+**Imagem (IA):** soldador de perfil com máscara de solda, tronco torcido e pescoço em extensão, soldando a junta na parte de baixo de uma peça apoiada num cavalete baixo, com o peso do corpo sobre uma perna só; oficina de caldeiraria com luz de janela alta.
+**Animação:** contorno vetorial acompanha a curvatura do tronco e o ombro levantado, marcando cada compensação.
+**Cena:** aproxima · texto em 0:14
+**Texto na tela:** "O posto é que está torto."
+**Acessibilidade:** legenda destacada; a compensação postural descrita em texto.
 
-## Tela 2.5 — Postura mantida: o corpo parado também adoece · 1:02
+## Tela 2.5 — Caso 1 · parte 2: o erro não é do soldador · 0:17
 **Narração (voz):**
-"Tem um risco que ninguém fotografa porque não tem acidente: é a postura mantida por tempo prolongado. O corpo foi feito para alternar. Quando você fica em pé quatro horas seguidas, a panturrilha deixa de bombear o sangue direito, o pé incha, a lombar cansa de sustentar o mesmo ângulo. Quando fica sentado seis horas, a musculatura das costas relaxa, o disco recebe carga constante, o pescoço vai para frente. E o detalhe cruel: a postura 'correta' mantida por horas também adoece — porque o problema não é o ângulo, é a ausência de mudança. Por isso a medida de controle é alternância: sentar e levantar, apoiar um pé no descanso, usar tapete anti-fadiga, trocar de tarefa, fazer pausa curta e frequente. Se o posto não permite variar a posição, ele precisa de ajuste. E se o trabalho é em pé o dia inteiro, o apoio de um pé só já muda a carga na coluna."
+"Repara no que aconteceu: não é o soldador que está com postura errada. É o posto que está errado, e o corpo dele está pagando a conta. A lesão que vem disso não é uma queda, é acúmulo: ombro, lombar, pescoço, punho."
 
-**Imagem (IA):** mesma operadora em três posições na bancada: em pé apoiada nos dois pés, em pé com um pé no descanso, e sentada em banco alto; relógio de parede ao fundo.
+**Imagem (IA):** o mesmo cavalete baixo com a peça de aço e a junta na face inferior, visto de perto, e o soldador ao lado com a máscara levantada, olhando o próprio posto; ao fundo, outros dois postos de solda com cavaletes em alturas diferentes.
+**Animação:** a peça e o cavalete recebem contorno vetorial, enquanto o contorno do soldador fica estático.
+**Cena:** afasta · texto em 0:08
+**Texto na tela:** "A lesão não é queda: é acúmulo."
+**Acessibilidade:** ombro, lombar, pescoço e punho em texto, sem exibir lesão.
+
+## Tela 2.6 — Caso 1 · parte 3: o que resolve · 0:22
+**Narração (voz):**
+"O que resolve? Posicionador de solda para girar a peça em vez de girar o corpo; bancada ou cavalete na altura de quem solda; apoio para o braço em trabalhos longos; e revezamento quando a solda é demorada. Se a única forma de fazer a junta é se retorcer, o problema é do processo — e é isso que vai para a AEP."
+
+**Imagem (IA):** o mesmo soldador soldando a peça montada num posicionador inclinado, que gira a junta para cima, com o tronco ereto e o braço apoiado; ao fundo, cavalete na altura da bancada e colega trabalhando em outro posto.
+**Animação:** o posicionador gira a peça e o contorno do soldador se alinha; entram os ícones de bancada, apoio de braço e revezamento.
+**Cena:** aproxima · texto em 0:10
+**Texto na tela:** "Se só dá para fazer se retorcendo, o problema é do processo."
+**Acessibilidade:** as quatro medidas em lista de texto.
+
+## Tela 2.7 — Postura mantida · parte 1: o risco sem acidente · 0:19
+**Narração (voz):**
+"Tem um risco que ninguém fotografa porque não tem acidente: é a postura mantida por tempo prolongado. O corpo foi feito para alternar. Quando você fica em pé quatro horas seguidas, a panturrilha deixa de bombear o sangue direito, o pé incha, a lombar cansa de sustentar o mesmo ângulo."
+
+**Imagem (IA):** operadora em pé na bancada de montagem, mãos ocupadas com uma peça, apoiada nos dois pés; relógio grande na parede ao fundo, luz natural de janela industrial.
+**Animação:** o relógio avança em círculos rápidos enquanto a figura permanece imóvel; o contorno marca panturrilha, pé e lombar.
+**Cena:** direita · texto em 0:09
+**Texto na tela:** "Postura parada também adoece."
+**Acessibilidade:** legenda; o tempo de exposição descrito em texto.
+
+## Tela 2.8 — Postura mantida · parte 2: até a postura correta adoece · 0:19
+**Narração (voz):**
+"Quando fica sentado seis horas, a musculatura das costas relaxa, o disco recebe carga constante, o pescoço vai para frente. E o detalhe cruel: a postura 'correta' mantida por horas também adoece — porque o problema não é o ângulo, é a ausência de mudança."
+
+**Imagem (IA):** a mesma operadora sentada em cadeira alta na bancada, ombros curvados e pescoço projetado para frente, olhando a peça; ao lado, banco sem apoio lombar e prancheta com a tarefa do dia.
+**Animação:** o contorno acompanha a curva das costas e do pescoço; um contador de horas sobe no canto.
+**Cena:** esquerda · texto em 0:09
+**Texto na tela:** "O problema não é o ângulo: é a falta de mudança."
+**Acessibilidade:** legenda; as duas situações descritas em texto.
+
+## Tela 2.9 — Postura mantida · parte 3: o que resolve é mudar · 0:23
+**Narração (voz):**
+"Por isso a medida de controle é alternância: sentar e levantar, apoiar um pé no descanso, usar tapete anti-fadiga, trocar de tarefa, fazer pausa curta e frequente. Se o posto não permite variar a posição, ele precisa de ajuste. E se o trabalho é em pé o dia inteiro, o apoio de um pé só já muda a carga na coluna."
+
+**Imagem (IA):** a mesma operadora em três posições na bancada: em pé apoiada nos dois pés, em pé com um pé no descanso e sentada em banco alto; tapete anti-fadiga no piso e relógio na parede.
 **Animação:** o relógio avança e a figura muda de posição a cada ciclo; contorno vetorial mostra a transferência de carga do pé para o quadril.
-**Cena:** direita · texto em 0:27
+**Cena:** direita · texto em 0:10
 **Texto na tela:** "Postura boa é postura que muda."
-**Acessibilidade:** as três posições descritas em texto.
+**Acessibilidade:** as três posições e as medidas descritas em texto.
 
-## Tela 2.6 — Caso 2: o operador parado no mesmo lugar · 1:03
+## Tela 2.10 — Caso 2 · parte 1: o operador parado no mesmo lugar · 0:20
 **Narração (voz):**
-"Segundo caso, e esse é traiçoeiro: o operador que fica parado no mesmo local por horas. Pode ser vigilância de painel, pode ser quem espera a peça chegar, pode ser quem segura a mangueira. O corpo está parado, mas ele está trabalhando — sustentando o próprio peso e a atenção. E quando a espera é longa e cobrada, entra outra camada: a demora deixa a pessoa tensa. Ela não pode sair, não pode sentar, não pode se distrair, e a chefia pergunta por que a produção não rendeu. Isso já não é só risco físico, é organização do trabalho. O que resolve não é 'ter paciência': é dar apoio para o corpo — banco, apoio de pé, superfície de descanso —, prever alívio de postura em intervalos curtos, permitir pequenos deslocamentos, e escalar o efetivo de modo que a espera não seja uma punição. Trabalho de espera também precisa de pausa e de rodízio."
+"Segundo caso, e esse é traiçoeiro: o operador que fica parado no mesmo local por horas. Pode ser vigilância de painel, pode ser quem espera a peça chegar, pode ser quem segura a mangueira. O corpo está parado, mas ele está trabalhando — sustentando o próprio peso e a atenção."
 
-**Imagem (IA):** operador em pé junto a painel de controle num canto de galpão, olhando uma esteira vazia; à direita, o mesmo posto com banco alto, apoio de pé e um colega revezando.
-**Animação:** o relógio vetorial avança vinte minutos sem que a figura se mova; na cena corrigida, a figura alterna posição e o colega entra.
-**Cena:** afasta · texto em 0:27
-**Texto na tela:** "Esperar também cansa — e também é risco."
+**Imagem (IA):** operador em pé junto a um painel de controle num canto de galpão industrial, olhando uma esteira vazia que se perde ao fundo; chão de concreto e luz fria.
+**Animação:** contorno vetorial na sola dos pés e na lombar; o painel pisca sem que o operador se mova.
+**Cena:** aproxima · texto em 0:09
+**Texto na tela:** "Corpo parado também é corpo trabalhando."
 **Acessibilidade:** legenda; o caso descrito em texto abaixo da cena.
 
-## Tela 2.7 — Postura forçada: agachar, ajoelhar, braço no alto · 1:00
+## Tela 2.11 — Caso 2 · parte 2: a espera cobrada vira tensão · 0:19
+**Narração (voz):**
+"E quando a espera é longa e cobrada, entra outra camada: a demora deixa a pessoa tensa. Ela não pode sair, não pode sentar, não pode se distrair, e a chefia pergunta por que a produção não rendeu. Isso já não é só risco físico, é organização do trabalho."
+
+**Imagem (IA):** o mesmo operador diante do painel, agora com um supervisor ao fundo segurando prancheta e apontando para o painel; a esteira continua vazia; postura tensa, ombros levantados.
+**Animação:** a prancheta e o relógio entram em destaque; uma linha vetorial liga o supervisor ao operador.
+**Cena:** afasta · texto em 0:09
+**Texto na tela:** "Espera cobrada não é só risco físico."
+**Acessibilidade:** legenda; a cena descrita em texto.
+
+## Tela 2.12 — Caso 2 · parte 3: paciência não é medida de controle · 0:23
+**Narração (voz):**
+"O que resolve não é 'ter paciência': é dar apoio para o corpo — banco, apoio de pé, superfície de descanso —, prever alívio de postura em intervalos curtos, permitir pequenos deslocamentos, e escalar o efetivo de modo que a espera não seja uma punição. Trabalho de espera também precisa de pausa e de rodízio."
+
+**Imagem (IA):** o mesmo posto com banco alto, apoio de pé e superfície de descanso ao lado do painel; um colega chega para revezar e o primeiro operador se afasta caminhando.
+**Animação:** o relógio avança vinte minutos sem que a figura se mova na cena antiga; na cena corrigida a figura alterna posição e o colega entra.
+**Cena:** afasta · texto em 0:10
+**Texto na tela:** "Esperar também precisa de pausa e rodízio."
+**Acessibilidade:** as medidas em lista de texto.
+
+## Tela 2.13 — Postura forçada: agachar, ajoelhar, braço no alto · 1:00
 **Narração (voz):**
 "Postura forçada é quando a tarefa obriga o corpo a sair da faixa confortável e ficar lá: agachado para apertar um parafuso rente ao piso, ajoelhado para fazer acabamento, deitado de barriga para baixo embaixo de uma máquina, com o braço acima do ombro para alcançar uma fixação no teto. Uma vez, tudo bem. O problema é a repetição e a duração. Agachado, o joelho recebe várias vezes o peso do corpo; ajoelhado em piso duro, a bursa inflama; braço acima do ombro por tempo, o ombro comprime tendão. As medidas são conhecidas e baratas: elevar a peça a uma altura de trabalho, usar banco baixo com rodízio em vez de agachar, joelheira em serviço de piso, plataforma em vez de escada para serviço alto, e ferramenta com extensão para alcançar sem subir o braço. Postura forçada não se corrige com consciência: corrige-se com altura."
 
@@ -211,37 +269,97 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Texto na tela:** "Postura forçada não se corrige com consciência: corrige-se com altura."
 **Acessibilidade:** os quatro recortes descritos em texto.
 
-## Tela 2.8 — Caso 3: a escada de degrau fino · 1:02
+## Tela 2.14 — Caso 3 · parte 1: a escada de degrau fino · 0:32
 **Narração (voz):**
-"Terceiro caso, e esse mistura ergonomia com risco de queda: a escada com o degrau muito fino, com a pessoa em cima. O degrau estreito não dá apoio ao pé inteiro; então a pessoa apoia só a ponta, a panturrilha queima em poucos minutos, ela começa a se equilibrar com a outra perna, encosta o corpo na parede, segura a ferramenta com uma mão e se apoia com a outra. Resultado: perde os três pontos de contato e passa a depender do equilíbrio. E aí vem a queda. A regra é simples: serviço demorado não se faz em escada — se você precisa das duas mãos e de mais de poucos minutos, o certo é plataforma, andaime ou banco com plataforma. Em escada, mantenha sempre três pontos de contato, ferramenta em bolsa ou cinto, e nunca suba carregando peso nas mãos: suba a carga por corda ou por dois. Escada é meio de acesso, não posto de trabalho."
+"Terceiro caso, e esse mistura ergonomia com risco de queda: a escada com o degrau muito fino, com a pessoa em cima. O degrau estreito não dá apoio ao pé inteiro; então a pessoa apoia só a ponta, a panturrilha queima em poucos minutos, ela começa a se equilibrar com a outra perna, encosta o corpo na parede, segura a ferramenta com uma mão e se apoia com a outra. Resultado: perde os três pontos de contato e passa a depender do equilíbrio. E aí vem a queda."
 
-**Imagem (IA):** trabalhador em escada de alumínio com degraus estreitos, apoiando apenas a ponta do pé, ferramenta numa mão e a outra na parede; à direita, plataforma pequena com guarda-corpo e bandeja de ferramentas.
-**Animação:** a área de apoio do pé aparece como elipse vetorial pequena e depois grande na plataforma; o ponto de contato perdido pisca em vermelho.
-**Cena:** direita · texto em 0:34
+**Imagem (IA):** trabalhador em escada de alumínio com degraus estreitos, apoiando apenas a ponta do pé, ferramenta numa mão e a outra espalmada na parede; galpão com pé-direito alto.
+**Animação:** a área de apoio do pé aparece como elipse vetorial pequena; cada ponto de contato perdido pisca em vermelho.
+**Cena:** direita · texto em 0:14
+**Texto na tela:** "Degrau estreito tira o apoio do pé inteiro."
+**Acessibilidade:** legenda; cada passo da perda de apoio descrito em texto.
+
+## Tela 2.15 — Caso 3 · parte 2: serviço demorado pede plataforma · 0:13
+**Narração (voz):**
+"A regra é simples: serviço demorado não se faz em escada. Se você precisa das duas mãos e de mais de poucos minutos, o certo é plataforma, andaime ou banco com plataforma."
+
+**Imagem (IA):** plataforma pequena de trabalho montada ao lado da mesma parede, com guarda-corpo, piso amplo e bandeja de ferramentas; a escada aparece recolhida ao lado.
+**Animação:** as duas opções entram lado a lado e a plataforma recebe verificação.
+**Cena:** afasta · texto em 0:06
 **Texto na tela:** "Escada é acesso. Trabalho demorado pede plataforma."
-**Acessibilidade:** legenda; regra dos três pontos de contato em texto.
+**Acessibilidade:** legenda; a regra em texto destacado.
 
-## Tela 2.9 — Repetitividade: o mesmo gesto, mil vezes · 1:04
+## Tela 2.16 — Caso 3 · parte 3: três pontos de contato e mão livre · 0:15
 **Narração (voz):**
-"Repetitividade é o risco que se esconde no gesto pequeno. Apertar, encaixar, lixar, digitar, cortar, embalar — cada gesto é inofensivo, o problema é o ciclo curto repetido por horas. Quando o ciclo dura poucos segundos, o mesmo tendão, a mesma bainha, o mesmo nervo trabalham sem descanso, e o corpo não tem tempo de se recuperar entre uma repetição e outra. É assim que nasce a LER e o DORT: começa com formigamento, perda de força, mão que trava de manhã, dor que passa no fim de semana e volta na segunda-feira. Tem nome, tem diagnóstico e tem relação com o trabalho. Quanto mais cedo você relata, mais simples é o tratamento. As medidas não são heroicas: reduzir a força do aperto, escolher ferramenta com cabo adequado e mola de retorno, fixar a peça para usar as duas mãos, alternar grupos musculares, e pausa de recuperação dentro da jornada."
+"Em escada, mantenha sempre três pontos de contato, ferramenta em bolsa ou cinto, e nunca suba carregando peso nas mãos: suba a carga por corda ou por dois. Escada é meio de acesso, não posto de trabalho."
 
-**Imagem (IA):** close lateral de mãos com luva apertando alicate numa linha de montagem; ao fundo, esteira em movimento desfocado; à direita, a mesma tarefa com a peça fixada em morsa e as duas mãos na ferramenta.
-**Animação:** o gesto se repete em ritmo acelerado três vezes; contorno vetorial pulsa no punho; na cena corrigida o ritmo cai e a peça está fixa.
-**Cena:** direita · texto em 0:27
-**Texto na tela:** "Ciclo curto + horas = tendão sem descanso."
-**Acessibilidade:** os três sinais de alerta em texto; sem exibir lesão.
+**Imagem (IA):** trabalhador subindo a escada com as duas mãos nos degraus, bolsa de ferramentas presa no cinto; ao lado, uma caixa sendo içada por corda desde o piso.
+**Animação:** três pontos de contato são marcados por círculos vetoriais; a corda se estica e a caixa sobe.
+**Cena:** esquerda · texto em 0:07
+**Texto na tela:** "Em escada: três pontos de contato e mão livre."
+**Acessibilidade:** legenda; a regra dos três pontos em texto.
 
-## Tela 2.10 — Ritmo intenso: quando a máquina dita o corpo · 1:02
+## Tela 2.17 — Repetitividade · parte 1: o gesto pequeno, mil vezes · 0:28
 **Narração (voz):**
-"Tem uma diferença enorme entre trabalhar rápido e ser obrigado a trabalhar rápido. No primeiro caso, você escolhe o momento de acelerar e o de recuperar. No segundo, quem define é a esteira, o cronômetro, o sistema, a fila. E aí o corpo perde a margem de ajuste: você não pode esperar o músculo responder, não pode trocar de posição na hora que precisa, não pode parar para resolver um problema. A norma chama isso de exigência de tempo e ritmo de trabalho, dentro da organização do trabalho, e manda considerar na avaliação. Repare que ritmo intenso não adoece só o corpo: ele aumenta erro, aumenta quase-acidente e aumenta a tensão. As medidas são de engenharia e de gestão: regular a velocidade para o ritmo seguro, dar margem de folga no ciclo, prever pausa e revezamento, e dimensionar o efetivo para a meta — não a meta para o efetivo que sobrou."
+"Repetitividade é o risco que se esconde no gesto pequeno. Apertar, encaixar, lixar, digitar, cortar, embalar — cada gesto é inofensivo, o problema é o ciclo curto repetido por horas. Quando o ciclo dura poucos segundos, o mesmo tendão, a mesma bainha, o mesmo nervo trabalham sem descanso, e o corpo não tem tempo de se recuperar entre uma repetição e outra."
 
-**Imagem (IA):** esteira com peças passando rápido, operadora acompanhando com as duas mãos, cronômetro digital na parede; à direita, botão de regulagem de velocidade acessível à operadora.
-**Animação:** a esteira desacelera na cena corrigida; seta vetorial de ritmo recua; marcador de folga no ciclo aparece.
-**Cena:** afasta · texto em 0:26
+**Imagem (IA):** close lateral de mãos com luva apertando um alicate numa linha de montagem; ao fundo, esteira em movimento desfocado e peças iguais enfileiradas.
+**Animação:** o gesto se repete em ritmo acelerado três vezes; contorno vetorial pulsa no punho a cada ciclo.
+**Cena:** direita · texto em 0:13
+**Texto na tela:** "Ciclo curto mais horas é tendão sem descanso."
+**Acessibilidade:** legenda; o ciclo descrito em texto.
+
+## Tela 2.18 — Repetitividade · parte 2: LER e DORT têm nome · 0:19
+**Narração (voz):**
+"É assim que nasce a LER e o DORT: começa com formigamento, perda de força, mão que trava de manhã, dor que passa no fim de semana e volta na segunda-feira. Tem nome, tem diagnóstico e tem relação com o trabalho. Quanto mais cedo você relata, mais simples é o tratamento."
+
+**Imagem (IA):** operadora parada ao lado da bancada, tirando a luva e abrindo e fechando a mão, olhando para o próprio punho; esteira parada ao fundo, luz da manhã pela janela.
+**Animação:** três marcadores aparecem ao lado da mão: formigamento, perda de força e travamento; nenhum deles mostra ferida.
+**Cena:** aproxima · texto em 0:09
+**Texto na tela:** "Formigamento e perda de força são sinal, não frescura."
+**Acessibilidade:** os sinais de alerta em texto; sem exibir lesão.
+
+## Tela 2.19 — Repetitividade · parte 3: reduzir força e dar pausa · 0:16
+**Narração (voz):**
+"As medidas não são heroicas: reduzir a força do aperto, escolher ferramenta com cabo adequado e mola de retorno, fixar a peça para usar as duas mãos, alternar grupos musculares, e pausa de recuperação dentro da jornada."
+
+**Imagem (IA):** a mesma tarefa com a peça fixada em morsa e as duas mãos na ferramenta de cabo emborrachado; ao lado, mola de retorno na bancada e cronômetro de pausa.
+**Animação:** o ritmo cai na cena corrigida e a peça aparece fixa; ícones de cabo, morsa e pausa entram em sequência.
+**Cena:** direita · texto em 0:07
+**Texto na tela:** "Reduza a força e dê pausa de recuperação."
+**Acessibilidade:** as medidas em lista de texto.
+
+## Tela 2.20 — Ritmo intenso · parte 1: rápido ou obrigado a ser rápido · 0:28
+**Narração (voz):**
+"Tem uma diferença enorme entre trabalhar rápido e ser obrigado a trabalhar rápido. No primeiro caso, você escolhe o momento de acelerar e o de recuperar. No segundo, quem define é a esteira, o cronômetro, o sistema, a fila. E aí o corpo perde a margem de ajuste: você não pode esperar o músculo responder, não pode trocar de posição na hora que precisa, não pode parar para resolver um problema."
+
+**Imagem (IA):** esteira com peças passando rápido, operadora acompanhando com as duas mãos, cronômetro digital grande na parede e fila de peças acumulando ao lado.
+**Animação:** a esteira acelera e o contorno da operadora fica travado na mesma posição; marcadores de tempo piscam.
+**Cena:** aproxima · texto em 0:13
+**Texto na tela:** "Quem define o ritmo: você ou a esteira?"
+**Acessibilidade:** legenda; a diferença descrita em texto.
+
+## Tela 2.21 — Ritmo intenso · parte 2: a norma chama de organização · 0:17
+**Narração (voz):**
+"A norma chama isso de exigência de tempo e ritmo de trabalho, dentro da organização do trabalho, e manda considerar na avaliação. Repare que ritmo intenso não adoece só o corpo: ele aumenta erro, aumenta quase-acidente e aumenta a tensão."
+
+**Imagem (IA):** sala de produção vista de longe: painel com indicadores, supervisor cronometrando e três postos em ritmo acelerado; nenhum texto legível nos painéis.
+**Animação:** os três efeitos entram como marcadores: mais erro, mais quase-acidente, mais tensão.
+**Cena:** afasta · texto em 0:08
+**Texto na tela:** "Ritmo é organização do trabalho — e entra na avaliação."
+**Acessibilidade:** legenda; os três efeitos em texto.
+
+## Tela 2.22 — Ritmo intenso · parte 3: regular, folgar, revezar · 0:15
+**Narração (voz):**
+"As medidas são de engenharia e de gestão: regular a velocidade para o ritmo seguro, dar margem de folga no ciclo, prever pausa e revezamento, e dimensionar o efetivo para a meta — não a meta para o efetivo que sobrou."
+
+**Imagem (IA):** botão de regulagem de velocidade ao alcance da operadora, com marcador de folga no ciclo; ao lado, dois colegas em revezamento e a esteira em ritmo moderado.
+**Animação:** a esteira desacelera; a seta vetorial de ritmo recua e o marcador de folga no ciclo aparece.
+**Cena:** afasta · texto em 0:07
 **Texto na tela:** "Meta não pode ser maior que o corpo que produz."
-**Acessibilidade:** legenda; informação repetida em texto na tela.
+**Acessibilidade:** as medidas em lista de texto.
 
-## Tela 2.11 — Força e pega: a mão que aperta o turno inteiro · 0:53
+## Tela 2.23 — Força e pega: a mão que aperta o turno inteiro · 0:53
 **Narração (voz):**
 "Força de preensão é aquela que ninguém mede e todo mundo usa: apertar alicate, girar chave, segurar peça, puxar gatilho, empurrar caixa. Quando a força exigida é alta e o tempo de recuperação é curto, o tendão do punho e do cotovelo inflamam. Some a isso um cabo fino, uma luva grossa demais, uma mão suja de óleo que escorrega — e a pessoa aperta ainda mais para compensar. A medida mais eficaz aqui é reduzir a força, não treinar a mão: ferramenta com cabo do diâmetro certo, mola de retorno, ferramenta elétrica no lugar da manual, peça fixada em morsa para não segurar com uma mão e apertar com a outra, luva com aderência. E, quando o aperto é inevitável, alternar a tarefa para dar descanso ao mesmo grupo muscular."
 
@@ -251,17 +369,37 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Texto na tela:** "Reduza a força — não treine a mão para aguentar mais."
 **Acessibilidade:** legenda; comparação errado/certo em texto.
 
-## Tela 2.12 — Vibração: o risco que não se vê · 1:04
+## Tela 2.24 — Vibração · parte 1: o risco que não se vê · 0:27
 **Narração (voz):**
-"Vibração de ferramenta é um risco que quase nunca entra na conversa e aparece em muita atividade: martelete, rompedor, lixadeira, motosserra, compactador, parafusadeira de impacto. A vibração transmitida para a mão e o braço lesiona vaso, nervo e tendão — é a síndrome da vibração, com dormência, branqueamento dos dedos no frio e perda de sensibilidade. E ela piora com três coisas: tempo de exposição, força de preensão alta e frio. O que se faz: escolher ferramenta com baixa vibração, manter manutenção em dia, usar luvas antivibração, aquecer as mãos, limitar o tempo contínuo e fazer revezamento. Existe limite de exposição medido em norma, no Anexo um da NR-09 — e ele é técnico, não é opinião. Se você trabalha o turno inteiro com ferramenta vibratória, procure o SESMT: isso precisa ser medido e controlado."
+"Vibração de ferramenta é um risco que quase nunca entra na conversa e aparece em muita atividade: martelete, rompedor, lixadeira, motosserra, compactador, parafusadeira de impacto. A vibração transmitida para a mão e o braço lesiona vaso, nervo e tendão — é a síndrome da vibração, com dormência, branqueamento dos dedos no frio e perda de sensibilidade."
 
-**Imagem (IA):** trabalhador com rompedor em piso de concreto, luvas, protetor auricular; ao lado, o mesmo trabalhador em revezamento com colega e ferramenta em manutenção.
-**Animação:** linhas vetoriais de vibração emanam da ferramenta e diminuem na versão com manutenção e luvas; contador de tempo de exposição aparece no canto.
-**Cena:** aproxima · texto em 0:26
+**Imagem (IA):** trabalhador com rompedor em piso de concreto, luvas e protetor auricular, poeira levantando; galpão em obra com luz lateral.
+**Animação:** linhas vetoriais de vibração emanam da ferramenta em direção à mão e ao braço.
+**Cena:** aproxima · texto em 0:12
+**Texto na tela:** "Vibração de ferramenta também adoece."
+**Acessibilidade:** legenda; as ferramentas citadas em texto.
+
+## Tela 2.25 — Vibração · parte 2: os três agravantes e a defesa · 0:19
+**Narração (voz):**
+"E ela piora com três coisas: tempo de exposição, força de preensão alta e frio. O que se faz: escolher ferramenta com baixa vibração, manter manutenção em dia, usar luvas antivibração, aquecer as mãos, limitar o tempo contínuo e fazer revezamento."
+
+**Imagem (IA):** bancada com ferramenta em manutenção, luvas antivibração, chave de aperto e um colega aquecendo as mãos perto da janela; a ferramenta vibratória parada ao lado.
+**Animação:** as linhas de vibração diminuem conforme entram manutenção, luva e pausa; contador de tempo de exposição aparece no canto.
+**Cena:** direita · texto em 0:09
+**Texto na tela:** "Tempo, força e frio pioram tudo."
+**Acessibilidade:** os três agravantes e as medidas em texto.
+
+## Tela 2.26 — Vibração · parte 3: limite medido, não opinião · 0:16
+**Narração (voz):**
+"Existe limite de exposição medido em norma, no Anexo um da NR-09 — e ele é técnico, não é opinião. Se você trabalha o turno inteiro com ferramenta vibratória, procure o SESMT: isso precisa ser medido e controlado."
+
+**Imagem (IA):** técnico de segurança com medidor de vibração acoplado à ferramenta, anotando em prancheta, ao lado do trabalhador; luz clara de galpão.
+**Animação:** o medidor entra em destaque e o valor de exposição é comparado a uma barra de limite.
+**Cena:** afasta · texto em 0:07
 **Texto na tela:** "Vibração tem limite de exposição medido."
-**Acessibilidade:** os três fatores que agravam em texto.
+**Acessibilidade:** legenda; a orientação em texto destacado.
 
-## Tela 2.13 — Transporte e distância: o que o Anexo I olha · 1:00
+## Tela 2.27 — Transporte e distância: o que o Anexo I olha · 1:00
 **Narração (voz):**
 "O Anexo um da norma dezessete existe porque carregar não é só levantar: é a atividade inteira. Ele olha a distância percorrida, a frequência do transporte ao longo da jornada, a postura adotada no percurso, o tipo de pega, a possibilidade de uso de recurso mecânico e as condições do piso e do caminho. Ou seja: carregar dez quilos por dois metros, uma vez por hora, é uma coisa. Carregar dez quilos por vinte metros, seis vezes por hora, em rampa, com a carga na frente do corpo, é outra completamente diferente. E tem um detalhe que a norma valoriza e a produção esquece: dividir a carga entre duas pessoas ou usar o equipamento disponível. O limite que vale para o seu posto está no procedimento da empresa, definido a partir da avaliação — não é número de internet nem opinião do colega mais forte. Na dúvida, o carrinho ganha."
 
@@ -271,7 +409,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Texto na tela:** "O Anexo I avalia a atividade, não o objeto."
 **Acessibilidade:** os seis fatores do Anexo I em lista de texto.
 
-## Tela 2.14 — Carga e altura: a combinação que mata · 0:56
+## Tela 2.28 — Carga e altura: a combinação que mata · 0:56
 **Narração (voz):**
 "Tem uma combinação que precisa de atenção especial porque junta dois riscos e produz o pior desfecho: carga nas mãos e trabalho em altura. É o cara que sobe a escada com a caixa de ferramentas, o que desce o saco de material pela escada, o que carrega a peça na plataforma sem guarda-corpo. Nessa hora, o corpo todo muda o centro de gravidade, e a mão que deveria segurar o corrimão está ocupada. A regra é curta: em altura, as mãos ficam livres. Carga sobe por corda, por elevador de material, por bolsa no cinto, ou por duas pessoas — uma para a carga, outra para o acesso. E se o percurso exige carregar, ele precisa de piso firme, iluminação e guarda-corpo — não de equilíbrio. Ergonomia e segurança de altura se resolvem juntas, no mesmo planejamento."
 
@@ -281,17 +419,37 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Texto na tela:** "Em altura, as mãos ficam livres."
 **Acessibilidade:** legenda; a regra em texto destacado.
 
-## Tela 2.15 — Como enxergar isso no seu setor · 1:10
+## Tela 2.29 — Como enxergar · parte 1: as duas primeiras perguntas · 0:26
 **Narração (voz):**
-"Antes de fechar o módulo, seis perguntas para você levar para o seu setor — e elas servem para a prática em campo, no módulo sete. Primeira: alguém aqui levanta peso que passa do que o procedimento permite, e faz isso quantas vezes por hora? Segunda: alguém fica mais de duas horas na mesma posição, em pé, sentado ou agachado, sem poder variar? Terceira: tem tarefa que obriga a se retorcer, esticar o pescoço ou levantar o braço acima do ombro? Quarta: tem gesto que se repete em ciclo curto, de menos de trinta segundos, por horas seguidas? Quinta: tem trabalho em escada ou plataforma que dura mais do que alguns minutos? Sexta: quem faz essas tarefas está usando o recurso mecânico que existe, ou o carrinho está parado no almoxarifado? Se você respondeu sim para qualquer uma, achou um perigo — e perigo encontrado entra na avaliação, com foto, medida e nome. Não precisa saber o nome técnico: precisa mostrar o que acontece."
+"Antes de fechar o módulo, seis perguntas para você levar para o seu setor — e elas servem para a prática em campo, no módulo sete. Primeira: alguém aqui levanta peso que passa do que o procedimento permite, e faz isso quantas vezes por hora? Segunda: alguém fica mais de duas horas na mesma posição, em pé, sentado ou agachado, sem poder variar?"
 
-**Imagem (IA):** seis cartões numerados sobre bancada, cada um com um ícone-objeto: caixa, cronômetro, silhueta retorcida, mão repetindo gesto, escada, carrinho.
-**Animação:** os seis cartões se acendem em sequência conforme a narração; cada um recebe uma marca de verificação.
-**Cena:** esquerda · texto em 0:30
-**Texto na tela:** "6 perguntas · 1 minuto no seu posto"
-**Acessibilidade:** as seis perguntas em lista de texto, numeradas.
+**Imagem (IA):** operadora em pé ao lado da bancada observando o próprio posto, com caixa de papelão na bancada e cronômetro de parede; luz natural.
+**Animação:** os dois primeiros cartões numerados se acendem em sequência.
+**Cena:** esquerda · texto em 0:12
+**Texto na tela:** "1 · peso fora do previsto   2 · mais de 2 h na mesma posição"
+**Acessibilidade:** as duas perguntas em texto, numeradas.
 
-## Tela 2.16 — Fechamento: os três gatilhos · 0:56
+## Tela 2.30 — Como enxergar · parte 2: as outras quatro perguntas · 0:29
+**Narração (voz):**
+"Terceira: tem tarefa que obriga a se retorcer, esticar o pescoço ou levantar o braço acima do ombro? Quarta: tem gesto que se repete em ciclo curto, de menos de trinta segundos, por horas seguidas? Quinta: tem trabalho em escada ou plataforma que dura mais do que alguns minutos? Sexta: quem faz essas tarefas está usando o recurso mecânico que existe, ou o carrinho está parado no almoxarifado?"
+
+**Imagem (IA):** seis cartões numerados sobre a bancada, cada um com um ícone-objeto: caixa, cronômetro, silhueta retorcida, mão repetindo gesto, escada, carrinho.
+**Animação:** os cartões três a seis se acendem em sequência, cada um com uma marca de verificação.
+**Cena:** direita · texto em 0:13
+**Texto na tela:** "3 · torção e braço alto   4 · ciclo curto   5 · escada demorada   6 · recurso parado"
+**Acessibilidade:** as quatro perguntas em texto, numeradas.
+
+## Tela 2.31 — Como enxergar · parte 3: perigo encontrado entra na avaliação · 0:14
+**Narração (voz):**
+"Se você respondeu sim para qualquer uma, achou um perigo — e perigo encontrado entra na avaliação, com foto, medida e nome. Não precisa saber o nome técnico: precisa mostrar o que acontece."
+
+**Imagem (IA):** técnico fotografando um posto com o celular e anotando em prancheta; trena e fita métrica na bancada, ao lado de uma foto impressa do posto.
+**Animação:** a foto entra no papel com marcador de medida; ícones de foto, medida e nome aparecem.
+**Cena:** afasta · texto em 0:06
+**Texto na tela:** "Não precisa do nome técnico: precisa mostrar o que acontece."
+**Acessibilidade:** legenda; orientação em texto.
+
+## Tela 2.32 — Fechamento: os três gatilhos · 0:56
 **Narração (voz):**
 "Fechando o módulo, guarde três gatilhos. O primeiro é o gatilho do peso: se a carga passa do previsto, ou é pega longe do corpo, ou é repetida demais, ela sai da mão e vai para o recurso mecânico ou para a segunda pessoa. O segundo é o gatilho da posição: se você não consegue variar de posição durante o turno, o posto está errado — e a solução é altura, apoio, banco ou alternância, não força de vontade. O terceiro é o gatilho do tempo: se a dor passa no fim de semana e volta na segunda, o problema é do trabalho, não do seu corpo. Repare que em nenhum dos três a resposta é 'se cuide'. A resposta é: registra, mostra e pede a correção do posto. Isso é o que a norma chama de medida de prevenção — e é obrigação da empresa, não sua."
 
