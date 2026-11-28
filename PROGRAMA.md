@@ -1,6 +1,6 @@
 # Curso NR-17 · Ergonomia e Riscos Psicossociais — Programa oficial
 
-**Carga horária:** 4 h — **1h18 de teoria narrada** (EAD, curso em HTML, 86 telas, tempo medido no áudio gerado) + **2h46 de prática em campo** (presencial, com instrutor)
+**Carga horária:** 4 h — **1h18 de teoria narrada** (EAD, curso em HTML, 90 telas, tempo medido no áudio gerado) + **2h46 de prática em campo** (presencial, com instrutor)
 **Público:** produção, construção civil, indústria, logística, escritório e lideranças
 **Objetivo:** capacitar o trabalhador e a liderança a identificar, avaliar e prevenir os riscos ergonômicos — inclusive os psicossociais — conforme a NR-17 e o capítulo 1.5 da NR-01.
 **Certificado:** 4 h, com nome e qualificação do instrutor (NR-01, item 1.7.1.1)
@@ -67,7 +67,7 @@ A prática presencial (2h46) usa o módulo 7 como roteiro de campo (posto real, 
 
 | Material | Formato | Estado |
 |---|---|---|
-| Curso narrado (teoria) | HTML único, protegido por login | **pronto** — 86 telas, 1h18 de áudio (78:13), 36 questões de módulo |
+| Curso narrado (teoria) | HTML único, protegido por login | **pronto** — 90 telas, 1h18 de áudio (78:14), 36 questões de módulo |
 | Apostila | PDF a partir do roteiro | a montar após fechar os módulos |
 | Checklist de AEP de campo | `checklist-aep.md` (2 páginas) | **pronto** |
 | Questionário contínuo de riscos psicossociais | `questionario-psicossocial.md` | **pronto** |
@@ -83,10 +83,10 @@ O curso ensina **princípio e comportamento**; não prescreve medida de posto ne
 
 ## 7. Pendências
 
-> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h18 de teoria narrada** (78:13 de áudio medido, 86 telas) + **2h46 de prática em campo** = **4h04 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,30 s, ponto 0,55 s), o que somou 5:51 ao total; a tela 0.2 anuncia 1h18 de teoria e certificado de 4 h.
+> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h18 de teoria narrada** (78:14 de áudio medido, 90 telas) + **2h46 de prática em campo** = **4h04 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,30 s, ponto 0,55 s), o que somou 5:51 ao total; a tela 0.2 anuncia 1h18 de teoria e certificado de 4 h.
 
 1. Sua revisão da **abertura e dos módulos 1 e 2** (estão em `roteiro.md`, prontos para gravar).
 2. Fechar o **limite de peso do Anexo I** que você quer citar em tela (a narração hoje remete ao procedimento da empresa, sem número).
-3. ~~Escrever os módulos~~ — **roteiro completo**: 86 telas, 1h18 de narração, 36 questões.
+3. ~~Escrever os módulos~~ — **roteiro completo**: 90 telas, 1h18 de narração, 36 questões.
 4. Definir se entra módulo extra de teletrabalho/transporte de pacientes — o MTE exige que a AEP contemple remoto e híbrido.
 5. Rota de publicação: `/nr17/` no domínio principal ou subdomínio próprio com o mesmo login.

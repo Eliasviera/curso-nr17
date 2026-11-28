@@ -1,7 +1,7 @@
 # Curso NR-17 · Ergonomia e Riscos Psicossociais — Roteiro narrado
 
 **Versão:** 2.0 · **Base:** NR-17 (Portaria SEPRT nº 8.873/2021, vigente desde 03/10/2022, consolidada pela Portaria MTP nº 4.219/2022) e NR-01 cap. 1.5 (Portaria MTE nº 1.419/2024, vigência 26/05/2026)
-**Carga:** 4 h de certificado — **1h18 de teoria narrada** (86 telas, 78:13 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h04 de conteúdo
+**Carga:** 4 h de certificado — **1h18 de teoria narrada** (90 telas, 78:14 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h04 de conteúdo
 **Estado deste arquivo:** roteiro completo e narrado — abertura e módulos 1 a 7, 86 telas, 1h18 de narração (78:13 de áudio em `audio/`), 36 questões de módulo. Tempos do cabeçalho = duração real do mp3.
 **Formato:** 16:9, 1920×1080, 25 fps · voz sintetizada pt-BR · legenda embutida · janela de LIBRAS
 **Convenção de tela:** `N.N` · duração · narração · imagem (prompt de IA) · animação · texto na tela · acessibilidade
@@ -51,53 +51,93 @@
 # MÓDULO 1 — Introdução à NR-17
 **Base:** NR-17, itens 17.1, 17.2, 17.3.1, 17.3.8 e 17.4; NR-01 cap. 1.5 (Portaria MTE nº 1.419/2024)
 **Objetivo:** ao final, o trabalhador sabe o que a NR-17 exige, entende que ergonomia inclui organização do trabalho e fatores psicossociais, e conhece a responsabilidade da empresa e a sua.
-**Carga:** 6:31 · 5 telas · quiz de 5 questões
+**Carga:** 4:58 · 9 telas · quiz de 5 questões
 
-## Tela 1.1 — O que a NR-17 exige · 1:35
+## Tela 1.1 — Parte 1: o que a norma pede · 0:36
 **Narração (voz):**
-"A norma dezessete é de mil novecentos e setenta e oito e foi reescrita em dois mil e vinte e um, valendo desde outubro de dois mil e vinte e dois. O que ela pede é direto: a empresa tem que avaliar as situações de trabalho que exigem adaptação às características do trabalhador, e implementar as medidas de prevenção necessárias. Essa primeira avaliação se chama avaliação preliminar de ergonomia, a AEP. Ela pode ser feita por abordagem qualitativa, semiquantitativa ou quantitativa — depende do risco e do que a lei exige. O resultado não fica na gaveta: os resultados entram no inventário de riscos e as medidas viram plano de ação, nos termos do PGR, com responsável e prazo. E a AEP não é o fim: a norma obriga a análise de ergonomia do trabalho, a AET, em quatro situações — quando se observa a necessidade de uma avaliação mais aprofundada; quando as ações adotadas se mostram inadequadas ou insuficientes; quando o acompanhamento de saúde sugere a análise, nos termos do PCMSO; e quando a análise de acidente ou de doença relacionada ao trabalho indica causa nas condições de trabalho, nos termos do PGR. O relatório da AET fica guardado por vinte anos. Tem um ponto que muita empresa esquece e a norma escreve com todas as letras: os empregados precisam ser ouvidos na AEP e na AET. Não é favor, é requisito."
+"A norma dezessete é de mil novecentos e setenta e oito e foi reescrita em dois mil e vinte e um, valendo desde outubro de dois mil e vinte e dois. O que ela pede é direto: a empresa tem que avaliar as situações de trabalho que exigem adaptação às características do trabalhador, e implementar as medidas de prevenção necessárias. Essa primeira avaliação se chama avaliação preliminar de ergonomia, a AEP. Ela pode ser feita por abordagem qualitativa, semiquantitativa ou quantitativa — depende do risco e do que a lei exige."
 
-**Imagem (IA):** técnica de segurança com prancheta ao lado de operadora em posto de montagem; ao fundo, quadro de plano de ação na parede (sem texto legível).
-**Animação:** quatro marcadores vetoriais aparecem na prancheta conforme a narração; a seta liga AEP → plano de ação → AET.
-**Cena:** afasta · texto em 0:29
-**Texto na tela:** "AEP → plano de ação → AET (quando necessário)"
-**Acessibilidade:** os quatro pontos em lista de texto.
+**Imagem (IA):** técnica de segurança com prancheta de folha em branco ao lado de operadora em posto de montagem; ao fundo, quadro na parede só com formas coloridas — nenhuma letra, número ou rótulo.
+**Animação:** a prancheta recebe o marcador da AEP; o contorno da bancada mostra o que será avaliado.
+**Cena:** afasta · texto em 0:15
+**Texto na tela:** "AEP: a primeira avaliação, com o posto em operação."
+**Acessibilidade:** a definição de AEP e as três abordagens em texto.
 
-## Tela 1.2 — Ergonomia não é mesa e cadeira · 0:52
+## Tela 1.2 — Parte 2: da AEP ao plano de ação · 0:31
+**Narração (voz):**
+"O resultado não fica na gaveta: os resultados entram no inventário de riscos e as medidas viram plano de ação, nos termos do PGR, com responsável e prazo. E a AEP não é o fim: a norma obriga a análise de ergonomia do trabalho, a AET, em quatro situações. A primeira: quando se observa a necessidade de uma avaliação mais aprofundada. A segunda: quando as ações adotadas se mostram inadequadas ou insuficientes."
+
+**Imagem (IA):** técnica de segurança e gestora na bancada preenchendo o inventário de riscos: prancheta, fichas e um quadro de plano de ação na parede (sem texto legível); operadora do posto ao lado apontando a bancada.
+**Animação:** as fichas migram da prancheta para o quadro; a seta liga inventário, plano de ação e AET.
+**Cena:** aproxima · texto em 0:14
+**Texto na tela:** "AEP → inventário de riscos → plano de ação com responsável e prazo"
+**Acessibilidade:** o fluxo em três etapas e as duas primeiras situações de AET em texto.
+
+## Tela 1.3 — Parte 3: a AET e a escuta · 0:31
+**Narração (voz):**
+"A análise também é obrigatória quando o acompanhamento de saúde sugere, nos termos do PCMSO, e quando a análise de acidente ou de doença relacionada ao trabalho indica causa nas condições de trabalho, nos termos do PGR. O relatório da AET fica guardado por vinte anos. Tem um ponto que muita empresa esquece e a norma escreve com todas as letras: os empregados precisam ser ouvidos na AEP e na AET. Não é favor, é requisito."
+
+**Imagem (IA):** técnico de segurança sentado à mesa com uma trabalhadora, ouvindo e anotando em folha em branco; pasta fechada sobre a mesa e prateleira de caixas de arquivo ao fundo; galpão desfocado atrás.
+**Animação:** a caneta percorre a folha enquanto a trabalhadora fala; a pasta se fecha ao final.
+**Cena:** afasta · texto em 0:14
+**Texto na tela:** "AET em 4 situações · relatório guardado 20 anos · trabalhador ouvido"
+**Acessibilidade:** as duas últimas situações, o prazo de guarda e a exigência de escuta em texto.
+
+## Tela 1.4 — Ergonomia não é mesa e cadeira · 0:52
 **Narração (voz):**
 "Quando se fala em ergonomia, quase todo mundo pensa em cadeira, monitor e apoio de pulso. Isso é ergonomia, mas é a parte pequena. A norma trata de mobiliário, sim, e trata também de transporte de carga, de levantamento de peso, de postura, de repetição, de ritmo, de conteúdo da tarefa e de condições ambientais como luz, ruído e temperatura. Ou seja: ergonomia é adaptar o trabalho ao corpo de quem trabalha. Se a peça está longe, se a bancada está baixa, se a caixa pesa mais do que o procedimento permite, se a meta subiu sem subir o efetivo — tudo isso é ergonomia. E tudo isso adoece. O corpo não separa o que é físico do que é da organização: ele sente o conjunto."
 
-**Imagem (IA):** painel com quatro recortes: escritório, canteiro de obras com trabalhador carregando bloco, linha de montagem e cabine de empilhadeira.
+**Imagem (IA):** painel com quatro recortes — escritório (monitores só com manchas de cor, sem interface nem texto), canteiro com trabalhador carregando bloco, linha de montagem sem placas e cabine de empilhadeira sem marca. Nenhum texto legível.
 **Animação:** os quatro recortes entram em sequência e recebem o mesmo contorno vetorial.
 **Cena:** esquerda · texto em 0:22
 **Texto na tela:** "Adaptar o trabalho ao corpo — em todo lugar."
 **Acessibilidade:** os quatro domínios nomeados em texto.
 
-## Tela 1.3 — O que a norma chama de organização do trabalho · 1:01
+## Tela 1.5 — Parte 1: os seis fatores da organização do trabalho · 0:23
 **Narração (voz):**
-"O item dezessete ponto quatro da norma lista o que conta como organização do trabalho: as normas de produção, o modo operatório quando aplicável, a exigência de tempo, o ritmo de trabalho, o conteúdo das tarefas e os instrumentos e meios técnicos disponíveis, e os aspectos cognitivos que possam comprometer a segurança e a saúde do trabalhador. Traduzindo: a norma entra na forma como o serviço é organizado, não só no equipamento. Se o ritmo é imposto pela esteira, se o cronômetro manda, se a pessoa só aperta um botão o dia inteiro, se a ordem vem de dois chefes diferentes e ela não sabe qual seguir — isso é risco ergonômico previsto em norma. E desde a atualização da NR-01, em dois mil e vinte e quatro, com vigência em maio de dois mil e vinte e seis, os fatores de risco psicossociais entram expressamente no gerenciamento de riscos, com a AEP como via de identificação."
+"O item dezessete ponto quatro da norma lista o que conta como organização do trabalho: as normas de produção, o modo operatório quando aplicável, a exigência de tempo, o ritmo de trabalho, o conteúdo das tarefas e os instrumentos e meios técnicos disponíveis, e os aspectos cognitivos que possam comprometer a segurança e a saúde do trabalhador."
 
-**Imagem (IA):** linha de produção com esteira e cronômetro ao fundo; operadora recebendo orientação de dois supervisores ao mesmo tempo; painel de meta na parede.
-**Animação:** seis etiquetas vetoriais aparecem sobre a cena, uma por fator; o cronômetro acelera e depois é desligado na versão corrigida.
-**Cena:** aproxima · texto em 0:24
-**Texto na tela:** "Normas de produção · modo operatório · tempo · ritmo · conteúdo · aspectos cognitivos"
-**Acessibilidade:** os seis fatores em texto, com ícone distinto.
+**Imagem (IA):** célula de produção num só enquadramento com os seis fatores visíveis: supervisora com prancheta (normas), operador com as mãos na peça (modo operatório), relógio grande na parede (tempo), esteira ao fundo (ritmo), pilha de peças iguais (conteúdo) e trabalhador parado com a mão na testa (cognitivo).
+**Animação:** um contorno vetorial percorre os seis elementos na ordem da narração.
+**Cena:** aproxima · texto em 0:10
+**Texto na tela:** "Normas · modo operatório · tempo · ritmo · conteúdo · cognitivo"
+**Acessibilidade:** os seis fatores em lista de texto.
 
-## Tela 1.4 — A responsabilidade da empresa · 0:42
+## Tela 1.6 — Parte 2: o que isso quer dizer na prática · 0:21
+**Narração (voz):**
+"Traduzindo: a norma entra na forma como o serviço é organizado, não só no equipamento. Se o ritmo é imposto pela esteira, se o cronômetro manda, se a pessoa só aperta um botão o dia inteiro, se a ordem vem de dois chefes diferentes e ela não sabe qual seguir — isso é risco ergonômico previsto em norma."
+
+**Imagem (IA):** linha de produção com esteira de roletes em primeiro plano; operadora entre dois supervisores que dão orientações ao mesmo tempo; relógio grande na parede vazia, sem textos.
+**Animação:** as etiquetas acendem uma a uma sobre a esteira, o relógio e os dois supervisores.
+**Cena:** direita · texto em 0:10
+**Texto na tela:** "Esteira, cronômetro, botão único, dois chefes: risco previsto em norma."
+**Acessibilidade:** os quatro exemplos da cena nomeados em texto.
+
+## Tela 1.7 — Parte 3: o que mudou com a NR-01 · 0:15
+**Narração (voz):**
+"E desde a atualização da NR-01, em dois mil e vinte e quatro, com vigência em maio de dois mil e vinte e seis, os fatores de risco psicossociais entram expressamente no gerenciamento de riscos, com a AEP como via de identificação."
+
+**Imagem (IA):** técnica de segurança apresentando um painel de gerenciamento de riscos a um pequeno grupo de trabalhadores no galpão; uma trabalhadora ao lado, com expressão de cansaço; sem texto legível.
+**Animação:** o painel se completa com um marcador novo, destacado dos demais.
+**Cena:** esquerda · texto em 0:06
+**Texto na tela:** "Desde 26/05/2026: psicossociais no gerenciamento de riscos."
+**Acessibilidade:** a data de vigência e a via de identificação (AEP) em texto.
+
+## Tela 1.8 — A responsabilidade da empresa · 0:42
 **Narração (voz):**
 "A responsabilidade é da empresa e não se transfere para o trabalhador. É a empresa que identifica o perigo, avalia o risco, define a medida de prevenção, dá prazo e verifica se funcionou. É ela que mantém a AEP e o inventário de riscos atualizados, que registra o plano de ação e que comunica aos trabalhadores os riscos e as medidas previstas. E é ela que responde quando o posto adoece alguém. Treinar a pessoa para levantar peso com a coluna reta é útil, mas não substitui uma bancada na altura certa ou um carrinho que já existe no almoxarifado e ninguém usa. Medida de comportamento é a última da fila — nunca a primeira."
 
-**Imagem (IA):** gestor e técnica de segurança diante do quadro de plano de ação, operadora apontando o posto; carrinho disponível ao lado da bancada.
+**Imagem (IA):** técnica de segurança apontando o quadro do plano de ação, que traz só quatro cartões coloridos e nenhum texto; gestor ao lado dela; operadora de uniforme cinza e touca observando; carrinho vazio junto à bancada.
 **Animação:** a hierarquia das medidas aparece como quatro degraus vetoriais (eliminar, mecânico, ajustar posto, comportamento).
 **Cena:** direita · texto em 0:19
 **Texto na tela:** "Quem responde pelo posto é a empresa."
 **Acessibilidade:** a hierarquia em quatro linhas de texto.
 
-## Tela 1.5 — O que é seu, o que é da empresa · 0:47
+## Tela 1.9 — O que é seu, o que é da empresa · 0:47
 **Narração (voz):**
 "Então o que é seu? Três coisas, e nenhuma delas é 'aguentar calado'. Primeira: participar. Quando a avaliação passar no seu posto, diga o que incomoda, mostre a tarefa que dói, mostre o gesto que você repete o turno inteiro. Segunda: usar o que existe — carrinho, talha, apoio, pausa, revezamento. Terceira: relatar. Dor que repete, formigamento, perda de força, insônia por causa do turno: isso se comunica, e de preferência por escrito. A norma garante que você seja ouvido; o resto é obrigação da empresa. E lembre: relatar cedo é o que mantém o problema pequeno."
 
-**Imagem (IA):** operadora conversando com a técnica de segurança no próprio posto, apontando a bancada; tablet com formulário em branco.
+**Imagem (IA):** operadora conversando com a técnica de segurança no próprio posto, apontando a bancada; tablet com tela em branco; crachá liso, sem nome, foto ou rabisco; nenhum texto legível.
 **Animação:** três ícones vetoriais aparecem um a um (participar, usar, relatar); cartela final com os canais de relato em overlay.
 **Cena:** afasta · texto em 0:20
 **Texto na tela:** "Participar · Usar · Relatar"
