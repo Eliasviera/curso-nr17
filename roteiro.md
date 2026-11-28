@@ -1,8 +1,8 @@
 # Curso NR-17 · Ergonomia e Riscos Psicossociais — Roteiro narrado
 
 **Versão:** 2.0 · **Base:** NR-17 (Portaria SEPRT nº 8.873/2021, vigente desde 03/10/2022, consolidada pela Portaria MTP nº 4.219/2022) e NR-01 cap. 1.5 (Portaria MTE nº 1.419/2024, vigência 26/05/2026)
-**Carga:** 4 h de certificado — **1h18 de teoria narrada** (182 telas, 77:36 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h04 de conteúdo
-**Estado deste arquivo:** roteiro completo e narrado — abertura e módulos 1 a 7, 86 telas, 1h18 de narração (78:13 de áudio em `audio/`), 36 questões de módulo. Tempos do cabeçalho = duração real do mp3.
+**Carga:** 4 h de certificado — **1h18 de teoria narrada** (182 telas, 78:07 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h04 de conteúdo
+**Estado deste arquivo:** roteiro completo e narrado — abertura e módulos 1 a 7, 182 telas, 1h18 de narração (78:07 de áudio em `audio/`), 36 questões de módulo. Tempos do cabeçalho = duração real do mp3.
 **Formato:** 16:9, 1920×1080, 25 fps · voz sintetizada pt-BR · legenda embutida · janela de LIBRAS
 **Convenção de tela:** `N.N` · duração · narração · imagem (prompt de IA) · animação · texto na tela · acessibilidade
 
@@ -26,9 +26,9 @@
 
 # ABERTURA — O olhar de quem é da área
 
-## Tela 0.1 — Abertura · parte 1: do escritório para a produção · 0:22
+## Tela 0.1 — Abertura · parte 1: do escritório para a produção · 0:31
 **Narração (voz):**
-"Falando dos riscos de ergonomia no ambiente de trabalho, a gente vê que muita gente foca só na parte burocrática, de escritório: a mesa, o apoio de pulso, o mouse. Mas quem é da segurança do trabalho olha também para as condições de trabalho da produção — seja na construção civil, seja na indústria."
+"Falando dos riscos de ergonomia no ambiente de trabalho, a gente vê que muita gente foca só na parte burocrática, de escritório: a mesa, o apoio de pulso, o mouse. Mas quem é da segurança do trabalho olha também para as condições reais da atividade — e elas aparecem em qualquer setor: em todo tipo de indústria, de alimento a química, na energia elétrica, no petróleo e gás, no biodiesel e no etanol, na construção civil, no armazém, no transporte, na lavoura."
 
 **Imagem (IA):** cena dividida ao meio por luz: à esquerda, estação de escritório com monitor e apoio de pulso; à direita, galpão industrial com soldador em posição inclinada e operador em pé na mesma estação. Sem texto.
 **Animação:** a metade do escritório escurece e a da produção ganha foco.
@@ -38,7 +38,7 @@
 
 ## Tela 0.2 — Abertura · parte 2: onde o corpo sofre · 0:22
 **Narração (voz):**
-"É aquela pessoa que pega um peso desproporcional. É aquela que se posiciona num determinado local para fazer a atividade e fica ali o tempo todo, naquela demora que também vai deixando a pessoa tensa. É o soldador se retorcendo todinho para fazer uma solda. É a escada com o degrau muito fino, com a pessoa em cima, equilibrando o corpo."
+"É aquela pessoa que pega um peso desproporcional. É aquela que se posiciona num determinado local para fazer a atividade e fica ali o tempo todo, naquela demora que também vai deixando a pessoa tensa. É o soldador se retorcendo todinho para fazer uma solda. É quem descarrega o caminhão sozinho, na pressa da janela de entrega. É a escada com o degrau muito fino, com a pessoa em cima, equilibrando o corpo."
 
 **Imagem (IA):** galpão industrial com quatro situações no mesmo enquadramento: trabalhador erguendo caixa pesada, operador parado no posto, soldador de perfil com o tronco torcido e pessoa equilibrando-se numa escada de degrau fino. Sem texto.
 **Animação:** um contorno vetorial acompanha cada uma das quatro situações em sequência, incluindo a curvatura do tronco do soldador.
@@ -46,9 +46,9 @@
 **Texto na tela:** "Peso, demora, torção, equilíbrio."
 **Acessibilidade:** legenda + as quatro situações descritas em texto.
 
-## Tela 0.3 — Abertura · parte 3: o que o curso faz · 0:20
+## Tela 0.3 — Abertura · parte 3: o que o curso faz · 0:28
 **Narração (voz):**
-"Então o assunto é muito mais amplo do que parece, quando a gente entende a necessidade de fazer uma avaliação de risco que leve a ergonomia em conta. E é isso que este curso faz: tira a ergonomia do escritório e leva ela para o lugar onde o corpo realmente sofre — a sua obra, a sua linha, o seu posto."
+"Então o assunto é muito mais amplo do que parece, quando a gente entende a necessidade de fazer uma avaliação de risco que leve a ergonomia em conta. E é isso que este curso faz: tira a ergonomia do escritório e leva ela para o lugar onde o corpo realmente sofre — a sua obra, a sua planta, a sua usina, a sua plataforma, a sua subestação, a sua lavoura, o seu posto. O setor muda o cenário, não o método."
 
 **Imagem (IA):** técnica de segurança de capacete e prancheta em pé no posto, olhando a bancada; ao fundo, portão da obra de um lado e linha de produção do outro, luz de fim de tarde.
 **Animação:** a câmera vetorial percorre o posto da frente até os dois cenários ao fundo.
@@ -125,7 +125,7 @@
 
 ## Tela 1.6 — Parte 2: o que isso quer dizer na prática · 0:21
 **Narração (voz):**
-"Traduzindo: a norma entra na forma como o serviço é organizado, não só no equipamento. Se o ritmo é imposto pela esteira, se o cronômetro manda, se a pessoa só aperta um botão o dia inteiro, se a ordem vem de dois chefes diferentes e ela não sabe qual seguir — isso é risco ergonômico previsto em norma."
+"Traduzindo: a norma entra na forma como o serviço é organizado, não só no equipamento. Se o ritmo é imposto pela esteira, se o cronômetro manda, se a pessoa só aperta um botão o dia inteiro, se o caminhão tem que sair no horário e a conferência é feita correndo, se a ordem vem de dois chefes diferentes e ela não sabe qual seguir — isso é risco ergonômico previsto em norma."
 
 **Imagem (IA):** galpão industrial: técnico de segurança, encarregado e dois operadores de uniforme em volta de bancada metálica com documento aberto; máquinas ao fundo.
 **Animação:** as etiquetas acendem uma a uma sobre a esteira, o relógio e os dois supervisores.
@@ -229,9 +229,9 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Texto na tela:** "A norma avalia a atividade, não o objeto."
 **Acessibilidade:** a cota e a vedação descritas em texto; legenda embutida.
 
-## Tela 2.4 — Caso 1 · parte 1: o soldador que se retorce · 0:31
+## Tela 2.4 — Caso 1 · parte 1: o soldador que se retorce · 0:35
 **Narração (voz):**
-"Vou te mostrar um caso que aparece em quase toda indústria e em quase toda obra. O soldador precisa soldar uma peça que está apoiada num cavalete, na altura errada, e a junta está no lado de baixo. Para enxergar a poça de solda, ele se retorce todinho: torce o tronco, estica o pescoço, levanta um ombro, apoia o peso numa perna só. E fica assim por minutos, com o eletrodo na mão, o braço suspenso e o corpo em compensação."
+"Vou te mostrar um caso que aparece em quase todo tipo de indústria e em quase toda obra — metalúrgica, frigorífico, refinaria, canteiro —, e que se repete em montagem, em manutenção e em armazém. O soldador precisa soldar uma peça que está apoiada num cavalete, na altura errada, e a junta está no lado de baixo. Para enxergar a poça de solda, ele se retorce todinho: torce o tronco, estica o pescoço, levanta um ombro, apoia o peso numa perna só. E fica assim por minutos, com o eletrodo na mão, o braço suspenso e o corpo em compensação."
 
 **Imagem (IA):** soldador de perfil com máscara de solda, tronco torcido e pescoço em extensão, soldando a junta na parte de baixo de uma peça apoiada num cavalete baixo, com o peso do corpo sobre uma perna só; oficina de caldeiraria com luz de janela alta.
 **Animação:** contorno vetorial acompanha a curvatura do tronco e o ombro levantado, marcando cada compensação.
@@ -291,7 +291,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 
 ## Tela 2.10 — Caso 2 · parte 1: o operador parado no mesmo lugar · 0:20
 **Narração (voz):**
-"Segundo caso, e esse é traiçoeiro: o operador que fica parado no mesmo local por horas. Pode ser vigilância de painel, pode ser quem espera a peça chegar, pode ser quem segura a mangueira. O corpo está parado, mas ele está trabalhando — sustentando o próprio peso e a atenção."
+"Segundo caso, e esse é traiçoeiro: quem fica parado no mesmo local por horas. Pode ser vigilância de painel, pode ser quem espera a peça chegar, pode ser quem segura a mangueira, pode ser quem fica na balança esperando o caminhão. O corpo está parado, mas ele está trabalhando — sustentando o próprio peso e a atenção."
 
 **Imagem (IA):** operador em pé junto a um painel de controle num canto de galpão industrial, olhando uma esteira vazia que se perde ao fundo; chão de concreto e luz fria.
 **Animação:** contorno vetorial na sola dos pés e na lombar; o painel pisca sem que o operador se mova.
@@ -321,7 +321,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 
 ## Tela 2.13 — Postura forçada: agachar, ajoelhar, braço no alto · 1:00
 **Narração (voz):**
-"Postura forçada é quando a tarefa obriga o corpo a sair da faixa confortável e ficar lá: agachado para apertar um parafuso rente ao piso, ajoelhado para fazer acabamento, deitado de barriga para baixo embaixo de uma máquina, com o braço acima do ombro para alcançar uma fixação no teto. Uma vez, tudo bem. O problema é a repetição e a duração. Agachado, o joelho recebe várias vezes o peso do corpo; ajoelhado em piso duro, a bursa inflama; braço acima do ombro por tempo, o ombro comprime tendão. As medidas são conhecidas e baratas: elevar a peça a uma altura de trabalho, usar banco baixo com rodízio em vez de agachar, joelheira em serviço de piso, plataforma em vez de escada para serviço alto, e ferramenta com extensão para alcançar sem subir o braço. Postura forçada não se corrige com consciência: corrige-se com altura."
+"Postura forçada é quando a tarefa obriga o corpo a sair da faixa confortável e ficar lá: agachado para apertar um parafuso rente ao piso, ajoelhado para fazer acabamento, deitado de barriga para baixo embaixo de uma máquina, com o braço acima do ombro para alcançar uma fixação no teto, ou curvado o dia inteiro para colher, separar e classificar. Uma vez, tudo bem. O problema é a repetição e a duração. Agachado, o joelho recebe várias vezes o peso do corpo; ajoelhado em piso duro, a bursa inflama; braço acima do ombro por tempo, o ombro comprime tendão; curvado por horas, a lombar paga. As medidas são conhecidas e baratas: elevar a peça a uma altura de trabalho, usar banco baixo com rodízio em vez de agachar, joelheira em serviço de piso, plataforma em vez de escada para serviço alto, mesa de seleção na altura da cintura em vez do chão, e ferramenta com extensão para alcançar sem subir o braço. Postura forçada não se corrige com consciência: corrige-se com altura."
 
 **Imagem (IA):** quatro recortes: mecânico agachado sob o veículo, azulejista ajoelhado, técnico com braço acima do ombro no teto, operador sentado em banco baixo com rodízio na mesma tarefa do primeiro recorte.
 **Animação:** cada recorte recebe contorno vetorial na articulação sobrecarregada; o quarto recorte recebe verificação.
@@ -331,7 +331,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 
 ## Tela 2.14 — Caso 3 · parte 1: a escada de degrau fino · 0:32
 **Narração (voz):**
-"Terceiro caso, e esse mistura ergonomia com risco de queda: a escada com o degrau muito fino, com a pessoa em cima. O degrau estreito não dá apoio ao pé inteiro; então a pessoa apoia só a ponta, a panturrilha queima em poucos minutos, ela começa a se equilibrar com a outra perna, encosta o corpo na parede, segura a ferramenta com uma mão e se apoia com a outra. Resultado: perde os três pontos de contato e passa a depender do equilíbrio. E aí vem a queda."
+"Terceiro caso, e esse mistura ergonomia com risco de queda: a escada com o degrau muito fino, com a pessoa em cima — a escada de mão apoiada no poste, a escada interna do silo, a escada do andaime. O degrau estreito não dá apoio ao pé inteiro; então a pessoa apoia só a ponta, a panturrilha queima em poucos minutos, ela começa a se equilibrar com a outra perna, encosta o corpo na parede, segura a ferramenta com uma mão e se apoia com a outra. Resultado: perde os três pontos de contato e passa a depender do equilíbrio. E aí vem a queda."
 
 **Imagem (IA):** trabalhador em escada de alumínio com degraus estreitos, apoiando apenas a ponta do pé, ferramenta numa mão e a outra espalmada na parede; galpão com pé-direito alto.
 **Animação:** a área de apoio do pé aparece como elipse vetorial pequena; cada ponto de contato perdido pisca em vermelho.
@@ -361,7 +361,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 
 ## Tela 2.17 — Repetitividade · parte 1: o gesto pequeno, mil vezes · 0:28
 **Narração (voz):**
-"Repetitividade é o risco que se esconde no gesto pequeno. Apertar, encaixar, lixar, parafusar, cortar, embalar — cada gesto é inofensivo, o problema é o ciclo curto repetido por horas. Quando o ciclo dura poucos segundos, o mesmo tendão, a mesma bainha, o mesmo nervo trabalham sem descanso, e o corpo não tem tempo de se recuperar entre uma repetição e outra."
+"Repetitividade é o risco que se esconde no gesto pequeno. Apertar, encaixar, lixar, parafusar, cortar, embalar, desossar, classificar fruta — cada gesto é inofensivo, o problema é o ciclo curto repetido por horas. Quando o ciclo dura poucos segundos, o mesmo tendão, a mesma bainha, o mesmo nervo trabalham sem descanso, e o corpo não tem tempo de se recuperar entre uma repetição e outra."
 
 **Imagem (IA):** close lateral de mãos com luva apertando um alicate numa linha de montagem; ao fundo, esteira em movimento desfocado e peças iguais enfileiradas.
 **Animação:** o gesto se repete em ritmo acelerado três vezes; contorno vetorial pulsa no punho a cada ciclo.
@@ -429,9 +429,9 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Texto na tela:** "Reduza a força — não treine a mão para aguentar mais."
 **Acessibilidade:** legenda; comparação errado/certo em texto.
 
-## Tela 2.24 — Vibração · parte 1: o risco que não se vê · 0:27
+## Tela 2.24 — Vibração · parte 1: o risco que não se vê · 0:29
 **Narração (voz):**
-"Vibração de ferramenta é um risco que quase nunca entra na conversa e aparece em muita atividade: martelete, rompedor, lixadeira, motosserra, compactador, parafusadeira de impacto. A vibração transmitida para a mão e o braço lesiona vaso, nervo e tendão — é a síndrome da vibração, com dormência, branqueamento dos dedos no frio e perda de sensibilidade."
+"Vibração de ferramenta é um risco que quase nunca entra na conversa e aparece em muita atividade: martelete, rompedor, lixadeira, motosserra, compactador, parafusadeira de impacto, furadeira de bancada, bomba de lama em plataforma, roçadeira e colhedora no campo. A vibração transmitida para a mão e o braço lesiona vaso, nervo e tendão — é a síndrome da vibração, com dormência, branqueamento dos dedos no frio e perda de sensibilidade."
 
 **Imagem (IA):** trabalhador com rompedor em piso de concreto, luvas e protetor auricular, poeira levantando; galpão em obra com luz lateral.
 **Animação:** linhas vetoriais de vibração emanam da ferramenta em direção à mão e ao braço.
@@ -459,9 +459,9 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Texto na tela:** "Vibração tem limite de exposição medido."
 **Acessibilidade:** legenda; a orientação em texto destacado.
 
-## Tela 2.27 — Transporte e distância: o que o Anexo I olha · 1:00
+## Tela 2.27 — Transporte e distância: o que o Anexo I olha · 0:57
 **Narração (voz):**
-"O Anexo um da norma dezessete existe porque carregar não é só levantar: é a atividade inteira. Ele olha a distância percorrida, a frequência do transporte ao longo da jornada, a postura adotada no percurso, o tipo de pega, a possibilidade de uso de recurso mecânico e as condições do piso e do caminho. Ou seja: carregar dez quilos por dois metros, uma vez por hora, é uma coisa. Carregar dez quilos por vinte metros, seis vezes por hora, em rampa, com a carga na frente do corpo, é outra completamente diferente. E tem um detalhe que a norma valoriza e a produção esquece: dividir a carga entre duas pessoas ou usar o equipamento disponível. O limite que vale para o seu posto está no procedimento da empresa, definido a partir da avaliação — não é número de internet nem opinião do colega mais forte. Na dúvida, o carrinho ganha."
+"O Anexo um da norma dezessete existe porque carregar não é só levantar: é a atividade inteira. Ele olha a distância percorrida, a frequência do transporte ao longo da jornada, a postura adotada no percurso, o tipo de pega, a possibilidade de uso de recurso mecânico e as condições do piso e do caminho. Ou seja: carregar dez quilos por dois metros, uma vez por hora, é uma coisa. Carregar dez quilos por vinte metros, seis vezes por hora, em rampa, com a carga na frente do corpo — ou subir com o saco pela escada do armazém, ou atravessar o terreiro até o caminhão — é outra completamente diferente. E tem um detalhe que a norma valoriza e a operação esquece: dividir a carga entre duas pessoas ou usar o equipamento disponível. O limite que vale para o seu posto está no procedimento da empresa, definido a partir da avaliação — não é número de internet nem opinião do colega mais forte. Na dúvida, o carrinho ganha."
 
 **Imagem (IA):** vista aérea de galpão com rota marcada: trabalhador carregando caixa por corredor longo em rampa, e a mesma rota com carrinho de plataforma.
 **Animação:** a rota é desenhada em overlay vetorial com a distância medida; o ícone de cronômetro marca a frequência; o carrinho substitui o transporte manual na cena corrigida.
@@ -471,7 +471,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 
 ## Tela 2.28 — Carga e altura: a combinação que mata · 0:56
 **Narração (voz):**
-"Tem uma combinação que precisa de atenção especial porque junta dois riscos e produz o pior desfecho: carga nas mãos e trabalho em altura. É o cara que sobe a escada com a caixa de ferramentas, o que desce o saco de material pela escada, o que carrega a peça na plataforma sem guarda-corpo. Nessa hora, o corpo todo muda o centro de gravidade, e a mão que deveria segurar o corrimão está ocupada. A regra é curta: em altura, as mãos ficam livres. Carga sobe por corda, por elevador de material, por bolsa no cinto, ou por duas pessoas — uma para a carga, outra para o acesso. E se o percurso exige carregar, ele precisa de piso firme, iluminação e guarda-corpo — não de equilíbrio. Ergonomia e segurança de altura se resolvem juntas, no mesmo planejamento."
+"Tem uma combinação que precisa de atenção especial porque junta dois riscos e produz o pior desfecho: carga nas mãos e trabalho em altura. É o cara que sobe a escada com a caixa de ferramentas, o que desce o saco de material pela escada, o que carrega a peça na plataforma sem guarda-corpo, o que sobe no silo com a bolsa na mão. Nessa hora, o corpo todo muda o centro de gravidade, e a mão que deveria segurar o corrimão está ocupada. A regra é curta: em altura, as mãos ficam livres. Carga sobe por corda, por elevador de material, por bolsa no cinto, ou por duas pessoas — uma para a carga, outra para o acesso. E se o percurso exige carregar, ele precisa de piso firme, iluminação e guarda-corpo — não de equilíbrio. Ergonomia e segurança de altura se resolvem juntas, no mesmo planejamento."
 
 **Imagem (IA):** trabalhador subindo escada com caixa de ferramentas nas duas mãos; ao lado, a mesma caixa sendo içada por corda enquanto o trabalhador sobe com as duas mãos livres.
 **Animação:** o centro de gravidade aparece como ponto vetorial deslocado e depois centralizado; a linha da corda se estica na cena corrigida.
@@ -593,7 +593,7 @@ a) Trabalhador usando o carrinho disponível · b) Operador parado no mesmo post
 
 ## Tela 3.4 — Sobrecarga · parte 1: as duas caras do excesso · 0:21
 **Narração (voz):**
-"A sobrecarga tem duas caras. A primeira é quantidade: tarefa demais para o tempo disponível. A segunda, mais comum e mais silenciosa, é acúmulo de função: a pessoa que era operadora hoje também confere, também abastece, também treina o novato, porque saiu gente e ninguém repôs."
+"A sobrecarga tem duas caras. A primeira é quantidade: tarefa demais para o tempo disponível. A segunda, mais comum e mais silenciosa, é acúmulo de função: a pessoa que era da produção hoje também confere, também abastece, também treina o novato, porque saiu gente e ninguém repôs."
 
 **Imagem (IA):** bancada com três pilhas de documentos e uma operadora só, atendendo telefone e conferindo ao mesmo tempo; cadeira vazia ao lado com crachá sobre a mesa.
 **Animação:** as três pilhas crescem; ícones vetoriais de funções se empilham sobre a mesma pessoa.
@@ -643,7 +643,7 @@ a) Trabalhador usando o carrinho disponível · b) Operador parado no mesmo post
 
 ## Tela 3.9 — Falta de pausa · parte 3: a pausa que nunca volta · 0:27
 **Narração (voz):**
-"E tem o padrão que a gente vê em todo lugar: quando a produção aperta, a primeira coisa cortada é a pausa. Só que ela não desaparece — vira dor nas costas, erro de leitura, discussão na linha e atestado. Se a pausa do seu setor é sempre a primeira a cair, isso precisa ser registrado: é supressão de medida de controle, e medida de controle suprimida é risco assumido pela empresa."
+"E tem o padrão que a gente vê em todo lugar: quando a produção aperta, a primeira coisa cortada é a pausa. Só que ela não desaparece — vira dor nas costas, erro de leitura, discussão no setor e atestado. Se a pausa do seu setor é sempre a primeira a cair, isso precisa ser registrado: é supressão de medida de controle, e medida de controle suprimida é risco assumido pela empresa."
 
 **Imagem (IA):** linha de produção acelerada, operadora permanecendo no posto no horário em que sairia, quadro de pausas na parede com os marcadores apagados; ao lado, prancheta de registro com anotações feitas à mão.
 **Animação:** o contador de pausas do quadro fica zerado enquanto a esteira acelera; depois, a prancheta de registro se destaca com um marcador vetorial.
@@ -651,9 +651,9 @@ a) Trabalhador usando o carrinho disponível · b) Operador parado no mesmo post
 **Texto na tela:** "Pausa suprimida é risco assumido pela empresa."
 **Acessibilidade:** legenda; o encadeamento descrito em texto.
 
-## Tela 3.10 — Trabalho noturno · parte 1: o relógio que não muda de escala · 0:22
+## Tela 3.10 — Trabalho noturno · parte 1: o relógio que não muda de escala · 0:29
 **Narração (voz):**
-"Trabalho noturno é um risco que a pessoa sente no corpo inteiro. O corpo humano tem um relógio biológico que não muda de escala: à noite, a temperatura cai, a atenção oscila, a digestão desacelera e o sono vem. Quem trabalha no turno da noite luta contra isso todos os dias — e não é falta de costume."
+"Trabalho noturno é um risco que a pessoa sente no corpo inteiro. O corpo humano tem um relógio biológico que não muda de escala: à noite, a temperatura cai, a atenção oscila, a digestão desacelera e o sono vem. Quem trabalha no turno da noite luta contra isso todos os dias — e não é falta de costume. E no regime embarcado, ou na refinaria e na usina que não param, a noite se soma ao confinamento e ao turno longo."
 
 **Imagem (IA):** galpão à noite, luz artificial fria, operador no posto com relógio de parede marcando três horas; janela escura ao fundo.
 **Animação:** o ponteiro do relógio vetorial avança até a madrugada; uma curva simples de atenção desenha a queda.
@@ -683,7 +683,7 @@ a) Trabalhador usando o carrinho disponível · b) Operador parado no mesmo post
 
 ## Tela 3.13 — Monotonia · parte 1: o trabalho fácil demais · 0:17
 **Narração (voz):**
-"Tem um risco que parece o contrário de tudo o que falamos: o trabalho fácil demais. Quando a tarefa é fragmentada ao extremo — a pessoa só encaixa uma peça, só aperta um botão, só cola uma etiqueta — o corpo repete e a cabeça desliga."
+"Tem um risco que parece o contrário de tudo o que falamos: o trabalho fácil demais. Quando a tarefa é fragmentada ao extremo — a pessoa só encaixa uma peça, só aperta um botão, só cola uma etiqueta, só separa um pedido — o corpo repete e a cabeça desliga."
 
 **Imagem (IA):** operadora apertando o mesmo botão numa esteira, olhar distante, gesto idêntico ao anterior; bancada limpa e monótona, luz uniforme.
 **Animação:** o gesto único se repete em loop, com rastro vetorial do mesmo movimento.
@@ -793,7 +793,7 @@ a) Trabalhador usando o carrinho disponível · b) Operador parado no mesmo post
 
 ## Tela 3.24 — Da conversa à medida · parte 2: o padrão das quatro linhas · 0:22
 **Narração (voz):**
-"Terceiro: definir responsável único por turno para priorização de tarefas, com regra escrita afixada. Quarto: incluir os operadores na revisão do layout do setor antes da implantação. Repare no padrão: o quê, com número quando possível, quem responde, quando fica pronto e como se verifica."
+"Terceiro: definir responsável único por turno para priorização de tarefas, com regra escrita afixada. Quarto: incluir quem executa a tarefa na revisão do layout do setor, antes da implantação. Repare no padrão: o quê, com número quando possível, quem responde, quando fica pronto e como se verifica."
 
 **Imagem (IA):** parede do canteiro com quadro de plano de ação de quatro linhas preenchidas à mão e quatro marcadores coloridos; encarregado e trabalhador lendo juntos.
 **Animação:** as duas linhas restantes se preenchem; os quatro marcadores de verificação acendem em sequência.
@@ -1019,9 +1019,9 @@ a) "Conscientizar a equipe sobre a importância das pausas" · b) "Reduzir a met
 **Texto na tela:** "Anonimato, sigilo e proteção contra retaliação."
 **Acessibilidade:** os três requisitos do fluxo em texto.
 
-## Tela 4.15 — Assédio sexual · parte 3: violência de terceiros também · 0:37
+## Tela 4.15 — Assédio sexual · parte 3: violência de terceiros também · 0:38
 **Narração (voz):**
-"Existe ainda outro tipo de violência que a norma alcança: a violência de terceiros. Quem trabalha na portaria e na guarita, no almoxarifado, no atendimento a visitantes e motoristas, em cima da obra ou dentro do galpão, sofre agressão verbal e física como parte do trabalho — e isso é risco ocupacional, não ossos do ofício. Agressão sofrida no trabalho tem que ser registrada, investigada e gerar medida: layout, barreira física, botão de pânico, dupla de atendimento, treinamento de desescalada."
+"Existe ainda outro tipo de violência que a norma alcança: a violência de terceiros. Quem trabalha na portaria, no recebimento, na balança, na expedição, no atendimento a motoristas, na ligação e no corte de energia, em cima da obra ou dentro do galpão, sofre agressão verbal e física como parte do trabalho — e isso é risco ocupacional, não ossos do ofício. Agressão sofrida no trabalho tem que ser registrada, investigada e gerar medida: layout, barreira física, botão de pânico, dupla de atendimento, treinamento de desescalada."
 
 **Imagem (IA):** portaria do canteiro com guichê de vidro e atendente, botão de pânico sob a bancada; dupla de portaria ao lado; visitante exaltado do lado de fora, sem agressão física.
 **Animação:** cinco marcadores vetoriais aparecem sobre as medidas de controle, um a um.
@@ -1031,7 +1031,7 @@ a) "Conscientizar a equipe sobre a importância das pausas" · b) "Reduzir a met
 
 ## Tela 4.16 — Jornada exaustiva · parte 1: o dia que não termina · 0:22
 **Narração (voz):**
-"Jornada exaustiva não é só hora extra no papel; é o dia que não termina. É responder mensagem do grupo às dez da noite, é ser chamado no dia de descanso, é o turno de doze horas que vira quatorze, é a escala que muda sem aviso. O corpo precisa de tempo para recuperar — e recuperação interrompida não conta."
+"Jornada exaustiva não é só hora extra no papel; é o dia que não termina. É responder mensagem do grupo às dez da noite, é ser chamado no dia de descanso, é o turno de doze horas que vira quatorze, é o regime embarcado que emenda dias sem folga, é a escala que muda sem aviso. O corpo precisa de tempo para recuperar — e recuperação interrompida não conta."
 
 **Imagem (IA):** trabalhador em casa à noite, celular iluminando o rosto sobre a mesa da cozinha; relógio de parede marcando tarde da noite; ao lado, o mesmo celular sobre a mesa com tela apagada.
 **Animação:** as notificações se acumulam na primeira cena; na segunda, um ícone vetorial de silêncio aparece sobre o aparelho.
@@ -1292,9 +1292,9 @@ a) Confronto entre as partes na frente da equipe · b) Registro com protocolo, a
 **Texto na tela:** "Qualitativa · semiquantitativa · quantitativa"
 **Acessibilidade:** os três níveis em texto.
 
-## Tela 5.2 — Quando a AEP é obrigatória · parte 1: onde ela se aplica · 0:26
+## Tela 5.2 — Quando a AEP é obrigatória · parte 1: onde ela se aplica · 0:29
 **Narração (voz):**
-"A AEP é exigida para as situações de trabalho que, pela natureza e pelo conteúdo da atividade, demandam adaptação às características psicofisiológicas do trabalhador. Na prática, isso alcança praticamente todo posto em que alguém passa o turno. E vale também para o apoio da obra: almoxarifado, refeitório, portaria, cabine de máquina e escritório técnico entram igual."
+"A AEP é exigida para as situações de trabalho que, pela natureza e pelo conteúdo da atividade, demandam adaptação às características psicofisiológicas do trabalhador. Na prática, isso alcança praticamente todo posto em que alguém passa o turno. E vale também para as funções de apoio: almoxarifado, refeitório, portaria, balança, expedição, câmara fria, cabine de máquina e escritório técnico entram igual."
 
 **Imagem (IA):** três planos contínuos do apoio do canteiro: almoxarifado com prateleiras de ferramentas, refeitório com mesa comprida e guarita da portaria com guichê de vidro; andaimes ao fundo.
 **Animação:** um contorno vetorial percorre os três planos, marcando prateleiras, mesa do refeitório e o guichê da guarita.
@@ -1637,7 +1637,7 @@ a) Trabalhador usando o recurso mecânico disponível · b) Pausa computada na j
 
 ## Tela 6.1 — Hierarquia de controle · parte 1: a fila das medidas · 0:36
 **Narração (voz):**
-"Existe uma ordem para escolher medida de prevenção, e ela não é invenção de consultor: a norma de gerenciamento de riscos manda priorizar a atuação na fonte do perigo. Traduzindo para a ergonomia, a fila é esta. Primeiro, eliminar o esforço: a peça chega na altura certa, o peso não precisa ser levantado, a tarefa deixa de existir do jeito que existia. Segundo, substituir o esforço humano por recurso mecânico: carrinho, talha, mesa elevatória, esteira, braço articulado."
+"Existe uma ordem para escolher medida de prevenção, e ela não é invenção de consultor: a norma de gerenciamento de riscos manda priorizar a atuação na fonte do perigo. Traduzindo para a ergonomia, a fila é esta. Primeiro, eliminar o esforço: a peça chega na altura certa, o peso não precisa ser levantado, a tarefa deixa de existir do jeito que existia. Segundo, substituir o esforço humano por recurso mecânico: carrinho, paleteira, empilhadeira, talha, mesa elevatória, esteira, braço articulado."
 
 **Imagem (IA):** escada de cinco degraus vetoriais encostada na parede do galpão; os dois primeiros degraus já ocupados por ícones: peça na altura certa e carrinho de transporte.
 **Animação:** os degraus acendem de cima para baixo conforme a narração.
@@ -1667,7 +1667,7 @@ a) Trabalhador usando o recurso mecânico disponível · b) Pausa computada na j
 
 ## Tela 6.4 — Eliminar e substituir · parte 1: o esforço que deixa de existir · 0:25
 **Narração (voz):**
-"A medida mais eficaz é a que ninguém pede, porque ninguém percebe: eliminar o esforço. Em vez de ensinar a levantar a caixa, o processo passa a entregar a caixa na altura da cintura. Em vez de treinar o soldador a não se retorcer, a peça vai para um posicionador que gira. Em vez de pedir cuidado ao subir a escada com peso, o material sobe por elevador."
+"A medida mais eficaz é a que ninguém pede, porque ninguém percebe: eliminar o esforço. Em vez de ensinar a levantar a caixa, o processo passa a entregar a caixa na altura da cintura. Em vez de treinar o soldador a não se retorcer, a peça vai para um posicionador que gira. Em vez de pedir cuidado ao subir a escada com peso, o material sobe por elevador. Em vez de exigir que alguém carregue o saco até o caminhão, a carga chega em palete."
 
 **Imagem (IA):** três recortes: esteira de roletes na altura da cintura, posicionador de solda girando a peça e elevador de material ao lado da escada.
 **Animação:** cada recorte recebe contorno vetorial em sequência, conforme a narração.
@@ -1697,7 +1697,7 @@ a) Trabalhador usando o recurso mecânico disponível · b) Pausa computada na j
 
 ## Tela 6.7 — Recurso mecânico · parte 1: o equipamento que existe · 0:22
 **Narração (voz):**
-"Segundo degrau: substituir o esforço humano por equipamento. E aqui aparece um dos desperdícios mais comuns da indústria brasileira — o equipamento que existe e não é usado. O carrinho está no almoxarifado, a talha está instalada, a mesa elevatória funciona, mas o material continua sendo carregado na mão."
+"Segundo degrau: substituir o esforço humano por equipamento. E aqui aparece um dos desperdícios mais comuns nas empresas brasileiras — o equipamento que existe e não é usado. O carrinho está no almoxarifado, a talha está instalada, a empilhadeira está carregada, a mesa elevatória funciona, mas o material continua sendo carregado na mão."
 
 **Imagem (IA):** galpão amplo com carrinho e talha disponíveis ao fundo, trabalhador carregando caixa na mão em primeiro plano.
 **Animação:** um contorno vetorial marca o carrinho parado no canto e outro marca o esforço manual.
@@ -1767,7 +1767,7 @@ a) Trabalhador usando o recurso mecânico disponível · b) Pausa computada na j
 
 ## Tela 6.14 — Rodízio · parte 2: o rodízio que engana · 0:36
 **Narração (voz):**
-"Mas atenção, porque rodízio improvisado engana: revezar entre dois postos ruins não elimina risco, só distribui a sobrecarga e amplia o número de pessoas adoecidas. Rodízio bom tem três características. Primeiro, alterna grupos musculares e tipos de esforço, não só posições na esteira. Segundo, tem período definido e registrado, para não virar cada um faz o que dá. Terceiro, é acompanhado: se a pessoa chega ao segundo posto já com dor, o rodízio está mal desenhado."
+"Mas atenção, porque rodízio improvisado engana: revezar entre dois postos ruins não elimina risco, só distribui a sobrecarga e amplia o número de pessoas adoecidas. Rodízio bom tem três características. Primeiro, alterna grupos musculares e tipos de esforço, não só posições no posto. Segundo, tem período definido e registrado, para não virar cada um faz o que dá. Terceiro, é acompanhado: se a pessoa chega ao segundo posto já com dor, o rodízio está mal desenhado."
 
 **Imagem (IA):** dois postos idênticos e ruins lado a lado, com marcação de sobrecarga sobre ambos; ao lado, quadro de rodízio na parede com faixas coloridas sem texto legível.
 **Animação:** a marcação de sobrecarga se divide entre os dois postos; o quadro de rodízio é destacado em seguida.
@@ -1857,7 +1857,7 @@ a) Trabalhador usando o recurso mecânico disponível · b) Pausa computada na j
 
 ## Tela 6.23 — Liderança · parte 2: retorno e dimensionamento · 0:35
 **Narração (voz):**
-"Terceiro: dar retorno a todo relato de dor ou de risco, mesmo quando a resposta é não é possível agora, e o prazo é tal. Relato sem resposta encerra o canal de informação da empresa. Quarto: dimensionar antes de cobrar — efetivo e meta andam juntos, e meta que sobe sem recurso é decisão de risco, não de gestão. Quinto: reconhecer quem para a linha por segurança, em vez de punir. Enquanto parar for visto como fraqueza, o quase-acidente vai continuar sendo escondido."
+"Terceiro: dar retorno a todo relato de dor ou de risco, mesmo quando a resposta é não é possível agora, e o prazo é tal. Relato sem resposta encerra o canal de informação da empresa. Quarto: dimensionar antes de cobrar — efetivo e meta andam juntos, e meta que sobe sem recurso é decisão de risco, não de gestão. Quinto: reconhecer quem para a produção por segurança, em vez de punir. Enquanto parar for visto como fraqueza, o quase-acidente vai continuar sendo escondido."
 
 **Imagem (IA):** supervisor anotando relato de trabalhadora no próprio setor; ao lado, quadro de efetivo e meta com barras lado a lado; ao fundo, botão de parada acionado com a mão.
 **Animação:** três marcadores vetoriais entram em sequência (retorno, dimensionamento, reconhecimento).
@@ -2056,7 +2056,7 @@ a) Cortar a pausa quando a produção aperta · b) Guardar o carrinho para evita
 
 ## Tela 7.12 — Foto e ficha · parte 3: o que estava diferente · 0:16
 **Narração (voz):**
-"E um cuidado que separa trabalho técnico de trabalho decorado: anote também o que estava diferente naquele dia — produto, efetivo, velocidade da linha. Sem isso, a ficha não representa o posto e o plano nasce errado."
+"E um cuidado que separa trabalho técnico de trabalho decorado: anote também o que estava diferente naquele dia — produto, efetivo, velocidade do processo. Sem isso, a ficha não representa o posto e o plano nasce errado."
 
 **Imagem (IA):** duas fichas lado a lado de datas diferentes, com anotações à mão; ao fundo, linha de produção em duas velocidades distintas.
 **Animação:** as duas fichas se alinham e os pontos diferentes ganham contorno vetorial.
@@ -2076,7 +2076,7 @@ a) Cortar a pausa quando a produção aperta · b) Guardar o carrinho para evita
 
 ## Tela 7.14 — Plano e entrega · part 2: responsável e verificação · 0:18
 **Narração (voz):**
-"O responsável tem nome, não tem setor: gerência de produção é aceitável em último caso, mas nome é melhor. O prazo é data, não assim que possível. E cada linha precisa de uma forma de verificação: o que estará diferente no posto quando estiver feito."
+"O responsável tem nome, não tem setor: a gerência da área é aceitável em último caso, mas nome é melhor. O prazo é data, não assim que possível. E cada linha precisa de uma forma de verificação: o que estará diferente no posto quando estiver feito."
 
 **Imagem (IA):** plano com nome escrito à mão na coluna do responsável e data na coluna do prazo; ao lado, foto do posto corrigido como referência de verificação.
 **Animação:** o nome e a data ganham contorno vetorial; a foto recebe marca de verificação.

@@ -1,7 +1,8 @@
 # Curso NR-17 · Ergonomia e Riscos Psicossociais — Programa oficial
 
 **Carga horária:** 4 h — **1h18 de teoria narrada** (EAD, curso em HTML, 182 telas, tempo medido no áudio gerado) + **2h46 de prática em campo** (presencial, com instrutor)
-**Público:** produção, construção civil, indústria, logística, escritório e lideranças
+**Público:** trabalhadores e lideranças de qualquer atividade econômica — todo tipo de indústria (alimentícia, petróleo e gás, metalúrgica, química, madeireira, têxtil), setor de energia (energia elétrica, petróleo e gás, biocombustíveis — biodiesel e etanol), construção civil, logística e transporte, agropecuária, comércio e serviços
+**Abrangência:** conteúdo setor-agnóstico: nenhum exemplo é apresentado como "a regra do setor". Os casos rodam entre indústria, obra, armazém/expedição, campo, operação embarcada, rede elétrica e usina, e a pergunta de campo é a mesma em todos — o que muda é o cenário, não o método. O que define a profundidade da avaliação é o risco do posto, não o CNAE da empresa.
 **Objetivo:** capacitar o trabalhador e a liderança a identificar, avaliar e prevenir os riscos ergonômicos — inclusive os psicossociais — conforme a NR-17 e o capítulo 1.5 da NR-01.
 **Certificado:** 4 h, com nome e qualificação do instrutor (NR-01, item 1.7.1.1)
 **Materiais entregues:** apostila, checklist de AEP de campo, slides, questionário contínuo de riscos psicossociais, certificado
@@ -67,7 +68,7 @@ A prática presencial (2h46) usa o módulo 7 como roteiro de campo (posto real, 
 
 | Material | Formato | Estado |
 |---|---|---|
-| Curso narrado (teoria) | HTML único, protegido por login | **pronto** — 182 telas, 1h18 de áudio (77:36), 36 questões de módulo |
+| Curso narrado (teoria) | HTML único, protegido por login | **pronto** — 182 telas, 1h18 de áudio (78:07), 36 questões de módulo |
 | Apostila | PDF a partir do roteiro | a montar após fechar os módulos |
 | Checklist de AEP de campo | `checklist-aep.md` (2 páginas) | **pronto** |
 | Questionário contínuo de riscos psicossociais | `questionario-psicossocial.md` | **pronto** |
@@ -83,7 +84,7 @@ O curso ensina **princípio e comportamento**; não prescreve medida de posto ne
 
 ## 7. Pendências
 
-> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h18 de teoria narrada** (77:36 de áudio medido, 182 telas) + **2h46 de prática em campo** = **4h04 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,30 s, ponto 0,55 s), o que somou 5:51 ao total; a tela 0.2 anuncia 1h18 de teoria e certificado de 4 h.
+> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h18 de teoria narrada** (78:07 de áudio medido, 182 telas) + **2h46 de prática em campo** = **4h04 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,30 s, ponto 0,55 s), o que somou 5:51 ao total; a tela 0.2 anuncia 1h18 de teoria e certificado de 4 h.
 
 1. Sua revisão da **abertura e dos módulos 1 e 2** (estão em `roteiro.md`, prontos para gravar).
 2. Fechar o **limite de peso do Anexo I** que você quer citar em tela (a narração hoje remete ao procedimento da empresa, sem número).
