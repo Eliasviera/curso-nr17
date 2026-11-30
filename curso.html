@@ -283,6 +283,8 @@
     main{padding:0;max-width:none}
     .cert{border:0;padding:0;box-shadow:none}
   }
+@media print{[vw],#vlibras-access-wrapper,#vlibras-app-root{display:none!important}}
+.side a{color:#1F4D3A}
 </style>
 </head>
 <body>
@@ -299,6 +301,16 @@
   <div class="panel" role="dialog" aria-label="Módulos do curso" aria-modal="true">
     <h3>Módulos</h3>
     <ul id="drawerList"></ul>
+    <div class="rowline" style="display:block;margin-top:14px">
+      <p class="note" style="margin:0 0 4px"><b>Materiais do curso</b></p>
+      <p class="note" style="margin:0;line-height:2">
+        <a href="PROGRAMA.md" download>Programa do curso</a> ·
+        <a href="checklist-aep.md" download>Checklist de AEP</a> ·
+        <a href="questionario-psicossocial.md" download>Questionário psicossocial</a> ·
+        <a href="PLANO-FORMACAO-NORMAS.md" download>Matriz de formação</a> ·
+        <a href="transcricao.html" target="_blank" rel="noopener">Transcrição</a>
+      </p>
+    </div>
     <div class="rowline">
       <span class="switch"><input type="checkbox" id="chkVoice" checked /> <label for="chkVoice">Narração por voz</label></span>
       <select id="selRate" aria-label="Velocidade da voz">
@@ -1074,6 +1086,10 @@ function viewTelaRender(mi, si) {
         <div class="transcript">
           <div class="lbl">Narração · ${esc(t.title)}</div>
           <p id="narration" aria-live="polite">${esc(t.narracao)}</p>
+          <div style="margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;font-size:12px">
+            <a href="legendas/${t.n}.vtt" download>Legenda (.vtt)</a>
+            <a href="transcricao.html#tela-${t.n.replace('.', '-')}" target="_blank" rel="noopener">Transcrição</a>
+          </div>
         </div>
         <details style="margin-top:16px">
           <summary>Notas de produção</summary>
@@ -1341,36 +1357,20 @@ function certMarkup() {
   const mods = DATA.modules.map(m => m.title);
   const totalMin = Math.round(DATA.totalSeconds / 60);
   return `
-  <section class="card pad">
-    <h1 style="font-size:clamp(20px,3vw,26px)">Certificado</h1>
-    <p style="color:var(--muted);font-size:14px;margin-top:6px">A NR-01 exige sete campos (item 1.7.1.1). Preencha os que faltam — o conteúdo programático e a carga horária são calculados do curso.</p>
-    <div class="form">
-      <div class="field"><label for="fNome">Nome do trabalhador</label><input id="fNome" value="${esc(c.nome || '')}" /></div>
-      <div class="field"><label for="fEmpresa">Empresa</label><input id="fEmpresa" value="${esc(c.empresa || '')}" /></div>
-      <div class="field"><label for="fLocal">Local de realização</label><input id="fLocal" value="${esc(c.local || '')}" /></div>
-      <div class="field"><label for="fData">Data de conclusão</label><input id="fData" type="date" value="${esc(c.data || new Date().toISOString().slice(0, 10))}" /></div>
-      <div class="field"><label for="fInstrutor">Instrutor responsável</label><input id="fInstrutor" value="${esc(c.instrutor || '')}" /></div>
-      <div class="field"><label for="fQual">Qualificação do instrutor</label><input id="fQual" placeholder="Ex.: Eng. de Segurança do Trabalho, CREA 000000" value="${esc(c.qual || '')}" /></div>
-    </div>
-    <div class="actions">
-      <button class="btn btn-primary" id="btnPrint">Imprimir ou salvar em PDF</button>
-      <button class="btn btn-ghost" id="backMenu3">Voltar ao menu</button>
-    </div>
-  </section>
-
   <section class="cert">
     <div class="frame"></div>
     <div class="kicker" style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700">Certificado de treinamento · NR-17</div>
     <h2 style="margin-top:8px">Ergonomia e riscos psicossociais</h2>
     <div class="who">${esc(c.nome || '—')}</div>
-    <p style="font-size:14px;color:#33403A">Concluiu o curso autodidático de NR-17, com carga horária de <b>${totalMin} minutos</b> (${totalMin / 60 > 1 ? (totalMin / 60).toFixed(1).replace('.', ',') + ' horas' : 'menos de 1 hora'}), em ${esc(c.empresa || '—')}, ${esc(c.local || '—')}, em ${fmtDate(c.data)}.</p>
+    <p style="font-size:14px;color:#33403A">Concluiu o curso de NR-17 — Ergonomia e riscos psicossociais, com carga horária de <b>4 horas</b> — 1h21 de teoria narrada (${totalMin} minutos de áudio medido) e 2h46 de prática em campo —, em ${esc(c.empresa || '—')}, ${esc(c.local || '—')}, em ${fmtDate(c.data)}.</p>
     <p style="font-size:13.5px;color:var(--muted);margin-top:14px"><b style="color:var(--ink)">Conteúdo programático:</b></p>
     <ul>${mods.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-    <div class="grid2">
+    <div class="grid2" style="grid-template-columns:repeat(3,1fr)">
       <div><div class="sig">${esc(c.nome || '—')}<br><span style="color:var(--muted);font-size:12px">Assinatura do trabalhador</span></div></div>
       <div><div class="sig">${esc(c.instrutor || '—')}<br><span style="color:var(--muted);font-size:12px">${esc(c.qual || 'Nome e qualificação do instrutor')}</span></div></div>
+      <div><div class="sig">${esc(c.resp || '—')}<br><span style="color:var(--muted);font-size:12px">${esc(c.respQual || 'Responsável técnico do treinamento')}</span></div></div>
     </div>
-    <div class="stamp">Emitido em ${new Date().toLocaleDateString('pt-BR')}<br>Documento de demonstração</div>
+    <div class="stamp">Emitido em ${new Date().toLocaleDateString('pt-BR')}<br>Código de conferência: ${codigoCert(c)}</div>
   </section>`;
 }
 
@@ -1387,13 +1387,42 @@ function viewCertRender() {
       <div class="field"><label for="fData">Data de conclusão</label><input id="fData" type="date" value="${esc(c.data || new Date().toISOString().slice(0, 10))}" /></div>
       <div class="field"><label for="fInstrutor">Instrutor responsável</label><input id="fInstrutor" value="${esc(c.instrutor || '')}" /></div>
       <div class="field"><label for="fQual">Qualificação do instrutor</label><input id="fQual" placeholder="Ex.: Eng. de Segurança do Trabalho, CREA 000000" value="${esc(c.qual || '')}" /></div>
+      <div class="field"><label for="fResp">Responsável técnico do treinamento</label><input id="fResp" value="${esc(c.resp || '')}" /></div>
+      <div class="field"><label for="fRespQual">Qualificação do responsável técnico</label><input id="fRespQual" placeholder="Ex.: Téc. de Segurança do Trabalho, registro 000000" value="${esc(c.respQual || '')}" /></div>
     </div>
     <div class="actions">
       <button class="btn btn-primary" id="btnPrint">Imprimir ou salvar em PDF</button>
+      <button class="btn btn-csv">Exportar registro (CSV)</button>
       <button class="btn btn-ghost" id="backMenu3">Voltar ao menu</button>
     </div>
   </section>
   ${certMarkup()}`;
+}
+function codigoCert(c) {
+  const base = [c.nome || '', c.data || '', c.instrutor || '', c.resp || ''].join('|');
+  let h = 0x811c9dc5;
+  for (let i = 0; i < base.length; i++) { h ^= base.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return ('00000000' + h.toString(16).toUpperCase()).slice(-8);
+}
+function exportarRegistro() {
+  const c = S.cert || {};
+  const fin = S.quiz[DATA.modules.length - 1] || {};
+  const concluidos = Object.keys(S.quiz).filter(k => S.quiz[k].passed).length;
+  const linha = [
+    c.nome || '', c.empresa || '', c.local || '', c.data || '',
+    c.instrutor || '', c.qual || '', c.resp || '', c.respQual || '',
+    concluidos, fin.score != null ? fin.score + '/' + fin.total : '',
+    Math.round(tempoTotal() / 60), codigoCert(c)
+  ];
+  const cab = ['nome', 'empresa', 'local', 'data_conclusao', 'instrutor',
+    'qualificacao_instrutor', 'responsavel_tecnico', 'qualificacao_responsavel',
+    'modulos_concluidos', 'nota_final', 'tempo_efetivo_min', 'codigo'];
+  const csv = '\ufeff' + [cab, linha]
+    .map(l => l.map(x => '"' + String(x).replace(/"/g, '""') + '"').join(';')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+  a.download = 'registro-nr17-' + ((c.nome || 'turma').trim().replace(/\s+/g, '-').toLowerCase()) + '.csv';
+  document.body.appendChild(a); a.click(); a.remove();
 }
 const fmtDate = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('pt-BR') : '—';
 
@@ -1566,6 +1595,8 @@ function wireCert() {
   };
   bind('fNome', 'nome'); bind('fEmpresa', 'empresa'); bind('fLocal', 'local');
   bind('fData', 'data'); bind('fInstrutor', 'instrutor'); bind('fQual', 'qual');
+  bind('fResp', 'resp'); bind('fRespQual', 'respQual');
+  document.querySelectorAll('.btn-csv').forEach(b => b.onclick = exportarRegistro);
   $('#btnPrint').onclick = () => window.print();
   if ($('#backMenu3')) $('#backMenu3').onclick = () => go({ t: 'menu' });
 }
@@ -1613,5 +1644,13 @@ document.addEventListener('keydown', e => {
 window.addEventListener('beforeunload', () => { fechaCrono(); stopAll(); });
 render();
 </script>
+
+<!-- VLibras: tradutor automático de Libras (gov.br) -->
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
 </body>
 </html>

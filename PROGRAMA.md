@@ -87,7 +87,7 @@ O curso ensina **princípio e comportamento**; não prescreve medida de posto ne
 
 ## 7. Pendências
 
-> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h21 de teoria narrada** (81:29 de áudio medido, 190 telas) + **2h46 de prática em campo** = **4h07 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,30 s, ponto 0,55 s), o que somou 5:51 ao total; a tela 0.2 anuncia 1h18 de teoria e certificado de 4 h.
+> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h21 de teoria narrada** (81:29 de áudio medido, 190 telas) + **2h46 de prática em campo** = **4h07 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,30 s, ponto 0,55 s), o que somou 5:51 ao total; a tela 0.4 anuncia 1h21 de teoria e certificado de 4 h.
 
 1. Sua revisão da **abertura e dos módulos 1 e 2** (estão em `roteiro.md`, prontos para gravar).
 2. Fechar o **limite de peso do Anexo I** que você quer citar em tela (a narração hoje remete ao procedimento da empresa, sem número).

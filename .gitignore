@@ -5,3 +5,5 @@ servir.pid
 *.tmp
 *.wav
 tunnel.log
+capturas/
+tunnel2.log
