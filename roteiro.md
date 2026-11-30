@@ -30,8 +30,8 @@
 **Narração (voz):**
 "Falando dos riscos de ergonomia no ambiente de trabalho, a gente vê que muita gente foca só na parte burocrática, de escritório: a mesa, o apoio de pulso, o mouse. Mas quem é da segurança do trabalho olha também para as condições reais da atividade — e elas aparecem em qualquer setor: em todo tipo de indústria, de alimento a química, na energia elétrica, no petróleo e gás, no biodiesel e no etanol, na construção civil, no armazém, no transporte, na lavoura."
 
-**Imagem (IA):** cena dividida ao meio por luz: à esquerda, estação de escritório com monitor e apoio de pulso; à direita, galpão industrial com soldador em posição inclinada e operador em pé na mesma estação. Sem texto.
-**Animação:** a metade do escritório escurece e a da produção ganha foco.
+**Imagem (IA):** cena dividida ao meio por luz: à esquerda, estação de escritório com monitor e apoio de pulso; à direita, três faixas empilhadas — galpão industrial com soldador inclinado sobre a bancada, lavoura com trabalhador curvado colhendo hortaliças e subestação elétrica com transformadores e torres de transmissão. Sem texto.
+**Animação:** a metade do escritório escurece e as três faixas da produção ganham foco, uma após a outra.
 **Cena:** aproxima · texto em 0:11
 **Texto na tela:** "Ergonomia não é só mesa e cadeira."
 **Acessibilidade:** legenda + descrição da cena em áudio.
@@ -50,8 +50,8 @@
 **Narração (voz):**
 "Então o assunto é muito mais amplo do que parece, quando a gente entende a necessidade de fazer uma avaliação de risco que leve a ergonomia em conta. E é isso que este curso faz: tira a ergonomia do escritório e leva ela para o lugar onde o corpo realmente sofre — a sua obra, a sua planta, a sua usina, a sua plataforma, a sua subestação, a sua lavoura, o seu posto. O setor muda o cenário, não o método."
 
-**Imagem (IA):** técnica de segurança de capacete e prancheta em pé no posto, olhando a bancada; ao fundo, portão da obra de um lado e linha de produção do outro, luz de fim de tarde.
-**Animação:** a câmera vetorial percorre o posto da frente até os dois cenários ao fundo.
+**Imagem (IA):** mosaico de quatro recortes: canteiro de obra com guindaste e dois trabalhadores de capacete, usina com silos e vapor ao fim da tarde, subestação elétrica com transformadores e torres de transmissão, e lavoura em fileiras com trabalhador colhendo. Sem texto.
+**Animação:** a câmera vetorial percorre os quatro recortes, um a um, do canteiro à lavoura.
 **Cena:** afasta · texto em 0:11
 **Texto na tela:** "A sua obra, a sua linha, o seu posto."
 **Acessibilidade:** legenda + frase final em texto.
@@ -323,7 +323,7 @@ a) Substitui a correção da bancada · b) É a primeira medida a ser adotada ·
 **Narração (voz):**
 "Postura forçada é quando a tarefa obriga o corpo a sair da faixa confortável e ficar lá: agachado para apertar um parafuso rente ao piso, ajoelhado para fazer acabamento, deitado de barriga para baixo embaixo de uma máquina, com o braço acima do ombro para alcançar uma fixação no teto, ou curvado o dia inteiro para colher, separar e classificar. Uma vez, tudo bem. O problema é a repetição e a duração. Agachado, o joelho recebe várias vezes o peso do corpo; ajoelhado em piso duro, a bursa inflama; braço acima do ombro por tempo, o ombro comprime tendão; curvado por horas, a lombar paga. As medidas são conhecidas e baratas: elevar a peça a uma altura de trabalho, usar banco baixo com rodízio em vez de agachar, joelheira em serviço de piso, plataforma em vez de escada para serviço alto, mesa de seleção na altura da cintura em vez do chão, e ferramenta com extensão para alcançar sem subir o braço. Postura forçada não se corrige com consciência: corrige-se com altura."
 
-**Imagem (IA):** quatro recortes: mecânico agachado sob o veículo, azulejista ajoelhado, técnico com braço acima do ombro no teto, operador sentado em banco baixo com rodízio na mesma tarefa do primeiro recorte.
+**Imagem (IA):** quatro recortes: mecânico agachado sob o veículo, trabalhador do campo curvado, colhendo e separando hortaliças numa mesa baixa rente ao chão, técnico com braço acima do ombro no teto, operador sentado em banco baixo com rodízio na mesma tarefa do primeiro recorte.
 **Animação:** cada recorte recebe contorno vetorial na articulação sobrecarregada; o quarto recorte recebe verificação.
 **Cena:** esquerda · texto em 0:26
 **Texto na tela:** "Postura forçada não se corrige com consciência: corrige-se com altura."
@@ -655,7 +655,7 @@ a) Trabalhador usando o carrinho disponível · b) Operador parado no mesmo post
 **Narração (voz):**
 "Trabalho noturno é um risco que a pessoa sente no corpo inteiro. O corpo humano tem um relógio biológico que não muda de escala: à noite, a temperatura cai, a atenção oscila, a digestão desacelera e o sono vem. Quem trabalha no turno da noite luta contra isso todos os dias — e não é falta de costume. E no regime embarcado, ou na refinaria e na usina que não param, a noite se soma ao confinamento e ao turno longo."
 
-**Imagem (IA):** galpão à noite, luz artificial fria, operador no posto com relógio de parede marcando três horas; janela escura ao fundo.
+**Imagem (IA):** dois painéis: sala de controle à noite, operador de capacete no painel e relógio de parede marcando três horas; ao lado, refinaria e usina iluminadas à noite, com torres, tubulações e vapor sob o céu escuro.
 **Animação:** o ponteiro do relógio vetorial avança até a madrugada; uma curva simples de atenção desenha a queda.
 **Cena:** aproxima · texto em 0:12
 **Texto na tela:** "O relógio biológico não muda de escala."
@@ -1023,7 +1023,7 @@ a) "Conscientizar a equipe sobre a importância das pausas" · b) "Reduzir a met
 **Narração (voz):**
 "Existe ainda outro tipo de violência que a norma alcança: a violência de terceiros. Quem trabalha na portaria, no recebimento, na balança, na expedição, no atendimento a motoristas, na ligação e no corte de energia, em cima da obra ou dentro do galpão, sofre agressão verbal e física como parte do trabalho — e isso é risco ocupacional, não ossos do ofício. Agressão sofrida no trabalho tem que ser registrada, investigada e gerar medida: layout, barreira física, botão de pânico, dupla de atendimento, treinamento de desescalada."
 
-**Imagem (IA):** portaria do canteiro com guichê de vidro e atendente, botão de pânico sob a bancada; dupla de portaria ao lado; visitante exaltado do lado de fora, sem agressão física.
+**Imagem (IA):** portaria de balança na expedição, com guichê de vidro, atendente e botão de pânico sob a bancada; dupla de atendimento ao lado; caminhão parado sobre a balança e motorista gesticulando do lado de fora, sem agressão física; cancela e docas ao fundo.
 **Animação:** cinco marcadores vetoriais aparecem sobre as medidas de controle, um a um.
 **Cena:** esquerda · texto em 0:16
 **Texto na tela:** "Violência de terceiros é risco ocupacional."
