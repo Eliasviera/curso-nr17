@@ -1461,5 +1461,33 @@ render();
 </div>
 <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
 <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+<script>
+/* Em tela estreita o painel de 260 px cobre o texto da aula: abre já expandido.
+   Só aciona o botão "Expandir" do próprio widget — nada é alterado nele. */
+(function () {
+  var estreito = window.matchMedia('(max-width: 720px)');
+  var jaExpansiu = false;
+  function painelAberto() {
+    var app = document.getElementById('vlibras-app-root');
+    var sr = app && app.shadowRoot;
+    if (!sr) return null;
+    for (var i = 0; i < sr.children.length; i++) {
+      var el = sr.children[i];
+      if (el.tagName === 'STYLE') continue;
+      var s = getComputedStyle(el);
+      if (s.display === 'none' || parseFloat(s.opacity) < 0.1) continue;
+      if (el.getBoundingClientRect().height > 100) return sr;
+    }
+    return null;
+  }
+  setInterval(function () {
+    var sr = painelAberto();
+    if (!sr) { jaExpansiu = false; return; }
+    if (jaExpansiu || !estreito.matches) return;
+    var btn = sr.querySelector('button[aria-label="Expandir"]');
+    if (btn) { btn.click(); jaExpansiu = true; }
+  }, 600);
+})();
+</script>
 </body>
 </html>
