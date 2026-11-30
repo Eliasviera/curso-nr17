@@ -141,15 +141,18 @@ def main():
 
     # prova final: banco de 20 questões (3 por módulo, 2 no último); sorteio de 10
     banco_final = []
-    for mod, quantas in zip(modules, [3, 3, 3, 3, 3, 3, 2]):
-        banco_final.extend(mod["quiz"][:quantas])
+    n_mod = len(modules)
+    base_q, sobra_q = divmod(20, n_mod)
+    quantas = [base_q + (1 if i < sobra_q else 0) for i in range(n_mod)]
+    for mod, q in zip(modules, quantas):
+        banco_final.extend(mod["quiz"][:q])
     if len(banco_final) != 20:
         raise SystemExit(f"banco da prova final com {len(banco_final)} questões (esperado 20)")
     modules.append(
         {
             "num": len(modules) + 1,
             "title": "Avaliação final",
-            "base": "Banco de 20 questões dos sete módulos · sorteio de 10 por tentativa · 1 ponto por acerto · aprovação com 8 pontos de 10",
+            f"base": f"Banco de 20 questões dos {len(modules)} módulos · sorteio de 10 por tentativa · 1 ponto por acerto · aprovação com 8 pontos de 10",
             "objetivo": "fechar o curso com dez questões sorteadas do banco de vinte; cada tentativa embaralha perguntas e alternativas.",
             "telas": [],
             "quiz": banco_final,
@@ -182,8 +185,16 @@ def main():
             assert 0 <= q["correct"] < 4, f"gabarito inválido na rodada {mod['num']}"
     rodada_js = json.dumps(rodada, ensure_ascii=False).replace("</", "<\\/")
 
-    # mapa das ilustracoes: uma imagem por tela, nome = numero da tela
-    mapa = {t["n"]: f"img/{t['n']}.jpg" for mod in modules for t in mod["telas"]}
+    # mapa das ilustracoes: uma imagem por tela, nome = numero da tela.
+    # o ?v=<mtime> troca a URL quando a imagem e refeita: sem isso o navegador
+    # reaproveita o jpg antigo e a revisao mostra a cena que ja foi corrigida.
+    def url_img(n):
+        arq = HERE / "img" / f"{n}.jpg"
+        if not arq.exists():
+            return f"img/{n}.jpg"
+        return f"img/{n}.jpg?v={int(arq.stat().st_mtime)}"
+
+    mapa = {t["n"]: url_img(t["n"]) for mod in modules for t in mod["telas"]}
     mapa_js = json.dumps(mapa, ensure_ascii=False, indent=2)
     (HERE / "img-mapa.js").write_text("const IMG_TELAS = " + mapa_js + ";\n", encoding="utf-8")
 

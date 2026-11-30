@@ -1,8 +1,8 @@
 # Curso NR-17 · Ergonomia e Riscos Psicossociais — Roteiro narrado
 
 **Versão:** 2.0 · **Base:** NR-17 (Portaria SEPRT nº 8.873/2021, vigente desde 03/10/2022, consolidada pela Portaria MTP nº 4.219/2022) e NR-01 cap. 1.5 (Portaria MTE nº 1.419/2024, vigência 26/05/2026)
-**Carga:** 4 h de certificado — **1h18 de teoria narrada** (182 telas, 78:07 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h04 de conteúdo
-**Estado deste arquivo:** roteiro completo e narrado — abertura e módulos 1 a 7, 182 telas, 1h18 de narração (78:07 de áudio em `audio/`), 36 questões de módulo. Tempos do cabeçalho = duração real do mp3.
+**Carga:** 4 h de certificado — **1h21 de teoria narrada** (190 telas, 81:29 medidos no áudio gerado) + **2h46 de prática em campo** (presencial, módulo 7) = 4h07 de conteúdo
+**Estado deste arquivo:** roteiro completo e narrado — abertura e módulos 1 a 8, 190 telas, 1h21 de narração (81:29 de áudio em `audio/`), 41 questões de módulo. Tempos do cabeçalho = duração real do mp3.
 **Formato:** 16:9, 1920×1080, 25 fps · voz sintetizada pt-BR · legenda embutida · janela de LIBRAS
 **Convenção de tela:** `N.N` · duração · narração · imagem (prompt de IA) · animação · texto na tela · acessibilidade
 
@@ -58,13 +58,13 @@
 
 ## Tela 0.4 — O que você leva deste curso · 0:59
 **Narração (voz):**
-"Ao longo da etapa teórica, você vai passar por sete blocos. Primeiro, o que a norma dezessete exige e o que mudou. Depois, os riscos de ergonomia que ocorrem na prática: peso, postura, repetição e ritmo. Em seguida, o que quase ninguém olha: carga mental, pressão por meta, falta de pausa e falta de autonomia. O quarto bloco é o foco novo da legislação: riscos psicossociais e saúde mental, que desde maio de dois mil e vinte e seis entram expressamente no gerenciamento de riscos. Depois vem a avaliação preliminar de ergonomia, a AEP, e as medidas de controle. E fechamos com a orientação para a prática em campo, que é onde o conteúdo vira ação na rotina de trabalho. Ao final de cada bloco há questões com explicação e, no encerramento, a avaliação final para emissão do seu certificado."
+"Ao longo da etapa teórica, você vai passar por oito blocos. Primeiro, o que a norma dezessete exige e o que mudou. Depois, os riscos de ergonomia na prática: peso, postura, repetição e ritmo. Em seguida, o que quase ninguém olha: carga mental, pressão por meta, falta de pausa e falta de autonomia. O quarto bloco é o foco novo da legislação: riscos psicossociais e saúde mental, que entram no gerenciamento de riscos em maio de dois mil e vinte e seis. Depois vêm a avaliação preliminar de ergonomia, a AEP, e as medidas de controle. O sétimo bloco leva a avaliação ao teletrabalho, ao híbrido e ao remoto, que a norma também alcança. E fechamos com a prática em campo. Ao final de cada bloco há questões com explicação; no encerramento, a avaliação final emite o certificado."
 
 **Imagem (IA):** sete cartões/módulos em perspectiva sobre bancada, cada um com um ícone-objeto (prancheta, caixa, cronômetro, cabeça com engrenagem, checklist, escada, capacete).
 **Animação:** os sete cartões se acendem em sequência conforme a narração.
 **Cena:** direita · texto em 0:24
-**Texto na tela:** "7 blocos · 1h18 de teoria + 2h46 de prática = 4h04 · certificado de 4 h"
-**Acessibilidade:** lista dos sete blocos em texto lateral.
+**Texto na tela:** "8 blocos · 1h21 de teoria + 2h46 de prática · certificado de 4 h"
+**Acessibilidade:** lista dos oito blocos em texto lateral.
 
 ---
 
@@ -2113,9 +2113,124 @@ a) Apenas a descrição da medida · b) Perigo, medida, tipo na hierarquia, resp
 
 ---
 
+# MÓDULO 8 — Teletrabalho, híbrido e remoto
+**Base:** NR-17, itens 17.3.1 (AEP), 17.4 (organização do trabalho) e 17.8 (condições ambientais); NR-01, itens 1.5.3.2.1 e 1.5.3.3; Guia de Fatores de Riscos Psicossociais (MTE, 2025), que inclui teletrabalho, trabalho híbrido e remoto
+**Objetivo:** ao final, o trabalhador remoto e a liderança reconhecem os riscos do posto em casa — mobiliário, imobilidade, jornada elástica, isolamento e ambiente — e sabem como a AEP alcança quem não está na empresa.
+**Carga:** 3:22 · 8 telas · quiz de 5 questões
+
+
+## Tela 8.1 — Por que o teletrabalho entra na AEP · 0:24
+**Narração (voz):**
+"Teletrabalho não é férias nem privilégio: é posto de trabalho. A norma não pergunta onde você está, pergunta como o trabalho é feito. E o guia do ministério é direto: a avaliação de riscos precisa alcançar o trabalho remoto, o híbrido e o teletrabalho. Quem trabalha de casa tem os mesmos riscos do posto — e alguns que a fábrica não tem."
+
+**Imagem (IA):** sala de casa usada como escritório: notebook sobre uma pilha de livros na mesa de jantar, cadeira de madeira, pessoa com o pescoço projetado para frente; ao lado, o mesmo canto com monitor na altura dos olhos, teclado separado, apoio de pés e cadeira com encosto. Sem texto.
+**Animação:** o contorno vetorial marca o improviso — livros sob o notebook, pescoço à frente — e, na segunda cena, acompanha a correção da altura.
+**Cena:** aproxima · texto em 0:11
+**Texto na tela:** "O posto é onde o trabalho acontece, não o endereço da empresa."
+**Acessibilidade:** legenda + as duas cenas descritas em texto.
+
+## Tela 8.2 — O posto improvisado · 0:22
+**Narração (voz):**
+"O primeiro risco aparece no mobiliário. Notebook em cima de livro, tela baixa, pescoço para frente, punho apoiado na quina da mesa. A cadeira é a da sala de jantar, sem apoio de braço e sem regulagem. O corpo passa oito horas numa posição que ninguém projetou — e ele cobra a conta no fim do dia."
+
+**Imagem (IA):** close do punho apoiado na quina da mesa de jantar ao lado do teclado do notebook, com pilha de livros sob a máquina; ao fundo desfocado, a cozinha e uma cadeira de madeira. Sem texto.
+**Animação:** o contorno acompanha punho, pescoço e lombar, um por vez.
+**Cena:** direita · texto em 0:11
+**Texto na tela:** "Notebook não é estação de trabalho."
+**Acessibilidade:** os três pontos de sobrecarga em texto.
+
+## Tela 8.3 — Postura mantida: a casa não tem pausa · 0:25
+**Narração (voz):**
+"Em casa, o deslocamento desaparece. Não tem corredor, não tem escada, não tem caminhada até a outra área. A pessoa senta às oito e levanta no almoço. A pausa que antes acontecia sem querer precisa ser planejada — e ela é medida de controle, não mimo. Alternar a posição e levantar a cada bloco de tempo é o que protege a lombar."
+
+**Imagem (IA):** a mesma pessoa sentada há horas na cadeira da sala, ombros curvados, ao lado de uma xícara vazia e do prato do almoço na mesma mesa; relógio na parede marcando o meio da tarde. Sem texto.
+**Animação:** o relógio vetorial avança; um contorno marca a lombar e os ombros.
+**Cena:** afasta · texto em 0:13
+**Texto na tela:** "Sem deslocamento, a pausa tem de ser planejada."
+**Acessibilidade:** legenda + o tempo de exposição em texto.
+
+## Tela 8.4 — Jornada que não termina · 0:28
+**Narração (voz):**
+"O segundo risco é de organização: a jornada elástica. O computador fica na mesa da sala, a notificação chega às dez da noite, o grupo da equipe escreve no domingo e a resposta vem, porque ninguém quer parecer descomprometido. Isso é jornada exaustiva — e a norma trata como risco ocupacional, não como dedicação. Regra de contato precisa estar escrita, não combinada na conversa."
+
+**Imagem (IA):** mesa da sala à noite, notebook aberto iluminando o rosto de quem responde mensagem, celular ao lado com notificações na tela; ao lado, a mesma mesa com o notebook fechado e o celular virado para baixo. Sem texto legível.
+**Animação:** a tela do celular pisca e o contorno acompanha a mão que responde; na segunda cena, o contorno se fecha no notebook fechado.
+**Cena:** aproxima · texto em 0:14
+**Texto na tela:** "Disponibilidade permanente não é compromisso: é jornada."
+**Acessibilidade:** as duas cenas descritas em texto.
+
+## Tela 8.5 — Isolamento e clareza de papel · 0:26
+**Narração (voz):**
+"O terceiro risco é psicossocial. Sem a sala, some a conversa de corredor que resolvia dúvida em trinta segundos. A pessoa passa a decidir sozinha o que antes era combinado, perde a rede de apoio e recebe cobrança por texto, sem tom e sem contexto. Isolamento e falta de clareza adoecem do mesmo jeito que peso — e a medida é de organização, não de resiliência."
+
+**Imagem (IA):** sala silenciosa com uma pessoa sozinha na mesa, olhando a tela de um chat; ao lado, a mesma pessoa numa chamada em grupo com outros quatro trabalhadores nas janelas da tela. Sem texto legível.
+**Animação:** da cena individual saem linhas de conexão até os colegas da segunda cena.
+**Cena:** esquerda · texto em 0:13
+**Texto na tela:** "O que era combinado na sala vira decisão solitária."
+**Acessibilidade:** legenda + as duas cenas descritas em texto.
+
+## Tela 8.6 — Ambiente: luz, ruído e espaço · 0:22
+**Narração (voz):**
+"O quarto risco está no ambiente. Janela atrás da tela devolve reflexo; a luz muda ao longo do dia; o ruído da rua entra na reunião; a mesa divide espaço com a cozinha e com quem circula. São condições ambientais previstas na norma — e nenhuma delas se resolve com postura ou com força de vontade."
+
+**Imagem (IA):** canto de casa com a janela atrás do monitor, reflexo forte na tela; ao lado, o mesmo posto com a janela de lado, cortina, luminária de mesa e fone de ouvido. Sem texto.
+**Animação:** o reflexo é destacado e depois desaparece com a mudança do posto.
+**Cena:** direita · texto em 0:11
+**Texto na tela:** "Luz, ruído e espaço também são risco previsto."
+**Acessibilidade:** os três fatores em texto.
+
+## Tela 8.7 — Como avaliar quem você não vê · 0:30
+**Narração (voz):**
+"Aqui está o ponto prático: como fazer a AEP de um posto que você não visita? Do mesmo jeito, com adaptação. Entrevista e questionário com quem trabalha, foto do posto tirada pelo próprio trabalhador, checagem de mobiliário, jornada e pausa, e conversa sobre a organização do trabalho. O que não serve é avaliar por suposição, de longe, sem ouvir quem faz — a norma exige que o empregado seja ouvido."
+
+**Imagem (IA):** vídeo chamada em tela dividida: técnica de segurança de um lado com prancheta, trabalhadora do outro mostrando o próprio posto com o celular; sobre a tela, a foto do canto de trabalho. Sem texto legível.
+**Animação:** a moldura da foto do posto é destacada e ligada aos itens do checklist.
+**Cena:** aproxima · texto em 0:15
+**Texto na tela:** "Avaliar o remoto é perguntar, não supor."
+**Acessibilidade:** os quatro recursos de avaliação em texto.
+
+## Tela 8.8 — O que cobrar e o que é seu · 0:25
+**Narração (voz):**
+"E o que fica para quem trabalha de casa? Os mesmos três deveres: participar da avaliação mostrando o posto real, usar o que a empresa oferece e relatar dor, insônia e pressão — de preferência por escrito. Da empresa, cabe mobiliário adequado, pausa computada, regra clara de horário de contato e resposta a cada relato. Casa não é território sem norma."
+
+**Imagem (IA):** a mesma trabalhadora em casa, agora com posto adequado, anotando um relato em folha ao lado do notebook; na tela da chamada, a liderança do outro lado anotando a resposta. Sem texto legível.
+**Animação:** os três deveres aparecem como marcadores vetoriais; a folha do relato recebe marca de verificação.
+**Cena:** afasta · texto em 0:14
+**Texto na tela:** "Casa não é território sem norma."
+**Acessibilidade:** os três deveres em texto.
+
+### Quiz do Módulo 8
+
+**1. Sobre a AEP e o trabalho remoto, é correto afirmar:**
+a) A AEP só se aplica a posto presencial, dentro da empresa · b) A AEP alcança remoto, híbrido e teletrabalho, porque avalia a situação de trabalho e não o endereço · c) Só se aplica quando o trabalhador pede por escrito · d) Só vale para teleatendimento
+**Correta:** b
+*Feedback:* "O guia do MTE é explícito: a avaliação de riscos alcança o remoto e o híbrido. O que muda é o cenário, não o método."
+
+**2. Notebook sobre uma pilha de livros, na mesa de jantar, tem como problema principal:**
+a) O peso do equipamento · b) A tela baixa e o posto sem regulagem, que forçam pescoço, punho e lombar · c) A falta de EPI · d) O excesso de pausas
+**Correta:** b
+*Feedback:* "O corpo paga o posto que ninguém projetou. Altura de tela, apoio de punho e cadeira regulável são a correção."
+
+**3. Responder mensagem do grupo de trabalho às dez da noite é:**
+a) Prova de dedicação · b) Jornada exaustiva, risco organizacional previsto em norma · c) Assunto de RH, fora do escopo da ergonomia · d) Problema apenas quando vira hora extra paga
+**Correta:** b
+*Feedback:* "Disponibilidade permanente é jornada. A medida é de organização: regra escrita de horário de contato, não conversa informal."
+
+**4. Como avaliar a ergonomia de um posto remoto:**
+a) Por suposição, a partir da descrição do cargo · b) Com entrevista e questionário, foto do posto tirada pelo trabalhador, checagem de mobiliário, jornada e pausa, ouvindo quem faz · c) Só depois de afastamento médico · d) Enviando checklist por e-mail, sem devolutiva
+**Correta:** b
+*Feedback:* "Avaliar de longe é supor. A norma exige que o empregado seja ouvido — e a foto e a entrevista são o registro disso."
+
+**5. Isolamento no trabalho remoto é:**
+a) Questão de perfil pessoal · b) Risco psicossocial, com medida de organização: clareza de papel, contato planejado com a equipe e canal de relato · c) Algo que se resolve com palestra de motivação · d) Fora do escopo da NR-17
+**Correta:** b
+*Feedback:* "Risco psicossocial entra no inventário como qualquer outro. A medida é organizar o trabalho, não pedir resiliência."
+
+---
+
 ## 2. Avaliação final
 
-Banco de 20 questões dos sete módulos (3 por módulo, 2 do módulo 7), sorteio de 10 por tentativa, aprovação com 80 % (8 acertos), 3 tentativas, perguntas e alternativas embaralhadas a cada tentativa, certificado de 4 h com os sete campos do item 1.7.1.1 da NR-01.
+Banco de 20 questões dos oito módulos (2 ou 3 por módulo), sorteio de 10 por tentativa, aprovação com 80 % (8 acertos), 3 tentativas, perguntas e alternativas embaralhadas a cada tentativa, certificado de 4 h com os sete campos do item 1.7.1.1 da NR-01.
 
 **Ressalva obrigatória no certificado:** "Curso de capacitação em ergonomia e riscos psicossociais (NR-17 / NR-01 cap. 1.5). Não substitui a AEP nem a AET, que devem ser realizadas por profissional habilitado, nem o PCMSO."
 

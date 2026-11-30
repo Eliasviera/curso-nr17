@@ -1,6 +1,6 @@
 # Curso NR-17 · Ergonomia e Riscos Psicossociais — Programa oficial
 
-**Carga horária:** 4 h — **1h18 de teoria narrada** (EAD, curso em HTML, 182 telas, tempo medido no áudio gerado) + **2h46 de prática em campo** (presencial, com instrutor)
+**Carga horária:** 4 h — **1h21 de teoria narrada** (EAD, curso em HTML, 190 telas, tempo medido no áudio gerado) + **2h46 de prática em campo** (presencial, com instrutor)
 **Público:** trabalhadores e lideranças de qualquer atividade econômica — todo tipo de indústria (alimentícia, petróleo e gás, metalúrgica, química, madeireira, têxtil), setor de energia (energia elétrica, petróleo e gás, biocombustíveis — biodiesel e etanol), construção civil, logística e transporte, agropecuária, comércio e serviços
 **Abrangência:** conteúdo setor-agnóstico: nenhum exemplo é apresentado como "a regra do setor". Os casos rodam entre indústria, obra, armazém/expedição, campo, operação embarcada, rede elétrica e usina, e a pergunta de campo é a mesma em todos — o que muda é o cenário, não o método. O que define a profundidade da avaliação é o risco do posto, não o CNAE da empresa.
 **Objetivo:** capacitar o trabalhador e a liderança a identificar, avaliar e prevenir os riscos ergonômicos — inclusive os psicossociais — conforme a NR-17 e o capítulo 1.5 da NR-01.
@@ -22,7 +22,7 @@ Frase que o curso repete em tela: *risco psicossocial não é "clima ruim", é p
 
 ---
 
-## 2. Mapa do curso — 1h18 de teoria narrada (EAD)
+## 2. Mapa do curso — 1h21 de teoria narrada (EAD)
 
 | Bloco | Título | Telas | Duração alvo | Quiz |
 |---|---|---|---|---|
@@ -34,8 +34,9 @@ Frase que o curso repete em tela: *risco psicossocial não é "clima ruim", é p
 | 5 | Avaliação Ergonômica Preliminar — a AEP na prática | 31 | 13 min | 6 |
 | 6 | Medidas de controle e prevenção | 27 | 11 min | 5 |
 | 7 | Prática em campo (orientação + execução) | 15 | 6 min | 3 |
+| 8 | Teletrabalho, híbrido e remoto | 8 | 3 min | 5 |
 | — | Avaliação final (sorteio de 10 de um banco de 20, 80 %) | — | 15 min | 10 |
-| **Total** | | **182** | **1h18 narrados + 15 min de prova** | **56** |
+| **Total** | | **190** | **1h21 narrados + 15 min de prova** | **61** |
 
 A prática presencial (2h46) usa o módulo 7 como roteiro de campo (posto real, registro fotográfico, plano de ação).
 
@@ -55,6 +56,8 @@ A prática presencial (2h46) usa o módulo 7 como roteiro de campo (posto real, 
 
 **7. Prática em campo (2h46 presenciais)** — análise de um posto real da empresa, registro fotográfico e plano de ação.
 
+**8. Teletrabalho, híbrido e remoto** — o posto em casa: mobiliário improvisado, imobilidade sem deslocamento, jornada elástica, isolamento e condições ambientais; como a AEP alcança quem não está na empresa.
+
 ---
 
 ## 4. Avaliação
@@ -68,7 +71,7 @@ A prática presencial (2h46) usa o módulo 7 como roteiro de campo (posto real, 
 
 | Material | Formato | Estado |
 |---|---|---|
-| Curso narrado (teoria) | HTML único, protegido por login | **pronto** — 182 telas, 1h18 de áudio (78:07), 36 questões de módulo |
+| Curso narrado (teoria) | HTML único, protegido por login | **pronto** — 190 telas, 1h21 de áudio (81:29), 41 questões de módulo |
 | Apostila | PDF a partir do roteiro | a montar após fechar os módulos |
 | Checklist de AEP de campo | `checklist-aep.md` (2 páginas) | **pronto** |
 | Questionário contínuo de riscos psicossociais | `questionario-psicossocial.md` | **pronto** |
@@ -84,10 +87,10 @@ O curso ensina **princípio e comportamento**; não prescreve medida de posto ne
 
 ## 7. Pendências
 
-> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h18 de teoria narrada** (78:07 de áudio medido, 182 telas) + **2h46 de prática em campo** = **4h04 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,30 s, ponto 0,55 s), o que somou 5:51 ao total; a tela 0.2 anuncia 1h18 de teoria e certificado de 4 h.
+> **Carga fechada em 4 h.** A NR-17 **não fixa carga horária** para capacitação em ergonomia — o que a norma cobra é conteúdo, carga declarada e registro. Fica assim: **1h21 de teoria narrada** (81:29 de áudio medido, 190 telas) + **2h46 de prática em campo** = **4h07 de conteúdo**, acima das **4 h** do certificado. O áudio ganhou as pausas de pontuação (vírgula 0,30 s, ponto 0,55 s), o que somou 5:51 ao total; a tela 0.2 anuncia 1h18 de teoria e certificado de 4 h.
 
 1. Sua revisão da **abertura e dos módulos 1 e 2** (estão em `roteiro.md`, prontos para gravar).
 2. Fechar o **limite de peso do Anexo I** que você quer citar em tela (a narração hoje remete ao procedimento da empresa, sem número).
-3. ~~Escrever os módulos~~ — **roteiro completo**: 182 telas, 1h18 de narração, 36 questões.
-4. Definir se entra módulo extra de teletrabalho/transporte de pacientes — o MTE exige que a AEP contemple remoto e híbrido.
+3. ~~Escrever os módulos~~ — **roteiro completo**: 190 telas, 1h21 de narração, 41 questões.
+4. ~~Definir se entra módulo extra de teletrabalho~~ — **feito**: módulo 8 (teletrabalho, híbrido e remoto), 8 telas, 3:22. Transporte de pacientes ainda em aberto.
 5. Rota de publicação: `/nr17/` no domínio principal ou subdomínio próprio com o mesmo login.

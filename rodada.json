@@ -516,5 +516,79 @@
         "dica": "Nomeie o cargo com poder de decisão e assinatura — não o setor."
       }
     ]
+  },
+  "8": {
+    "perguntas": [
+      {
+        "q": "No trabalho remoto, qual risco costuma passar batido na avaliação?",
+        "opts": [
+          "O peso levantado no turno",
+          "A jornada elástica e a cobrança por mensagem fora do horário",
+          "O ruído da máquina",
+          "A distância até a linha de produção"
+        ],
+        "correct": 1,
+        "dica": "O risco que não tem máquina nem peso: é o que chega pelo celular.",
+        "feedback": "Disponibilidade permanente é jornada. O risco é organizacional e entra no inventário como qualquer outro."
+      },
+      {
+        "q": "O que a AEP precisa ter para avaliar um posto remoto com seriedade?",
+        "opts": [
+          "Apenas a descrição do cargo enviada pelo RH",
+          "Entrevista e questionário com quem trabalha, foto do posto, checagem de mobiliário, jornada e pausa",
+          "Uma visita surpresa ao endereço residencial",
+          "Somente o relato do gestor imediato"
+        ],
+        "correct": 1,
+        "dica": "A norma exige que o empregado seja ouvido — e a foto é o registro do posto real.",
+        "feedback": "Avaliar de longe é supor. Entrevista, foto e checagem de mobiliário e jornada transformam suposição em dado."
+      },
+      {
+        "q": "Notebook sobre livros, na mesa de jantar, cobra a conta em qual parte do corpo?",
+        "opts": [
+          "Nos joelhos, pelo tempo sentado",
+          "No pescoço, no punho e na lombar, pela altura errada e pela cadeira sem regulagem",
+          "Nos pés, pelo piso frio",
+          "Nos olhos, apenas"
+        ],
+        "correct": 1,
+        "dica": "Olhe a altura da tela e onde o punho se apoia.",
+        "feedback": "Tela baixa puxa o pescoço à frente, e a quina da mesa apoia o punho. Altura e apoio são a correção."
+      },
+      {
+        "q": "Qual medida resolve o isolamento de quem trabalha remoto?",
+        "opts": [
+          "Palestra de motivação trimestral",
+          "Organização: clareza de papel, contato planejado com a equipe e canal de relato",
+          "Aumento de meta individual",
+          "Reduzir as reuniões a zero"
+        ],
+        "correct": 1,
+        "dica": "Isolamento é risco psicossocial, e a medida é de organização do trabalho.",
+        "feedback": "Risco psicossocial entra no inventário. Pedir resiliência não é medida; organizar o trabalho é."
+      },
+      {
+        "q": "Quem trabalha de casa tem quais deveres na avaliação?",
+        "opts": [
+          "Nenhum: é a empresa que avalia sozinha",
+          "Participar mostrando o posto real, usar o que a empresa oferece e relatar dor, insônia e pressão",
+          "Comprar o próprio mobiliário e não informar nada",
+          "Aguardar a fiscalização"
+        ],
+        "correct": 1,
+        "dica": "São os mesmos três deveres de quem trabalha no galpão: participar, usar e relatar.",
+        "feedback": "Casa não é território sem norma. Participar, usar o recurso e relatar é o que mantém o risco pequeno."
+      }
+    ],
+    "reflexao": [
+      {
+        "p": "O posto da sua casa tem alguma coisa que você já sabe que está errada — altura da tela, cadeira, luz?",
+        "dica": "Descreva o item e o que ele força no corpo. Isso é o começo do relato."
+      },
+      {
+        "p": "Na sua equipe, existe regra escrita de horário de contato, ou o combinado é informal?",
+        "dica": "Regra informal desaparece na primeira urgência. O que está escrito pode ser cobrado."
+      }
+    ]
   }
 }
