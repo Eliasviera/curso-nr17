@@ -253,6 +253,36 @@
   .sig{border-top:1px solid #9C9789;padding-top:6px;margin-top:34px;font-size:13px}
   .stamp{position:absolute;right:26px;bottom:22px;font-size:11px;color:var(--muted);text-align:right;line-height:1.4}
 
+  /* questionario psicossocial */
+  .psiRegras{font-size:13px;color:#33403A;margin:10px 0 0;padding-left:18px;line-height:1.55}
+  .psiCtx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+  .psiDim{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#FCFBF7;margin-top:12px}
+  .psiDim h4{font-size:13.5px;margin:0 0 6px;letter-spacing:.02em}
+  .psiItem{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:7px 0;border-top:1px dashed var(--line);font-size:13.5px}
+  .psiItem:first-of-type{border-top:0}
+  .psiEsc{display:flex;gap:3px}
+  .psiEsc label{display:flex;align-items:center;justify-content:center;min-width:32px;height:30px;border:1px solid var(--line);border-radius:7px;background:#fff;font-size:11.5px;cursor:pointer;color:var(--muted);font-variant-numeric:tabular-nums}
+  .psiEsc label:hover{border-color:var(--green)}
+  .psiEsc input{position:absolute;opacity:0;width:1px;height:1px}
+  .psiEsc label:has(input:checked){background:var(--green);border-color:var(--green);color:#fff;font-weight:700}
+  .psiEsc label:has(input:focus-visible){outline:2px solid var(--green);outline-offset:2px}
+  .psiRes{margin-top:18px}
+  .psiRes table{width:100%;border-collapse:collapse;font-size:13.5px}
+  .psiRes th,.psiRes td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}
+  .psiRes td.n,.psiRes th.n{font-variant-numeric:tabular-nums;text-align:right}
+  .fx{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11.5px;font-weight:700;letter-spacing:.02em}
+  .fx.baixo{background:#E4EFE8;color:#1F4D3A}.fx.moderado{background:#F3EFD9;color:#7A5A12}
+  .fx.alto{background:#F7E2CE;color:#8A4A0F}.fx.critico{background:#F6D9D4;color:#8C2F1B}
+  .psiAlerta{border-left:4px solid #8C2F1B;background:#FBF0EE;padding:10px 12px;border-radius:8px;font-size:13px;margin-top:14px;line-height:1.5}
+  @media (max-width:880px){.psiCtx{grid-template-columns:1fr}.psiItem{grid-template-columns:1fr;gap:6px}}
+
+  /* liberacao do certificado */
+  .liber{margin-top:20px;border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#FCFBF7}
+  .liber.ok{border-color:#B9D3C6;background:#F1F7F3}
+  .libRow{margin:12px 0 0;border:1px dashed #8C2F1B;background:#FBF0EE;color:#8C2F1B;border-radius:8px;padding:8px 10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-align:center}
+  .libRow.ok{border-style:solid;border-color:#1F4D3A;background:#E9F2EC;color:#1F4D3A}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+
   /* drawer */
   .drawer{position:fixed;inset:0;background:rgba(20,25,23,.45);display:grid;place-items:start end;z-index:40}
   .drawer[hidden]{display:none}
@@ -306,7 +336,7 @@
       <p class="note" style="margin:0;line-height:2">
         <a href="PROGRAMA.md" download>Programa do curso</a> ·
         <a href="checklist-aep.md" download>Checklist de AEP</a> ·
-        <a href="questionario-psicossocial.md" download>Questionário psicossocial</a> ·
+        <a href="questionario-psicossocial.md" download>Questionário psicossocial (arquivo .md)</a> ·
         <a href="PLANO-FORMACAO-NORMAS.md" download>Matriz de formação</a> ·
         <a href="transcricao.html" target="_blank" rel="noopener">Transcrição</a>
       </p>
@@ -511,7 +541,16 @@ const goTela = (mi, si) => {
 };
 const goMod = mi => go({ t: 'mod', mi });
 const goQuiz = mi => { novaProva(mi); go({ t: 'quiz', mi }); };
-const goCert = () => go({ t: 'cert' });
+const goCert = () => {
+  const c = S.cert;
+  if (c.instrutor == null) c.instrutor = RESP_NOME;
+  if (c.qual == null) c.qual = RESP_QUAL;
+  if (c.resp == null) c.resp = RESP_NOME;
+  if (c.respQual == null) c.respQual = RESP_QUAL;
+  save();
+  go({ t: 'cert' });
+};
+const goPsico = () => go({ t: 'psico' });
 const temRodada = mi => !!(RODADA[String(DATA.modules[mi].num)]);
 const goRodada = mi => go({ t: 'rodada', mi });
 const goReflexao = mi => go({ t: 'reflexao', mi });
@@ -585,6 +624,7 @@ function barTop() {
   $('#crumb').textContent =
     view.t === 'menu' ? 'Menu do curso'
     : view.t === 'cert' ? 'Certificado'
+    : view.t === 'psico' ? 'Questionário psicossocial'
     : ehFinal(view.mi)
       ? 'Avaliação final' + (view.t === 'quiz' ? ` · ${SORTEIO_FINAL} questões` : '')
     : `Módulo ${mAtual.num} de ${DATA.modules.filter(m => !m.final).length}`
@@ -979,6 +1019,7 @@ function viewMenu() {
       ${nx ? `<button class="btn btn-primary" id="goContinue">${done ? 'Continuar de onde parei' : 'Começar o curso'}</button>` : ''}
       ${allDone ? `<button class="btn" id="goCert">Ver certificado</button>` : ''}
       <button class="btn btn-ghost" id="goModules">Escolher módulo</button>
+      <button class="btn btn-ghost" id="goPsico">Questionário psicossocial</button>
     </div>
   </section>
 
@@ -1352,12 +1393,25 @@ function wireReflexao() {
   };
 }
 
+const RESP_NOME = 'Elias Alves Vieira';
+const RESP_QUAL = 'Engenheiro de Segurança do Trabalho';
+const LIB_HASH = 'E453D3C5';
+const fnv32 = s => {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return ('00000000' + h.toString(16).toUpperCase()).slice(-8);
+};
+const senhaOk = p => fnv32('nr17-liberacao|' + p) === LIB_HASH;
+
 function certMarkup() {
   const c = S.cert || {};
   const mods = DATA.modules.map(m => m.title);
   const totalMin = Math.round(DATA.totalSeconds / 60);
   return `
   <section class="cert">
+    ${(S.cert && S.cert.liberado)
+      ? `<div class="libRow ok">LIBERADO POR ${esc(S.cert.liberado.por)} EM ${fmtDate(S.cert.liberado.em)}</div>`
+      : `<div class="libRow">PENDENTE DE LIBERAÇÃO DO RESPONSÁVEL TÉCNICO</div>`}
     <div class="frame"></div>
     <div class="kicker" style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700">Certificado de treinamento · NR-17</div>
     <h2 style="margin-top:8px">Ergonomia e riscos psicossociais</h2>
@@ -1370,7 +1424,7 @@ function certMarkup() {
       <div><div class="sig">${esc(c.instrutor || '—')}<br><span style="color:var(--muted);font-size:12px">${esc(c.qual || 'Nome e qualificação do instrutor')}</span></div></div>
       <div><div class="sig">${esc(c.resp || '—')}<br><span style="color:var(--muted);font-size:12px">${esc(c.respQual || 'Responsável técnico do treinamento')}</span></div></div>
     </div>
-    <div class="stamp">Emitido em ${new Date().toLocaleDateString('pt-BR')}<br>Código de conferência: ${codigoCert(c)}</div>
+    <div class="stamp">Emitido em ${new Date().toLocaleDateString('pt-BR')}<br>Código de conferência: ${codigoCert(c)}<br>${(S.cert && S.cert.liberado) ? 'Liberação: ' + esc(S.cert.liberado.por) + ' em ' + fmtDate(S.cert.liberado.em) : 'Sem liberação do responsável'}</div>
   </section>`;
 }
 
@@ -1390,6 +1444,19 @@ function viewCertRender() {
       <div class="field"><label for="fResp">Responsável técnico do treinamento</label><input id="fResp" value="${esc(c.resp || '')}" /></div>
       <div class="field"><label for="fRespQual">Qualificação do responsável técnico</label><input id="fRespQual" placeholder="Ex.: Téc. de Segurança do Trabalho, registro 000000" value="${esc(c.respQual || '')}" /></div>
     </div>
+    <div class="liber ${(S.cert && S.cert.liberado) ? 'ok' : ''}">
+      <h3 style="font-size:14px;margin:0">Liberação do responsável técnico</h3>
+      ${(S.cert && S.cert.liberado)
+        ? `<p style="font-size:13.5px;margin-top:6px">Liberado por <b>${esc(S.cert.liberado.por)}</b> — ${esc(c.respQual || RESP_QUAL)} — em ${fmtDate(S.cert.liberado.em)}.</p>
+           <div class="actions"><button class="btn btn-ghost" id="btnRevogar">Revogar liberação</button></div>`
+        : `<p class="note" style="margin-top:6px">Enquanto o responsável técnico não liberar, o certificado sai marcado como <b>pendente de liberação</b> e o botão de impressão fica bloqueado.</p>
+           <div class="rowline" style="justify-content:flex-start;gap:8px;flex-wrap:wrap">
+             <input id="fSenha" type="password" placeholder="Senha do responsável" autocomplete="off" style="padding:9px 12px;border:1px solid var(--line);border-radius:9px;font:inherit;background:#fff;min-width:220px" />
+             <button class="btn btn-primary" id="btnLiberar">Liberar certificado</button>
+           </div>
+           <p class="note" id="msgLib" role="status"></p>`}
+    </div>
+
     <div class="actions">
       <button class="btn btn-primary" id="btnPrint">Imprimir ou salvar em PDF</button>
       <button class="btn btn-csv">Exportar registro (CSV)</button>
@@ -1399,7 +1466,7 @@ function viewCertRender() {
   ${certMarkup()}`;
 }
 function codigoCert(c) {
-  const base = [c.nome || '', c.data || '', c.instrutor || '', c.resp || ''].join('|');
+  const base = [c.nome || '', c.data || '', c.instrutor || '', c.resp || '', c.liberado ? c.liberado.em : 'sem-liberacao'].join('|');
   let h = 0x811c9dc5;
   for (let i = 0; i < base.length; i++) { h ^= base.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
   return ('00000000' + h.toString(16).toUpperCase()).slice(-8);
@@ -1412,11 +1479,15 @@ function exportarRegistro() {
     c.nome || '', c.empresa || '', c.local || '', c.data || '',
     c.instrutor || '', c.qual || '', c.resp || '', c.respQual || '',
     concluidos, fin.score != null ? fin.score + '/' + fin.total : '',
-    Math.round(tempoTotal() / 60), codigoCert(c)
+    Math.round(tempoTotal() / 60), codigoCert(c),
+    c.liberado ? c.liberado.em : '', c.liberado ? c.liberado.por : '',
+    S.psico ? psiFmt(calculaPsico(S.psico).geral) : '',
+    S.psico ? calculaPsico(S.psico).criticos.join(' ') : ''
   ];
   const cab = ['nome', 'empresa', 'local', 'data_conclusao', 'instrutor',
     'qualificacao_instrutor', 'responsavel_tecnico', 'qualificacao_responsavel',
-    'modulos_concluidos', 'nota_final', 'tempo_efetivo_min', 'codigo'];
+    'modulos_concluidos', 'nota_final', 'tempo_efetivo_min', 'codigo',
+    'liberado_em', 'liberado_por', 'psico_indice_geral', 'psico_sinal_critico'];
   const csv = '\ufeff' + [cab, linha]
     .map(l => l.map(x => '"' + String(x).replace(/"/g, '""') + '"').join(';')).join('\r\n');
   const a = document.createElement('a');
@@ -1425,6 +1496,209 @@ function exportarRegistro() {
   document.body.appendChild(a); a.click(); a.remove();
 }
 const fmtDate = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('pt-BR') : '—';
+
+/* ---------- questionário de riscos psicossociais (anexo do curso) ---------- */
+const PSICO = {
+  escala: ['Nunca', 'Raramente', 'Às vezes', 'Frequentemente', 'Sempre'],
+  inversos: ['B1','B2','B3','B4','C1','C4','D5','E1','E2','F1','F2','F3','F4'],
+  criticos: ['D1','D2','D3','D4'],
+  dims: [
+    { id: 'A', nome: 'A. Carga e ritmo de trabalho', itens: [
+      ['A1','A quantidade de tarefas é maior do que o tempo disponível para fazê-las com segurança.'],
+      ['A2','Preciso acelerar o ritmo por causa de meta, cronômetro ou linha de produção.'],
+      ['A3','Faço hora extra ou levo trabalho para casa com frequência.'],
+      ['A4','As pausas previstas são cortadas quando a produção aperta.'],
+      ['A5','Meu trabalho exige esforço físico além do que eu aguento no fim do turno.'] ] },
+    { id: 'B', nome: 'B. Autonomia e controle', itens: [
+      ['B1','Consigo decidir como organizar minhas tarefas no dia.'],
+      ['B2','Consigo fazer uma pausa curta quando sinto dor ou cansaço.'],
+      ['B3','Consigo opinar sobre mudanças no meu posto ou no meu processo.'],
+      ['B4','Tenho os recursos e as ferramentas necessários para fazer bem o meu trabalho.'] ] },
+    { id: 'C', nome: 'C. Clareza de papel e conflito de ordens', itens: [
+      ['C1','Sei exatamente o que se espera de mim na minha função.'],
+      ['C2','Recebo ordens diferentes de pessoas diferentes sobre a mesma tarefa.'],
+      ['C3','Faço tarefas que não são da minha função por falta de gente.'],
+      ['C4','Sei a quem recorrer quando tenho dúvida ou problema.'] ] },
+    { id: 'D', nome: 'D. Relações, assédio e violência', itens: [
+      ['D1','Já presenciei ou sofri gritos, humilhação ou exposição pública no trabalho.'],
+      ['D2','Já presenciei ou sofri cobrança com ameaça de demissão ou de punição.'],
+      ['D3','Já presenciei ou sofri assédio sexual no trabalho.'],
+      ['D4','Já sofri agressão verbal ou física de cliente, paciente, aluno ou público.'],
+      ['D5','Se eu denunciar uma situação de assédio, acredito que algo será feito.'] ] },
+    { id: 'E', nome: 'E. Reconhecimento e justiça', itens: [
+      ['E1','Meu trabalho é reconhecido quando é bem feito.'],
+      ['E2','As regras e as promoções são aplicadas de forma justa na equipe.'],
+      ['E3','Sinto que meu esforço é invisível para a chefia.'] ] },
+    { id: 'F', nome: 'F. Suporte e liderança', itens: [
+      ['F1','Posso contar com minha chefia quando tenho dificuldade.'],
+      ['F2','Posso contar com os colegas quando tenho dificuldade.'],
+      ['F3','Minha chefia se preocupa com a segurança e com a saúde da equipe.'],
+      ['F4','Fui treinado para as tarefas que executo hoje.'] ] },
+    { id: 'G', nome: 'G. Sinais de adoecimento (não é diagnóstico)', itens: [
+      ['G1','Saio do turno esgotado, sem energia para a vida fora do trabalho.'],
+      ['G2','Tenho dificuldade para dormir por causa do trabalho ou do turno.'],
+      ['G3','Sinto ansiedade ou irritação ao pensar em ir trabalhar.'],
+      ['G4','Sinto dor que repete (coluna, ombro, punho, cabeça) ligada à tarefa.'],
+      ['G5','Sinto que perdi o interesse pelo que antes gostava de fazer.'] ] }
+  ],
+  abertas: [
+    ['H1','O que mais desgasta você no seu trabalho hoje?'],
+    ['H2','O que a empresa poderia mudar que faria diferença real no seu dia?'] ]
+};
+const psiTotal = PSICO.dims.reduce((a, d) => a + d.itens.length, 0);
+const psiInv = new Set(PSICO.inversos);
+const psiFaixa = m => m == null ? '—' : m <= 1 ? 'baixo' : m <= 2 ? 'moderado' : m <= 3 ? 'alto' : 'crítico';
+const psiFmt = m => m == null ? '—' : m.toFixed(2).replace('.', ',');
+
+function calculaPsico(p) {
+  const nota = id => psiInv.has(id) ? 4 - p.itens[id] : p.itens[id];
+  const dims = PSICO.dims.map(d => {
+    const respondidos = d.itens.filter(([id]) => p.itens[id] != null);
+    const ns = respondidos.map(([id]) => nota(id));
+    return {
+      id: d.id, nome: d.nome, resp: respondidos.length, total: d.itens.length,
+      media: ns.length ? ns.reduce((a, b) => a + b, 0) / ns.length : null
+    };
+  });
+  const todas = PSICO.dims.flatMap(d => d.itens.filter(([id]) => p.itens[id] != null).map(([id]) => nota(id)));
+  const criticos = PSICO.criticos.filter(id => p.itens[id] != null && p.itens[id] >= 2);
+  const respondidos = Object.keys(p.itens).length;
+  return {
+    dims,
+    geral: todas.length ? todas.reduce((a, b) => a + b, 0) / todas.length : null,
+    criticos, respondidos, completo: respondidos === psiTotal
+  };
+}
+
+function viewPsicoRender() {
+  const p = S.psico || (S.psico = { itens: {}, ctx: {}, abertas: {} });
+  p.itens = p.itens || {}; p.ctx = p.ctx || {}; p.abertas = p.abertas || {};
+  const r = calculaPsico(p);
+  const ctx = p.ctx;
+  const legenda = PSICO.escala.map((rot, v) => `<b>${v}</b> ${esc(rot)}`).join(' · ');
+  return `
+  <section class="card pad">
+    <div class="kicker" style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700">Anexo do curso · NR-01 item 1.5 e NR-17 item 17.3.1</div>
+    <h1 style="font-size:clamp(21px,3vw,27px);margin:6px 0 4px">Questionário de riscos psicossociais</h1>
+    <p class="lead" style="color:var(--muted);max-width:75ch">Instrumento para o profissional aplicar na equipe da empresa: ${psiTotal} itens, escala de 0 a 4, de 8 a 10 minutos. As respostas ficam neste navegador e o resultado é calculado na hora.</p>
+    <ul class="psiRegras">
+      <li><b>Anônimo.</b> Não peça nome, matrícula nem e-mail. Setor com menos de 5 respondentes: leia apenas o índice geral.</li>
+      <li><b>Voluntário.</b> Quem não quiser responder não é penalizado, e isso é dito antes de começar.</li>
+      <li><b>Não é diagnóstico.</b> Identifica perigo organizacional; nunca avalia desempenho nem serve para demissão.</li>
+      <li><b>Devolutiva obrigatória.</b> Em até 30 dias, resultado agregado e plano de ação.</li>
+      <li><b>Acolhimento.</b> Relato de assédio, violência ou ideia de se machucar: tratar individualmente, no mesmo dia, por profissional habilitado. CVV 188.</li>
+    </ul>
+
+    <h3 style="font-size:14px;margin:20px 0 0">Contexto (não identificável)</h3>
+    <div class="psiCtx">
+      <div class="field"><label for="pSetor">Setor</label><input id="pSetor" value="${esc(ctx.setor || '')}" placeholder="Ex.: expedição" /></div>
+      <div class="field"><label for="pTurno">Turno</label><input id="pTurno" value="${esc(ctx.turno || '')}" placeholder="diurno / noturno / administrativo" /></div>
+      <div class="field"><label for="pTempo">Tempo na função</label><input id="pTempo" value="${esc(ctx.tempo || '')}" placeholder="menos de 1 ano, 1 a 5 anos…" /></div>
+    </div>
+
+    <p class="note" style="margin-top:18px"><b>Escala:</b> ${legenda}. Marque uma resposta por afirmação.</p>
+
+    ${PSICO.dims.map(d => `
+      <div class="psiDim">
+        <h4>${esc(d.nome)}</h4>
+        ${d.itens.map(([id, txt]) => `
+          <div class="psiItem">
+            <span><b style="font-variant-numeric:tabular-nums;color:var(--muted)">${id}</b> ${esc(txt)}</span>
+            <span class="psiEsc">
+              ${PSICO.escala.map((rot, v) => `<label title="${rot}"><input type="radio" name="psi_${id}" value="${v}" ${p.itens[id] === v ? 'checked' : ''} data-psi="${id}" aria-label="${id}: ${rot}" />${v}</label>`).join('')}
+            </span>
+          </div>`).join('')}
+      </div>`).join('')}
+
+    <div class="psiDim">
+      <h4>H. Duas perguntas abertas</h4>
+      ${PSICO.abertas.map(([id, txt]) => `
+        <div class="field" style="margin-top:8px">
+          <label for="p${id}"><b>${id}.</b> ${esc(txt)}</label>
+          <textarea id="p${id}" data-psi-aberta="${id}" style="width:100%;min-height:72px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:14px;background:#FCFBF7;resize:vertical">${esc(p.abertas[id] || '')}</textarea>
+        </div>`).join('')}
+    </div>
+
+    <div class="psiRes" id="psiRes">${psiResultado(r)}</div>
+
+    <div class="actions">
+      <button class="btn btn-primary" id="psiImprimir">Imprimir relatório</button>
+      <button class="btn" id="psiCsv">Exportar respostas (CSV)</button>
+      <button class="btn btn-ghost" id="psiLimpar">Limpar respostas</button>
+      <button class="btn btn-ghost" id="backMenu6">Voltar ao menu</button>
+    </div>
+    <p class="note">Faixas de leitura: até 1,00 baixo · 1,01 a 2,00 moderado · 2,01 a 3,00 alto · acima de 3,00 crítico. Assédio (D1 a D4) com qualquer resposta a partir de "às vezes" é tratado como crítico, independentemente da média. Compare com o histórico da própria empresa, nunca com outra empresa.</p>
+  </section>`;
+}
+
+function psiResultado(r) {
+  if (!r.respondidos) {
+    return `<p class="note" style="margin-top:6px">O resultado aparece aqui conforme as respostas são marcadas — 0 de ${psiTotal} itens respondidos.</p>`;
+  }
+  return `
+    <h3 style="font-size:14px;margin:0 0 8px">Resultado parcial (${r.respondidos} de ${psiTotal} itens)</h3>
+    <table>
+      <thead><tr><th>Dimensão</th><th class="n">Itens</th><th class="n">Média</th><th>Faixa</th></tr></thead>
+      <tbody>
+        ${r.dims.map(d => `<tr><td>${esc(d.nome)}</td><td class="n">${d.resp}/${d.total}</td><td class="n">${psiFmt(d.media)}</td><td>${d.media == null ? '—' : `<span class="fx ${psiFaixa(d.media)}">${psiFaixa(d.media)}</span>`}</td></tr>`).join('')}
+        <tr><td><b>Índice geral</b></td><td class="n">${r.respondidos}</td><td class="n"><b>${psiFmt(r.geral)}</b></td><td>${r.geral == null ? '—' : `<span class="fx ${psiFaixa(r.geral)}">${psiFaixa(r.geral)}</span>`}</td></tr>
+      </tbody>
+    </table>
+    ${r.criticos.length ? `<div class="psiAlerta"><b>Sinal crítico em ${r.criticos.join(', ')}.</b> Assédio ou violência não se dilui em média: trate individualmente, no mesmo dia, por profissional habilitado, e registre fora do relatório agregado.</div>` : ''}
+    <p class="note">As afirmações em sentido positivo (autonomia, clareza, reconhecimento, suporte, confiança na denúncia) entram invertidas no cálculo (4 − resposta).</p>`;
+}
+
+function wirePsico() {
+  const p = S.psico;
+  document.querySelectorAll('[data-psi]').forEach(el => {
+    el.onchange = () => {
+      p.itens[el.dataset.psi] = +el.value;
+      p.em = new Date().toISOString().slice(0, 10);
+      save();
+      const alvo = document.querySelector('#psiRes');
+      if (alvo) alvo.innerHTML = psiResultado(calculaPsico(p));
+    };
+  });
+  ['pSetor', 'pTurno', 'pTempo'].forEach((id, i) => {
+    const el = document.getElementById(id);
+    if (el) el.oninput = () => { p.ctx[['setor', 'turno', 'tempo'][i]] = el.value; save(); };
+  });
+  document.querySelectorAll('[data-psi-aberta]').forEach(el => {
+    el.oninput = () => { p.abertas[el.dataset.psiAberta] = el.value; save(); };
+  });
+  if ($('#psiImprimir')) $('#psiImprimir').onclick = () => window.print();
+  if ($('#psiCsv')) $('#psiCsv').onclick = exportarPsico;
+  if ($('#psiLimpar')) $('#psiLimpar').onclick = () => {
+    if (!confirm('Limpar as respostas do questionário psicossocial deste navegador?')) return;
+    S.psico = { itens: {}, ctx: {}, abertas: {} }; save(); render();
+  };
+}
+
+function exportarPsico() {
+  const p = S.psico || { itens: {}, ctx: {}, abertas: {} };
+  const r = calculaPsico(p);
+  const cel = x => '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"';
+  const linhas = [['item', 'dimensao', 'resposta', 'nota_calculada']];
+  PSICO.dims.forEach(d => d.itens.forEach(([id]) => {
+    const v = p.itens[id];
+    linhas.push([id, d.nome, v == null ? '' : PSICO.escala[v], v == null ? '' : (psiInv.has(id) ? 4 - v : v)]);
+  }));
+  linhas.push([]);
+  linhas.push(['dimensao', 'respondidos', 'media', 'faixa']);
+  r.dims.forEach(d => linhas.push([d.nome, d.resp + '/' + d.total, psiFmt(d.media), d.media == null ? '' : psiFaixa(d.media)]));
+  linhas.push(['indice_geral', r.respondidos + '/' + psiTotal, psiFmt(r.geral), r.geral == null ? '' : psiFaixa(r.geral)]);
+  linhas.push(['sinal_critico', r.criticos.join(' ')]);
+  linhas.push([]);
+  linhas.push(['setor', p.ctx.setor || '', 'turno', p.ctx.turno || '', 'tempo_funcao', p.ctx.tempo || '']);
+  linhas.push(['data', p.em || new Date().toISOString().slice(0, 10)]);
+  linhas.push([PSICO.abertas[0][1], p.abertas.H1 || '']);
+  linhas.push([PSICO.abertas[1][1], p.abertas.H2 || '']);
+  const csv = '﻿' + linhas.map(l => l.map(cel).join(';')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+  a.download = 'questionario-psicossocial-' + (p.em || new Date().toISOString().slice(0, 10)) + '.csv';
+  document.body.appendChild(a); a.click(); a.remove();
+}
 
 /* ---------- render ---------- */
 function render() {
@@ -1436,6 +1710,7 @@ function render() {
   else if (view.t === 'rodada') app.innerHTML = viewRodadaRender(view.mi);
   else if (view.t === 'reflexao') app.innerHTML = viewReflexaoRender(view.mi);
   else if (view.t === 'cert') app.innerHTML = viewCertRender();
+  else if (view.t === 'psico') app.innerHTML = viewPsicoRender();
   barTop(); buildDrawer(); wire();
   abreCrono(blocoId(view)); pintaCrono();
 }
@@ -1448,6 +1723,8 @@ function wire() {
   };
   if ($1('#goCert')) $1('#goCert').onclick = goCert;
   if ($1('#goModules')) $1('#goModules').onclick = () => $('#drawer').hidden = false;
+  if ($1('#goPsico')) $1('#goPsico').onclick = goPsico;
+  if ($1('#backMenu6')) $1('#backMenu6').onclick = () => go({ t: 'menu' });
   if ($1('#backMenu')) $1('#backMenu').onclick = () => go({ t: 'menu' });
   if ($1('#backMenu2')) $1('#backMenu2').onclick = () => go({ t: 'menu' });
   if ($1('#backMenu3')) $1('#backMenu3').onclick = () => go({ t: 'menu' });
@@ -1466,6 +1743,7 @@ function wire() {
   if (view.t === 'rodada') wireRodada();
   if (view.t === 'reflexao') wireReflexao();
   if (view.t === 'cert') wireCert();
+  if (view.t === 'psico') wirePsico();
 }
 
 function wireTela() {
@@ -1596,6 +1874,22 @@ function wireCert() {
   bind('fNome', 'nome'); bind('fEmpresa', 'empresa'); bind('fLocal', 'local');
   bind('fData', 'data'); bind('fInstrutor', 'instrutor'); bind('fQual', 'qual');
   bind('fResp', 'resp'); bind('fRespQual', 'respQual');
+  const lib = S.cert && S.cert.liberado;
+  const btnPrint = $('#btnPrint');
+  if (btnPrint) btnPrint.disabled = !lib;
+  if ($('#btnLiberar')) $('#btnLiberar').onclick = () => {
+    const el = $('#fSenha');
+    const msg = $('#msgLib');
+    const senha = el ? el.value : '';
+    if (!senha) { if (msg) msg.textContent = 'Digite a senha do responsável.'; return; }
+    if (!senhaOk(senha)) { if (msg) msg.textContent = 'Senha incorreta.'; return; }
+    S.cert.liberado = { por: RESP_NOME, em: new Date().toISOString().slice(0, 10) };
+    save(); render();
+  };
+  if ($('#btnRevogar')) $('#btnRevogar').onclick = () => {
+    if (!confirm('Revogar a liberação deste certificado?')) return;
+    delete S.cert.liberado; save(); render();
+  };
   document.querySelectorAll('.btn-csv').forEach(b => b.onclick = exportarRegistro);
   $('#btnPrint').onclick = () => window.print();
   if ($('#backMenu3')) $('#backMenu3').onclick = () => go({ t: 'menu' });
@@ -1611,11 +1905,11 @@ function buildDrawer() {
       <span class="i">${m.final ? '★' : m.num}</span><span>${esc(m.title)}</span>
       <span style="margin-left:auto;font-size:11px;color:var(--muted)">${done ? '✓' : open ? '' : '🔒'}</span>
     </button></li>`;
-  }).join('') + `<li><button data-jump="cert">Certificado</button></li>`;
+  }).join('') + `<li><button data-jump="psico">Questionário psicossocial</button></li>` + `<li><button data-jump="cert">Certificado</button></li>`;
   ul.querySelectorAll('[data-jump]').forEach(b => b.onclick = () => {
     $('#drawer').hidden = true;
     const v = b.dataset.jump;
-    v === 'cert' ? goCert() : goMod(+v);
+    v === 'cert' ? goCert() : v === 'psico' ? goPsico() : goMod(+v);
   });
 }
 
@@ -1625,7 +1919,7 @@ $('#btnClose').onclick = () => { $('#drawer').hidden = true; };
 $('#drawer').onclick = e => { if (e.target.id === 'drawer') $('#drawer').hidden = true; };
 $('#btnReset').onclick = () => {
   if (!confirm('Zerar todo o progresso deste navegador?')) return;
-  S = { seen: {}, quiz: {}, cert: {}, rodada: {}, reflexao: {}, tempo: {}, tentativas: {} }; save(); go({ t: 'menu' });
+  S = { seen: {}, quiz: {}, cert: {}, rodada: {}, reflexao: {}, tempo: {}, tentativas: {}, psico: { itens: {}, ctx: {}, abertas: {} } }; save(); go({ t: 'menu' });
 };
 $('#chkVoice').onchange = () => { if ($('#chkVoice').checked) playTela(DATA.modules[view.mi]?.telas[view.si], updateProgress); };
 $('#selRate').onchange = () => { /* aplica na próxima tela */ };
